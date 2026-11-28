@@ -3,83 +3,130 @@
 import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ExternalLink, X, Cpu, Layers, Zap, ArrowRight, Terminal, GitBranch } from "lucide-react";
-import Image from "next/image";
 
 // ==========================================
-// PROJECT DATA - Updated for Adam's profile
+// PROJECT DATA - Repositórios reais do GitHub (AdamGabriel1)
 // ==========================================
 const projects = [
     {
         id: 1,
-        title: "ENTERPRISE DASHBOARD",
-        subtitle: "Sistema de Gestão Empresarial",
+        title: "LUMINA",
+        subtitle: "Linguagem de programação de sistemas",
         category: "architecture",
-        year: "2024",
-        tags: ["Next.js", "TypeScript", "Node.js", "PostgreSQL"],
-        description: "Plataforma completa de gestão empresarial com dashboard em tempo real, relatórios analíticos e integração multi-tenant. Implementação de autenticação JWT, RBAC e otimização de queries complexas.",
+        year: "2026",
+        tags: ["LLVM", "Python", "C", "Compiladores"],
+        description: "Linguagem de sistemas com sintaxe por indentação, tipagem estática com inferência, generics por monomorphization, pattern matching e backend LLVM. Inclui REPL, JIT, LSP, formatter, linter e cross-compilation para arm64, armv7, RISC-V e WebAssembly.",
         metrics: [
-            { label: "Users", value: "500+", unit: "Active" },
-            { label: "Performance", value: "95", unit: "Lighthouse" },
-            { label: "Uptime", value: "99.9", unit: "%" }
+            { label: "Testes", value: "510", unit: "passing" },
+            { label: "Backend", value: "LLVM", unit: "nativo" },
+            { label: "Targets", value: "4", unit: "arch" }
         ],
         color: "#8B5CF6",
-        image: "/projects/dashboard.jpg"
+        repo: "https://github.com/AdamGabriel1/Lumina"
     },
     {
         id: 2,
-        title: "MICROSERVICES API",
-        subtitle: "Arquitetura Distribuída",
-        category: "architecture",
-        year: "2024",
-        tags: ["Go", "gRPC", "Docker", "Kubernetes"],
-        description: "API gateway com microsserviços em Go, comunicação via gRPC, containerização Docker e orquestração Kubernetes. Implementação de circuit breakers, rate limiting e observabilidade com Prometheus/Grafana.",
+        title: "FORGE",
+        subtitle: "Linter & formatter para Python",
+        category: "devtools",
+        year: "2026",
+        tags: ["Rust", "tree-sitter", "Python", "CI"],
+        description: "Linter, formatter e ferramenta de adoção incremental para Python, escrito em Rust sobre tree-sitter. Análise de fluxo sensível a caminho (nullable, definite assignment, reaching definitions) e baseline para projetos legados.",
         metrics: [
-            { label: "Throughput", value: "10K", unit: "RPS" },
-            { label: "Latency", value: "<50", unit: "ms" },
-            { label: "Services", value: "8", unit: "Micro" }
+            { label: "Regras", value: "16", unit: "lint" },
+            { label: "Crates", value: "7", unit: "rust" },
+            { label: "Saída", value: "JSON", unit: "CI" }
         ],
         color: "#00F0FF",
-        image: "/projects/microservices.jpg"
+        repo: "https://github.com/AdamGabriel1/Forge"
     },
     {
         id: 3,
-        title: "DEVOPS PIPELINE",
-        subtitle: "CI/CD & Automação",
-        category: "performance",
-        year: "2023",
-        tags: ["GitHub Actions", "Terraform", "AWS", "Docker"],
-        description: "Pipeline completo de CI/CD com infraestrutura como código (IaC), deploy automatizado em múltiplos ambientes, testes automatizados e scan de segurança. Redução de 70% no tempo de deploy.",
+        title: "FLOW",
+        subtitle: "Linguagem de pipelines → Python",
+        category: "architecture",
+        year: "2026",
+        tags: ["Python", "Compiladores", "Type Inference"],
+        description: "Linguagem experimental em que tudo é pipeline (|>). O transpilador percorre lexer, parser, resolução de nomes, inferência de tipos com unificação, IR e geração de código Python.",
         metrics: [
-            { label: "Deploy Time", value: "-70", unit: "%" },
-            { label: "Coverage", value: "85", unit: "%" },
-            { label: "Incidents", value: "-60", unit: "%" }
+            { label: "Etapas", value: "8", unit: "compilador" },
+            { label: "Destino", value: "Python", unit: "transpila" },
+            { label: "Exemplos", value: "3", unit: ".flow" }
         ],
         color: "#FF006E",
-        image: "/projects/devops.jpg"
+        repo: "https://github.com/AdamGabriel1/Flow"
     },
     {
         id: 4,
-        title: "SECURE APP PLATFORM",
-        subtitle: "DevSecOps Implementation",
-        category: "security",
-        year: "2024",
-        tags: ["Node.js", "Python", "OWASP", "SAST"],
-        description: "Plataforma com foco em segurança, implementando práticas DevSecOps desde o desenvolvimento. SAST/DAST integrado, gestão de secrets, scanning de dependências vulneráveis e compliance automatizado.",
+        title: "AETHER CORE",
+        subtitle: "ABI em C com bindings multi-linguagem",
+        category: "architecture",
+        year: "2026",
+        tags: ["C", "CMake", "FFI", "Rust", "Go"],
+        description: "Núcleo do ecossistema Aether: biblioteca C (libaether) com ABI estável, memória, strings UTF-8, arrays, mapas e contexto de erro, com bindings para C#, Go, Java, Lua, Python, Ruby, Rust e TypeScript.",
         metrics: [
-            { label: "Vulnerabilities", value: "0", unit: "Critical" },
-            { label: "Scan Time", value: "<5", unit: "min" },
-            { label: "Compliance", value: "100", unit: "%" }
+            { label: "Bindings", value: "8", unit: "linguagens" },
+            { label: "Versão", value: "0.1", unit: "v" },
+            { label: "Build", value: "CMake", unit: "ctest" }
         ],
         color: "#8B5CF6",
-        image: "/projects/security.jpg"
+        repo: "https://github.com/AdamGabriel1/aether-core"
+    },
+    {
+        id: 5,
+        title: "STOCKFLOW",
+        subtitle: "Estoque e vendas · API REST",
+        category: "web",
+        year: "2026",
+        tags: ["FastAPI", "SQLite", "Docker", "Python"],
+        description: "Sistema de estoque e vendas com API REST em FastAPI e SQLite. Inclui autenticação, carrinho, cupons, geração de PDF e relatórios, com Docker Compose e testes automatizados.",
+        metrics: [
+            { label: "Stack", value: "FastAPI", unit: "REST" },
+            { label: "Banco", value: "SQLite", unit: "local" },
+            { label: "Deploy", value: "Docker", unit: "compose" }
+        ],
+        color: "#00F0FF",
+        repo: "https://github.com/AdamGabriel1/StockFlow"
+    },
+    {
+        id: 6,
+        title: "XTREINO UGD",
+        subtitle: "Site do clã Underground",
+        category: "web",
+        year: "2026",
+        tags: ["React", "Vite", "TypeScript", "Drizzle"],
+        description: "Site de gestão de xtreinos, campeonatos, clãs, jogadores e rankings, com API própria, banco via Drizzle ORM e webhook de inscrições por Google Forms.",
+        metrics: [
+            { label: "Routers", value: "13", unit: "API" },
+            { label: "Frontend", value: "React", unit: "Vite" },
+            { label: "ORM", value: "Drizzle", unit: "TS" }
+        ],
+        color: "#FF006E",
+        repo: "https://github.com/AdamGabriel1/xtreino-ugd"
+    },
+    {
+        id: 7,
+        title: "PORTFOLIO DIO",
+        subtitle: "Catálogo de certificados + site",
+        category: "web",
+        year: "2026",
+        tags: ["Next.js", "Python", "SQLite", "TypeScript"],
+        description: "Catálogo automatizado dos certificados da Digital Innovation One, com script Python que gera o banco SQLite e o JSON consumido por um site Next.js.",
+        metrics: [
+            { label: "Certificados", value: "365", unit: "PDFs" },
+            { label: "Catálogo", value: "JSON", unit: "gerado" },
+            { label: "Site", value: "Next.js", unit: "app" }
+        ],
+        color: "#8B5CF6",
+        repo: "https://github.com/AdamGabriel1/portfolio-dio"
     }
 ];
 
 const categories = [
     { id: "all", label: "ALL_SYSTEMS", icon: Layers },
-    { id: "architecture", label: "ARCHITECTURE", icon: GitBranch },
-    { id: "performance", label: "DEVOPS", icon: Zap },
-    { id: "security", label: "SECURITY", icon: Terminal }
+    { id: "architecture", label: "LANGUAGES", icon: GitBranch },
+    { id: "web", label: "WEB_APPS", icon: Zap },
+    { id: "devtools", label: "DEVTOOLS", icon: Terminal }
 ];
 
 // ==========================================
@@ -291,20 +338,11 @@ const CaseStudyModal = ({ project, onClose }: { project: typeof projects[0]; onC
                         <section>
                             <h3 className="text-lg font-mono text-neon mb-4 flex items-center gap-2">
                                 <GitBranch className="w-5 h-5" />
-                                RESULTS
+                                STACK
                             </h3>
-                            <div className="space-y-4">
-                                {[
-                                    "Arquitetura escalável preparada para crescimento",
-                                    "Implementação de boas práticas de código e segurança",
-                                    "Documentação completa e testes automatizados"
-                                ].map((item, i) => (
-                                    <div key={i} className="flex items-start gap-4 p-4 rounded-lg glass">
-                                        <div className="w-6 h-6 rounded-full bg-neon/20 flex items-center justify-center shrink-0 mt-0.5">
-                                            <span className="text-xs text-neon font-mono">{i + 1}</span>
-                                        </div>
-                                        <p className="text-white/70">{item}</p>
-                                    </div>
+                            <div className="flex flex-wrap gap-2">
+                                {project.tags.map((tag, i) => (
+                                    <span key={i} className="px-3 py-1 rounded-full text-sm font-mono bg-white/5 text-white/70 border border-white/10">{tag}</span>
                                 ))}
                             </div>
                         </section>
@@ -327,14 +365,11 @@ const CaseStudyModal = ({ project, onClose }: { project: typeof projects[0]; onC
                         <div className="glass rounded-xl p-6 border border-white/5">
                             <h4 className="text-sm font-mono text-white/40 mb-4 uppercase tracking-wider">Links</h4>
                             <div className="space-y-3">
-                                <button className="w-full py-3 px-4 rounded-lg bg-electric/10 border border-electric/30 text-neon font-mono text-sm hover:bg-electric/20 transition-colors flex items-center justify-center gap-2">
-                                    <ExternalLink className="w-4 h-4" />
-                                    View Demo
-                                </button>
-                                <button className="w-full py-3 px-4 rounded-lg bg-white/5 border border-white/10 text-white/60 font-mono text-sm hover:bg-white/10 transition-colors flex items-center justify-center gap-2">
+                                <a href={project.repo} target="_blank" rel="noopener noreferrer" className="w-full py-3 px-4 rounded-lg bg-electric/10 border border-electric/30 text-neon font-mono text-sm hover:bg-electric/20 transition-colors flex items-center justify-center gap-2">
                                     <GitBranch className="w-4 h-4" />
-                                    Source Code
-                                </button>
+                                    Ver repositório
+                                    <ExternalLink className="w-4 h-4" />
+                                </a>
                             </div>
                         </div>
                     </div>

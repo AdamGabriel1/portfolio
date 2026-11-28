@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FlaskConical, ArrowUpRight, Rocket } from "lucide-react";
+import { FlaskConical, ArrowUpRight } from "lucide-react";
 import Preloader from "./sections/Preloader";
 import Hero from "./sections/Hero";
 import Lab from "./sections/Lab";
@@ -110,8 +110,8 @@ export default function Home() {
                 transition={{ delay: 0.1 }}
                 className="flex items-center gap-6 text-sm text-ghost"
               >
-                <a href="https://github.com/AdamGabriel1  " target="_blank" rel="noopener noreferrer" className="hover:text-neon transition-colors">GitHub</a>
-                <a href="https://www.linkedin.com/in/adam-gabriel-b9479b2a6/  " target="_blank" rel="noopener noreferrer" className="hover:text-neon transition-colors">LinkedIn</a>
+                <a href="https://github.com/AdamGabriel1" target="_blank" rel="noopener noreferrer" className="hover:text-neon transition-colors">GitHub</a>
+                <a href="https://www.linkedin.com/in/adam-gabriel-b9479b2a6/" target="_blank" rel="noopener noreferrer" className="hover:text-neon transition-colors">LinkedIn</a>
                 <a href="mailto:adamgabriel289@gmail.com" className="hover:text-neon transition-colors">Email</a>
                 <span className="text-white/20">|</span>
                 <a
@@ -121,14 +121,7 @@ export default function Home() {
                   <FlaskConical className="w-3.5 h-3.5" />
                   Lab
                 </a>
-                <span className="text-white/20">|</span>
-                <a
-                  href="/portfolio-v2"
-                  className="inline-flex items-center gap-1.5 text-electric hover:text-white transition-colors font-medium"
-                >
-                  <Rocket className="w-3.5 h-3.5" />
-                  v2
-                </a>
+
               </motion.div>
 
               <motion.div

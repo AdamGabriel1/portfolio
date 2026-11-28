@@ -16,10 +16,12 @@ export default function Navbar() {
     }, []);
 
     const navLinks = [
-        { name: "Home", href: "#hero", num: "00" },
-        { name: "Projetos", href: "#lab", num: "01" },
-        { name: "Stack", href: "#core", num: "02" },
-        { name: "Contato", href: "#terminal", num: "03" },
+        { name: "Home", href: "/#hero", num: "00" },
+        { name: "Projetos", href: "/#lab", num: "01" },
+        { name: "Stack", href: "/#core", num: "02" },
+        { name: "Sobre", href: "/sobre", num: "03" },
+        { name: "Currículo", href: "/curriculo", num: "04" },
+        { name: "Contato", href: "/#terminal", num: "05" },
     ];
 
     return (
