@@ -108,7 +108,7 @@ export default function Preloader({ onCompleteAction }: { onCompleteAction: () =
                                 <div className="w-3 h-3 rounded-full bg-neon animate-pulse" />
                                 <span className="font-mono text-sm text-neon tracking-widest">ADAM_GABRIEL_OS</span>
                             </div>
-                            <div className="font-mono text-xs text-ghost">v1.0.0 // BUILD 2025.02.03</div>
+                            <div className="font-mono text-xs text-ghost">v1.0.0 // BUILD 2026.11.28</div>
                         </motion.div>
 
                         {/* Terminal Window */}

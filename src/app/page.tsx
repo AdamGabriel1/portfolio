@@ -131,7 +131,7 @@ export default function Home() {
                 transition={{ delay: 0.2 }}
                 className="font-mono text-xs text-ghost/50"
               >
-                <span className="text-neon">©</span> 2025 // ADAM_GABRIEL
+                <span className="text-neon">©</span> 2026 // ADAM_GABRIEL
                 <span className="mx-2">|</span>
                 <span className="text-electric">v1.0.0</span>
               </motion.div>

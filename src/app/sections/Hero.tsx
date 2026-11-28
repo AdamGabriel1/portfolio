@@ -481,7 +481,7 @@ export default function Hero() {
                     className="font-mono text-xs text-ghost/50 text-right"
                 >
                     <div>ADAM_OS v1.0</div>
-                    <div>BUILD: 2025.02.03</div>
+                    <div>BUILD: 2026.11.28</div>
                     <div className="text-neon">DEV: ACTIVE</div>
                 </motion.div>
             </div>
