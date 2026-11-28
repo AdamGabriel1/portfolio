@@ -1,0 +1,70 @@
+---
+title: "Segurança por design: princípios que aplico em todo projeto"
+description: "Por que segurança não é uma feature adicional — é a base. Princípios práticos de threat modeling, defense in depth e least privilege que aplico em produção."
+date: 2025-07-22
+tags: ["security", "arquitetura", "devops"]
+draft: false
+lang: pt
+author: "Adam Gabriel"
+---
+
+## A premissa
+
+Segurança como adendo vira vulnerabilidade. Toda vez que "depois a gente cuida da segurança" aparece numa retrospectiva, alguém está explorando aquela falha 6 meses depois. Aplico três princípios desde o primeiro commit:
+
+1. **Threat modeling antes da primeira linha de código.**
+2. **Defense in depth — nunca uma camada única.**
+3. **Least privilege por default — negar tudo, permitir o essencial.**
+
+## Threat modeling na prática
+
+Antes de começar qualquer serviço, desenho o fluxo de dados num quadro e respondo 4 perguntas (STRIDE simplificado):
+
+- **Spoofing**: como alguém se passa por outro?
+- **Tampering**: onde dados podem ser alterados em trânsito?
+- **Repudiation**: ações podem ser negadas? Logs são imutáveis?
+- **Information disclosure**: o que vaza se uma camada for comprometida?
+
+Exemplo concreto: num serviço de billing, o fluxo `user → API → payment_gateway → DB` tem 4 pontos de spoofing possíveis. Cada um precisa de mitigação (JWT assinado, mTLS com gateway, prepared statements, encryption at rest).
+
+## Defense in depth
+
+```typescript
+// NUNCA confie em uma única validação
+async function transferMoney(req: Request) {
+  // Camada 1: schema validation (Zod)
+  const data = transferSchema.parse(await req.json());
+
+  // Camada 2: auth check (middleware já fez, mas revalida)
+  if (!req.user.canTransfer) throw new ForbiddenError();
+
+  // Camada 3: business rule (limite diário)
+  const todayTotal = await getTodayTransfers(req.user.id);
+  if (todayTotal + data.amount > req.user.dailyLimit) {
+    throw new BusinessError("daily_limit_exceeded");
+  }
+
+  // Camada 4: idempotency (evita double-spend em retry)
+  const existing = await db.transfers.findByRequestId(data.requestId);
+  if (existing) return existing;
+
+  // Camada 5: transaction atômica
+  return db.transaction(async (tx) => {
+    const transfer = await tx.transfers.create({...});
+    await tx.auditLog.create({ action: "transfer.created", actor: req.user.id });
+    return transfer;
+  });
+}
+```
+
+5 camadas. Se uma falha, as outras seguram.
+
+## Least privilege
+
+- **DB users**: app user só tem SELECT/INSERT/UPDATE nas tabelas que usa. Sem DROP, sem CREATE.
+- **IAM roles**: cada microserviço tem role própria com permissões mínimas. Billing service não acessa S3 de uploads.
+- **JWT scopes**: token carrega `scope: ["billing:read"]`, não `role: "admin"`.
+
+## Conclusão
+
+Segurança por design não é mais lento — é mais rápido, porque remediar incidente custa 10x mais que prevenir. Os 3 princípios acima cobrem 90% dos casos. Os outros 10% precisam de pen-test profissional.

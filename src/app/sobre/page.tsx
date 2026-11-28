@@ -43,6 +43,10 @@ export default function SobrePage() {
           Além do código, sou entusiasta de hardware e acompanho de perto as novidades sobre IA e o futuro da
           descentralização na internet.
         </p>
+
+        <p className="mt-8 font-mono text-sm">
+          <a href="/linha-do-tempo" className="text-neon hover:underline">Ver linha do tempo de aprendizado →</a>
+        </p>
       </div>
     </main>
   );

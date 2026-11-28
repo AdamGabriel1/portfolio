@@ -1,0 +1,60 @@
+---
+title: "Por que escolhi CachyOS (Arch, btw)"
+description: "Após anos em distros user-friendly, migrei para CachyOS. Enumero os motivos técnicos, o que ganhei e o que você deveria considerar antes de fazer o mesmo."
+date: 2025-02-12
+tags: ["linux", "arch", "cachyos"]
+draft: false
+lang: pt
+author: "Adam Gabriel"
+---
+
+## O ponto de partida
+
+Durante anos usei distribuições "user-friendly": Ubuntu, depois Fedora. Funcionavam. Mas em algum momento a curiosidade técnica ficou mais forte que a conveniência — queria entender o que acontecia por baixo do `apt install`.
+
+## Por que Arch (e não Debian-testing)
+
+Arch oferece três coisas que me convenceram:
+
+- **Rolling release real**: pacotes novos em horas/dias, não em ciclos de 6 meses.
+- **AUR**: quase tudo que existe empacotado por alguém, com patches e atualizações da comunidade.
+- **Filosofia DIY**: você monta o sistema do zero, então entende *cada* peça.
+
+O lado negro é óbvio — atualizações podem quebrar o sistema. Mas com `btrfs` + snapshots automáticos via `snapper`, o rollback é trivial.
+
+## Por que CachyOS em cima do Arch
+
+CachyOS é Arch otimizado:
+
+- Kernel custom (`linux-cachyos`) com scheduler BORE e patches de performance.
+- Repositório binário compilado com `-march=native` para arquiteturas modernas (x86-64-v3 / v4).
+- Installer gráfico (`calamares`) com suporte a ZFS, btrfs e criptografia out-of-the-box.
+- Padrões sensatos para desktop Hyprland/Wayland sem perder a essência "você manda".
+
+Para quem já queria Arch mas não queria passar 4 horas configurando Wi-Fi no `iwd`, é o caminho do meio ideal.
+
+```bash
+# Verificando otimizações do kernel CachyOS
+$ uname -r
+6.13.5-2-cachyos
+
+$ cat /proc/cmdline | tr ' ' '\n' | grep -i 'transparent\|split\|mitigations'
+mitigations=off
+split_lock_detect=off
+```
+
+## O que você deveria considerar antes
+
+CachyOS **não é** para todo mundo. Pule se:
+
+1. Você precisa de certificação FIPS ou compliance enterprise.
+2. Sua máquina é muito antiga (pré-Haswell) — v3/v4 não vai funcionar.
+3. Você não quer nunca ler um log do `journalctl`.
+
+Caso contrário, é a distro que mais me fez aprender Linux em 10 anos.
+
+## Setup final
+
+Hyprland + Waybar + Neovim + tmux + kitty. Dotfiles versionados em Git, com script Bash que instala tudo a partir de um `archinstall` mínimo. Tudo replicável em 20 minutos.
+
+> I use Arch btw. E dessa vez com motivo.

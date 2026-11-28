@@ -1,0 +1,92 @@
+---
+title: "API escalável com NestJS + PostgreSQL"
+description: "Padrões que usei para construir uma API NestJS pronta para crescer: módulos por domínio, transações via TypeORM, healthchecks, observabilidade e Docker multi-stage."
+date: 2025-06-18
+tags: ["nestjs", "postgresql", "backend", "docker"]
+draft: false
+lang: pt
+author: "Adam Gabriel"
+---
+
+## Premissa
+
+API REST com NestJS + PostgreSQL, esperando crescer de 100 para 100k requisições/dia sem refactor estrutural. O segredo não é microserviço — é **modularidade por domínio** desde o início.
+
+## Estrutura de módulos
+
+Cada domínio é um módulo NestJS autossuficiente:
+
+```
+src/
+├── modules/
+│   ├── users/
+│   │   ├── users.module.ts
+│   │   ├── users.controller.ts
+│   │   ├── users.service.ts
+│   │   ├── dto/
+│   │   └── entities/user.entity.ts
+│   ├── auth/
+│   └── orders/
+├── common/
+│   ├── filters/
+│   ├── interceptors/
+│   └── decorators/
+└── main.ts
+```
+
+## Transações explícitas com TypeORM
+
+Nunca deixe o ORM decidir quando commitar. Use `EntityManager.transaction`:
+
+```typescript
+async createUser(dto: CreateUserDto): Promise<User> {
+  return this.em.transaction(async (tx) => {
+    const user = tx.getRepository(User).create(dto);
+    await tx.getRepository(User).save(user);
+    await tx.getRepository(AuditLog).insert({
+      action: 'user.created',
+      actor: dto.actorId,
+      target: user.id,
+    });
+    return user;
+  });
+}
+```
+
+Se o `AuditLog` falhar, o usuário é rolled back. Sem dados órfãos.
+
+## Dockerfile multi-stage
+
+```dockerfile
+# build
+FROM node:22-alpine AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+RUN npm run build
+
+# runtime
+FROM node:22-alpine AS runtime
+WORKDIR /app
+COPY --from=build /app/node_modules ./node_modules
+COPY --from=build /app/dist ./dist
+COPY --from=build /app/package.json ./
+USER node
+EXPOSE 3000
+HEALTHCHECK --interval=30s CMD wget -qO- http://localhost:3000/health || exit 1
+CMD ["node", "dist/main.js"]
+```
+
+Imagem final: ~140MB. Sem `devDependencies`, sem código-fonte, rodando como user não-root.
+
+## Observabilidade mínima
+
+- `/health` → liveness (processo up).
+- `/health/ready` → readiness (DB conecta).
+- Pino para logs estruturados em JSON.
+- Prometheus exporter via `@willsoto/nestjs-prometheus`.
+
+## Conclusão
+
+NestJS bem modularizado + PostgreSQL + Docker multi-stage + healthchecks = base que escala horizontalmente sem refactor. O resto é tuning de pool de conexões e cache.

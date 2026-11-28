@@ -1,0 +1,104 @@
+---
+title: "eBPF: o kernel Linux como plataforma programável"
+description: "Introdução prática a eBPF — o que é, casos de uso reais (observabilidade, segurança, rede) e como começar com bpftrace e Cilium."
+date: 2025-09-30
+tags: ["linux", "kernel", "ebpf", "cloud-native"]
+draft: false
+lang: pt
+author: "Adam Gabriel"
+---
+
+## O que é eBPF
+
+eBPF (extended Berkeley Packet Filter) é uma VM dentro do kernel Linux que executa programas sandboxed em resposta a eventos — syscalls, network packets, tracepoints. Você escreve código em C/Rust restrito, o kernel valida (verifier) e carrega como bytecode nativo.
+
+A virada de chave: antes, modificar o kernel significava escrever módulo kernel (risco de kernel panic) ou patch e recompilar. Com eBPF, você carrega um programa em runtime sem reiniciar.
+
+## Casos de uso reais
+
+### 1. Observabilidade sem overhead
+
+Antes: `strace` adiciona 30-50% de overhead. `perf` é potente mas opaco.
+
+Com eBPF via `bpftrace`:
+
+```bash
+# Contar syscalls por processo em tempo real, sem overhead
+bpftrace -e 'tracepoint:raw_syscalls:sys_enter { @[comm] = count(); }'
+```
+
+Saída em tempo real, agrupada por processo. Zero modificação no app.
+
+### 2. Segurança runtime
+
+Cilium (eBPF para Kubernetes) implementa network policies em kernel-level. Não importa se o pod tem acesso à rede — o kernel bloqueia antes do pacote sair.
+
+```yaml
+# Cilium network policy — nega egress exceto API
+apiVersion: cilium.io/v2
+kind: CiliumNetworkPolicy
+spec:
+  endpointSelector:
+    matchLabels: { app: billing }
+  egress:
+    - toEndpoints:
+        matchLabels: { app: payment-api }
+      toPorts:
+        - ports: [{ port: "443", protocol: TCP }]
+```
+
+### 3. Rede de alta performance
+
+XDP (eXpress Data Path) permite processar packets antes de entrarem no network stack. Firewalls baseados em XDP fazem 20M+ packets/segundo num core só.
+
+## Stack típica Cloud Native
+
+```
+┌─────────────────────────────────────┐
+│         Kubernetes (Cilium)         │ ← eBPF network policies
+├─────────────────────────────────────┤
+│      Hubble (observabilidade)       │ ← eBPF flow logs
+├─────────────────────────────────────┤
+│   Tetragon (runtime security)       │ ← eBPF syscall monitoring
+├─────────────────────────────────────┤
+│      Pixie (app profiling)          │ ← eBPF auto-instrumentation
+└─────────────────────────────────────┘
+```
+
+Tudo na mesma VM eBPF, sem sidecars, sem instrumentation manual.
+
+## Como começar
+
+### bpftrace — one-liners
+
+```bash
+# Quem está abrindo arquivos?
+bpftrace -e 'tracepoint:syscalls:sys_enter_openat { @[comm] = count(); }'
+
+# Latência de read() por processo
+bpftrace -e 'tracepoint:syscalls:sys_enter_read { @start[tid] = nsecs; }
+             tracepoint:syscalls:sys_exit_read /@start[tid]/ {
+               @latency[comm] = hist(nsecs - @start[tid]);
+               delete(@start[tid]);
+             }'
+```
+
+### Cilium — substitua seu CNI
+
+```bash
+# Instalar Cilium no cluster
+cilium install --version 1.16.0
+cilium hubble enable
+```
+
+Hubble UI mostra fluxos de rede em tempo real entre pods — invaluable para debugar policies.
+
+## Limitações atuais
+
+- **Verifier rigoroso**: programas complexos são rejeitados. Precisa pensar em loops com limite conhecido.
+- **Kernel 5.4+** para a maioria dos recursos. 5.10+ para tudo moderno.
+- **Debugging difícil**: erros do verifier são opacos. `bpftool` ajuda, mas tem curva de aprendizado.
+
+## Conclusão
+
+eBPF é a mudança mais significativa no kernel Linux dos últimos 10 anos. Transforma o kernel de black box em plataforma programável — observabilidade, segurança e rede sem overhead. Se você trabalha com Cloud Native, vale a hora de estudar.

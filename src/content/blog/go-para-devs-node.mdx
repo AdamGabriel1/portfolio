@@ -1,0 +1,109 @@
+---
+title: "Go para devs Node.js: o que muda e o que vale"
+description: "Depois de 3 anos em Node.js, migrei parte do backend para Go. ComparoType system, concorrência, deploy e DX — com exemplos lado a lado."
+date: 2025-08-14
+tags: ["go", "node", "backend", "arquitetura"]
+draft: false
+lang: pt
+author: "Adam Gabriel"
+---
+
+## Por que Go
+
+Node.js é excelente para I/O-bound e time-to-market. Mas quando o serviço fica CPU-bound (parse de JSON grande, transformação de dados, crypto), a event loop trava. Go resolve isso com goroutines — concorrência real, não cooperativa.
+
+## Type system: TypeScript vs Go
+
+TypeScript é opcional em runtime — tipos desaparecem após compilação. Go tem tipos em runtime, mas é mais rígido (sem generics tão flexíveis).
+
+```typescript
+// TypeScript — flexível, mas erros só em build
+interface User { id: string; name: string }
+function getUser(id: string): Promise<User> { ... }
+```
+
+```go
+// Go — verboso, mas type-safe em runtime
+type User struct {
+    ID   string `json:"id"`
+    Name string `json:"name"`
+}
+
+func getUser(id string) (*User, error) {
+    // ...
+}
+```
+
+Go força `error` explícito em toda função que pode falhar. Chato no início, mas elimina `try/catch` silencioso.
+
+## Concorrência: async/await vs goroutines
+
+```typescript
+// Node.js — sequencial por default, paralelo exige Promise.all
+const [a, b] = await Promise.all([fetchA(), fetchB()]);
+```
+
+```go
+// Go — concorrência trivial com goroutines + channels
+func fetchBoth() (*ResultA, *ResultB, error) {
+    aCh := make(chan *ResultA)
+    bCh := make(chan *ResultB)
+    errCh := make(chan error, 2)
+
+    go func() {
+        a, err := fetchA()
+        if err != nil { errCh <- err; return }
+        aCh <- a
+    }()
+    go func() {
+        b, err := fetchB()
+        if err != nil { errCh <- err; return }
+        bCh <- b
+    }()
+
+    select {
+    case a := <-aCh:
+        b := <-bCh
+        return a, b, nil
+    case err := <-errCh:
+        return nil, nil, err
+    }
+}
+```
+
+Mais código, mas controle fino: timeout, cancelamento via `context.Context`, concorrência limitada com `sync.WaitGroup` + semaphore.
+
+## Deploy: 120MB vs 20MB
+
+- **Node.js**: imagem `node:22-alpine` ~130MB + `node_modules` ~50-100MB. Final ~200MB.
+- **Go**: binário estático compilado com `CGO_ENABLED=0` + `scratch` base. Final ~15-25MB.
+
+```dockerfile
+# Go — imagem final minimal
+FROM golang:1.22 AS build
+WORKDIR /app
+COPY go.* ./
+RUN go mod download
+COPY . .
+RUN CGO_ENABLED=0 GOOS=linux go build -o /server ./cmd/server
+
+FROM scratch
+COPY --from=build /server /server
+EXPOSE 8080
+CMD ["/server"]
+```
+
+Em Kubernetes, isso significa pod startup em 1-2s vs 8-15s do Node.js.
+
+## DX: o que perco
+
+- **Hot reload**: Node.js com `tsx watch` é instantâneo. Go precisa de `air` ou `realize`, um pouco mais lento.
+- **JSON**: `JSON.parse` é trivial em JS. Em Go, `encoding/json` funciona mas para tipos complexos precisa de `json.Unmarshal` com structs auxiliares.
+- **Bibliotecas**: npm tem dezenas de libs para tudo. Go tem menos, mas mais maduras (stdlib cobre 80% do necessário).
+
+## Quando usar cada
+
+- **Node.js**: APIs com muito I/O, protótipos rápidos, times fullstack, real-time (WebSockets).
+- **Go**: serviços CPU-bound, alta concorrência, binários pequenos, infraestrutura de rede.
+
+Não é substituição — é complemento. Meu stack atual: Node.js para BFF e APIs REST, Go para workers pesados e gateways de alto throughput.

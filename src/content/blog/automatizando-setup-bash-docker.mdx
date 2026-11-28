@@ -1,0 +1,66 @@
+---
+title: "Automatizando setup com Bash + Docker"
+description: "Como um script Bash de 200 linhas substituiu um runbook de 12 páginas e padronizou ambientes de desenvolvimento em containers reproduzíveis."
+date: 2025-04-03
+tags: ["bash", "docker", "automacao", "devops"]
+draft: false
+lang: pt
+author: "Adam Gabriel"
+---
+
+## O problema
+
+Toda vez que entrava num projeto novo, gastava uma tarde configurando: Node versão X, Go versão Y, PostgreSQL na porta 5432 mas sem conflitar com o do projeto anterior, variáveis de ambiente espalhadas em 4 arquivos. O runbook interno tinha 12 páginas. Alguém sempre esquecia um passo.
+
+## A virada de chave
+
+Substituí tudo por dois artefatos:
+
+1. Um **script Bash** que valida pré-requisitos e gera configuração.
+2. Um **docker-compose.yml** por projeto, com overrides por ambiente.
+
+```bash
+#!/usr/bin/env bash
+set -euo pipefail
+
+require() {
+  command -v "$1" >/dev/null 2>&1 || {
+    echo "missing: $1" >&2
+    exit 1
+  }
+}
+
+require docker
+require docker compose
+require git
+
+PROJECT="${1:-$(basename "$PWD")}"
+ENV_FILE=".env"
+
+if [[ ! -f "$ENV_FILE" ]]; then
+  cat > "$ENV_FILE" <<EOF
+PROJECT_NAME=$PROJECT
+POSTGRES_PORT=$((5432 + RANDOM % 100))
+NODE_ENV=development
+EOF
+  echo "generated $ENV_FILE"
+fi
+
+docker compose --env-file "$ENV_FILE" up -d
+```
+
+## Por que Bash (e não Python)
+
+Bash está em todo lugar. Nada para instalar. Erros explícitos com `set -euo pipefail`. Para scripts curtos (até ~500 linhas) é mais direto que Python e mais portátil. Acima disso, considere migrar para Go.
+
+## Resultados
+
+- Onboarding de dev novo: de ~4h para ~15min.
+- "Funciona na minha máquina" desapareceu — `docker compose up` é a fonte da verdade.
+- Variáveis de ambiente versionadas em `.env.example`, secrets via `direnv` local.
+
+## Armadilhas que peguei
+
+- `set -e` não aborta dentro de pipes. Use `set -o pipefail` sempre.
+- `[[ ]]` é mais seguro que `[ ]` (sem splitting de palavras).
+- Sempre `--env-file` explícito no `docker compose`. Senão ele lê `.env` do diretório atual e silenciosamente falha em outro path.

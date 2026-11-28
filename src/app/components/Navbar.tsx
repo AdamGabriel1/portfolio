@@ -21,7 +21,8 @@ export default function Navbar() {
         { name: "Stack", href: "/#core", num: "02" },
         { name: "Sobre", href: "/sobre", num: "03" },
         { name: "Currículo", href: "/curriculo", num: "04" },
-        { name: "Contato", href: "/#terminal", num: "05" },
+        { name: "Blog", href: "/blog", num: "05" },
+        { name: "Contato", href: "/#terminal", num: "06" },
     ];
 
     return (
