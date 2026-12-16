@@ -58,7 +58,7 @@
   }
 
   /* ---------- Scroll spy ---------- */
-  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav-link"));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link[href^="#"]'));
   var sections = navLinks
     .map(function (a) { return document.querySelector(a.getAttribute("href")); })
     .filter(Boolean);

@@ -411,17 +411,6 @@ html.reduced { scroll-behavior: auto; }
   .about-card { position: static; }
 }
 @media (max-width: 680px) {
-  .menu-toggle { display: flex; }
-  .nav-menu {
-    position: fixed; top: var(--header-h); right: 0; left: 0;
-    flex-direction: column; gap: 0;
-    background: var(--bg-alt); border-bottom: 1px solid var(--border);
-    padding: var(--space-4);
-    transform: translateY(-120%);
-    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-  }
-  .nav-menu.open { transform: translateY(0); }
-  .nav-link { display: block; padding: 0.9rem 0.5rem; font-size: 1rem; }
   .theme-toggle { margin-left: 0; }
   .hero-stats { grid-template-columns: 1fr; gap: var(--space-4); }
   .projects-grid, .skills-grid, .blog-grid, .contact-grid { grid-template-columns: 1fr; }
@@ -458,3 +447,32 @@ html.reduced { scroll-behavior: auto; }
 .cert-pager { display: flex; justify-content: center; align-items: center; gap: var(--space-4); margin-top: var(--space-6); }
 .cert-pager button:disabled { opacity: 0.4; cursor: not-allowed; }
 @media (max-width: 680px) { .cert-list { grid-template-columns: 1fr; } }
+
+/* ---------- Menu "Páginas" (submenu) ---------- */
+.nav-dropdown { position: relative; }
+.nav-dropdown details summary { list-style: none; cursor: pointer; }
+.nav-dropdown details summary::-webkit-details-marker { display: none; }
+.nav-sub {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 210;
+  min-width: 230px; padding: var(--space-2);
+  background: var(--bg-alt); border: 1px solid var(--border); border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.nav-sub a { display: block; padding: 0.6rem 0.8rem; border-radius: 8px; color: var(--muted); font-size: 0.92rem; }
+.nav-sub a:hover { color: var(--text); background: var(--surface); }
+
+/* ---------- Menu recolhível (até 1080px: o cabeçalho não cabe o menu inteiro) ---------- */
+@media (max-width: 1080px) {
+  .menu-toggle { display: flex; }
+  .nav-menu {
+    position: fixed; top: var(--header-h); right: 0; left: 0;
+    flex-direction: column; gap: 0;
+    background: var(--bg-alt); border-bottom: 1px solid var(--border);
+    padding: var(--space-4);
+    transform: translateY(-120%);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .nav-menu.open { transform: translateY(0); }
+  .nav-link { display: block; padding: 0.9rem 0.5rem; font-size: 1rem; }
+  .nav-dropdown details .nav-sub { position: static; box-shadow: none; border: 0; min-width: 0; padding: 0 0 0 var(--space-4); }
+}
