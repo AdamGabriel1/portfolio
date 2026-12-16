@@ -520,3 +520,25 @@ html.reduced { scroll-behavior: auto; }
   .nav-link { display: block; padding: 0.9rem 0.5rem; font-size: 1rem; }
   .nav-dropdown details .nav-sub { position: static; box-shadow: none; border: 0; min-width: 0; padding: 0 0 0 var(--space-4); }
 }
+
+/* processo: cartões voam para a grade conforme a rolagem (js/processo.js) */
+.proc-cena { position: relative; height: 240svh; }
+.proc-pane { position: sticky; top: 0; height: 100svh; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+.proc-glow {
+  position: absolute; left: -20%; right: -20%; bottom: -10%; height: 70%;
+  background: radial-gradient(50% 60% at 50% 100%, rgba(139, 92, 246, 0.55), rgba(139, 92, 246, 0.15) 55%, transparent 80%);
+  opacity: 0; pointer-events: none;
+}
+.proc-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(2, min(40vw, 190px)); gap: 16px; }
+.proc-card {
+  position: relative; aspect-ratio: 1 / 1.1; border-radius: 20px; overflow: hidden;
+  background: var(--surface-solid); border: 1px solid var(--border); box-shadow: var(--shadow);
+  transform-origin: 50% 50%; will-change: transform, opacity;
+}
+.proc-fill { position: absolute; inset: 0; background: var(--gradient); opacity: 0; }
+.proc-body { position: relative; z-index: 1; height: 100%; padding: 14px; display: flex; flex-direction: column; color: var(--text); transition: color 0.1s linear; }
+.proc-body h3 { margin: 0; font-family: var(--font-display); font-size: clamp(0.95rem, 2.2vw, 1.1rem); font-weight: 600; letter-spacing: -0.02em; }
+.proc-body p { margin: 8px 0 0; font-size: clamp(0.68rem, 1.5vw, 0.8rem); line-height: 1.4; color: var(--muted); }
+.proc-card.filled .proc-body { color: #fff; }
+.proc-card.filled .proc-body p { color: rgba(255, 255, 255, 0.85); }
+@media (prefers-reduced-motion: reduce) { .proc-card, .proc-fill { will-change: auto; } }
