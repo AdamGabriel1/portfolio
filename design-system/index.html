@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design system — Adam Gabriel</title>
+  <meta name="description" content="Prévia do design system usado no portfólio, no blog e no microsite da pesquisa." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="components.css" />
+  <style>
+    .amostra { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0 2rem; }
+    .swatches { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.75rem; margin: 1rem 0 2rem; }
+    .swatch { border: 1px solid var(--border); border-radius: var(--radius-sm); overflow: hidden; }
+    .swatch div { height: 56px; }
+    .swatch span { display: block; padding: 0.5rem 0.6rem; font: 0.78rem var(--font-mono); color: var(--muted); }
+    .grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#"><span class="logo" aria-hidden="true">A</span>design system</a>
+      <nav class="nav-links" aria-label="Seções">
+        <a href="#cores">Cores</a>
+        <a href="#tipografia">Tipografia</a>
+        <a href="#componentes">Componentes</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container section">
+    <p class="eyebrow">// prévia</p>
+    <h1 class="section-title">Design system</h1>
+    <p class="section-sub">Tokens e componentes do portfólio. A especificação completa está em DESIGN.md.</p>
+
+    <section id="cores" class="section" style="padding-block: 2rem">
+      <h2 class="section-title">Cores</h2>
+      <div class="swatches">
+        <div class="swatch"><div style="background: var(--bg)"></div><span>--bg</span></div>
+        <div class="swatch"><div style="background: var(--surface-solid)"></div><span>--surface-solid</span></div>
+        <div class="swatch"><div style="background: var(--text)"></div><span>--text</span></div>
+        <div class="swatch"><div style="background: var(--muted)"></div><span>--muted</span></div>
+        <div class="swatch"><div style="background: var(--electric)"></div><span>--electric</span></div>
+        <div class="swatch"><div style="background: var(--cyan)"></div><span>--cyan</span></div>
+        <div class="swatch"><div style="background: var(--gradient)"></div><span>--gradient</span></div>
+      </div>
+    </section>
+
+    <section id="tipografia" class="section" style="padding-block: 2rem">
+      <h2 class="section-title">Tipografia</h2>
+      <p style="font-size: 2rem; font-weight: 700; letter-spacing: -0.02em">Adam Gabriel Garcia de Souza</p>
+      <p class="mono" style="color: var(--muted)">Desenvolvedor full stack — Linux · NixOS · IaC · DevOps</p>
+      <p>Texto corrido em Space Grotesk, com <a href="#">link de exemplo</a> e <code>código inline</code>.</p>
+    </section>
+
+    <section id="componentes" class="section" style="padding-block: 2rem">
+      <h2 class="section-title">Componentes</h2>
+      <div class="amostra">
+        <a class="btn btn-primary" href="#">Ação primária</a>
+        <a class="btn btn-ghost" href="#">Ação secundária</a>
+        <a class="chip-link" href="#">chip-link</a>
+        <span class="tag">tag</span>
+        <span class="tag tag-featured">destaque</span>
+        <ul class="stack-list"><li>Python</li><li>NixOS</li></ul>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <p class="eyebrow">projeto</p>
+          <h3>Título do card</h3>
+          <p>Descrição curta do projeto, com o texto de apoio em --muted.</p>
+          <div class="card-links"><a href="#">Repositório ↗</a></div>
+        </article>
+        <article class="card">
+          <p class="eyebrow">post</p>
+          <h3>Título do post</h3>
+          <p class="post-meta"><span>12 min</span><span>·</span><span>2026</span></p>
+        </article>
+      </div>
+      <div class="prose" style="margin-top: 2rem">
+        <h3>Texto corrido</h3>
+        <p>Parágrafo com ritmo de leitura confortável.</p>
+        <blockquote>Citação em destaque.</blockquote>
+        <pre><code>sudo nixos-rebuild switch --flake .#maquina</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Adam Gabriel Garcia de Souza</span>
+      <a href="#">voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('tema-preferido'); } catch (e) {}
+      if (!t) t = 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      document.getElementById('theme-toggle').addEventListener('click', function () {
+        var n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', n);
+        try { localStorage.setItem('tema-preferido', n); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
