@@ -9,7 +9,7 @@
       "data": "data de emissão como texto ou null",
       "tipo": "Curso | Bootcamp/Formação | Conclusão (fallback: Curso)",
       "hash": "hash SHA-256 do PDF original",
-      "url_pdf": "URL absoluta do PDF hospedado no Pages do portfolio-completo (nunca copiado para cá)"
+      "url_pdf": "Caminho relativo do PDF dentro do site (ex.: assets/certificados/dio/certificado-dio-1.pdf)"
     }
   },
   "certificados": [
@@ -21,7 +21,7 @@
       "data": "25 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "b78ec924eecb305bedeec3c7695847be95dac209192932d7d4811b7c7aa93126",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-1.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-1.pdf"
     },
     {
       "id": "certificado-dio-2",
@@ -31,7 +31,7 @@
       "data": "26 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2263198926e2abd19287ac3ff588960e8e1150bf916605c9217d49f9e0ac33fc",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-2.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-2.pdf"
     },
     {
       "id": "certificado-dio-3",
@@ -41,7 +41,7 @@
       "data": "26 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "dd55b989613137cd147ca569a5207628c78836429a7c91f333327de89a3da02e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-3.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-3.pdf"
     },
     {
       "id": "certificado-dio-4",
@@ -51,7 +51,7 @@
       "data": "26 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "5ddcd691f150a141866e0564e1e11f0feef2375e1884b5a0756253f0d7d62d8e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-4.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-4.pdf"
     },
     {
       "id": "certificado-dio-5",
@@ -61,7 +61,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "a37c8b5490ed620d0dc4a8eb41345f583abdd6a3f018a3be9cad76a92607f244",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-5.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-5.pdf"
     },
     {
       "id": "certificado-dio-6",
@@ -71,7 +71,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "39ada595df210ea6a44a09ee9e56cff42be53c500b76c4c9fe966f358d6a0e6d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-6.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-6.pdf"
     },
     {
       "id": "certificado-dio-7",
@@ -81,7 +81,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "1efa14a7bd5ecf49a004581b821aeec5cb4aa7a5923f3ac2c9991adcc9d65d06",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-7.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-7.pdf"
     },
     {
       "id": "certificado-dio-8",
@@ -91,7 +91,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "41d2a497bded9f53d7b947d8a437bbdcc44a106c256cc622ae9673dfc809baba",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-8.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-8.pdf"
     },
     {
       "id": "certificado-dio-9",
@@ -101,7 +101,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d734d634d2a703d396a90f0c19a0442e0d52f6a452908b4c50beaf30b1819968",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-9.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-9.pdf"
     },
     {
       "id": "certificado-dio-10",
@@ -111,7 +111,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "6aa863353aa28b877ccb6ff6df382ee83864672d8364ffddefe3217051a54db0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-10.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-10.pdf"
     },
     {
       "id": "certificado-dio-11",
@@ -121,7 +121,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d3a9597650e242b619e394677a49d17483baac11228829984a090a4a3b957e67",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-11.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-11.pdf"
     },
     {
       "id": "certificado-dio-12",
@@ -131,7 +131,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "032a4e3876ea03d619d4a98eeb7d72e9efea8718d91ebf5689859ee81c85dbba",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-12.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-12.pdf"
     },
     {
       "id": "certificado-dio-13",
@@ -141,7 +141,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "3324a96a7300767fd40f5d1aaf7c1fc668d402ce0f40935ca93e091ef2dfc8b4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-13.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-13.pdf"
     },
     {
       "id": "certificado-dio-14",
@@ -151,7 +151,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "11ca7d547838bb119025eeefddf83406d832ad5f887dce657ddf0e5e4bfde44e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-14.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-14.pdf"
     },
     {
       "id": "certificado-dio-15",
@@ -161,7 +161,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "723f088d605ad08619a2d0370c48a0f0a2c885733aeddce97c64d5e91c00a7b7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-15.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-15.pdf"
     },
     {
       "id": "certificado-dio-16",
@@ -171,7 +171,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "30376105d52493fed64333961e37dbbedd3e171a8189c086f13920d10e54e399",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-16.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-16.pdf"
     },
     {
       "id": "certificado-dio-17",
@@ -181,7 +181,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "815fd1a9ee81a4a44a9c312d0e2af66d60830647bb3bc9b22c77edb430bd9f1b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-17.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-17.pdf"
     },
     {
       "id": "certificado-dio-18",
@@ -191,7 +191,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "63841b2d1516a432ee0b0f44f7f8257b6e89c556484c334586f32ddaa8620a37",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-18.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-18.pdf"
     },
     {
       "id": "certificado-dio-19",
@@ -201,7 +201,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "1535b4da75cb6eb9becd0a91f96f27f4f87015a1a3e82430771bcecf8cc346d7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-19.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-19.pdf"
     },
     {
       "id": "certificado-dio-20",
@@ -211,7 +211,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "243f729930c500718b97b54fbe41a0b85f2303da0f1a55a8d23bb2b6785277b7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-20.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-20.pdf"
     },
     {
       "id": "certificado-dio-21",
@@ -221,7 +221,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2a66114e810ad2edd317b0a2e2d1118de69e59d61e4c6f7a4fadd83f6dac2e8d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-21.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-21.pdf"
     },
     {
       "id": "certificado-dio-22",
@@ -231,7 +231,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "a2bfa400b6dc754f3dbf627b5be6345ab84f4cfe7e884eab98850b7cec10bbbb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-22.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-22.pdf"
     },
     {
       "id": "certificado-dio-23",
@@ -241,7 +241,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "504370ca8dfb4dc34b9bbc4083760814ccdf3fcb81601f5a39da7f0ce808da0c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-23.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-23.pdf"
     },
     {
       "id": "certificado-dio-24",
@@ -251,7 +251,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c494057dc82b03b880150d2fda76075680fa214abd857c46d9076afaa44f4ea4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-24.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-24.pdf"
     },
     {
       "id": "certificado-dio-25",
@@ -261,7 +261,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "020531ecdbee2363dd0b4c2c959242032901998dd4e4b37a2b01f95c94bb16c4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-25.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-25.pdf"
     },
     {
       "id": "certificado-dio-26",
@@ -271,7 +271,7 @@
       "data": "27 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d65a61d73805e607e763423651a19a0087b9a4234219ceda016f5ad2cc8e6c9d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-26.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-26.pdf"
     },
     {
       "id": "certificado-dio-27",
@@ -281,7 +281,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "fc5f7cc3837171d3924b8feb18890521896904b30c9132b46444bad9ef5524b4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-27.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-27.pdf"
     },
     {
       "id": "certificado-dio-28-ccb",
@@ -291,7 +291,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "42180dff6c5e6d49ae320c7058168b5ad0ece23de5e8fbfd29b338d670bbc939",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-28-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-28-ccb.pdf"
     },
     {
       "id": "certificado-dio-29",
@@ -301,7 +301,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "440e2da7eacf48216300302e9ca709f9e7a1cfd74769e5fe815c8836fb5717e3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-29.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-29.pdf"
     },
     {
       "id": "certificado-dio-30",
@@ -311,7 +311,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "e7fe45a52a884482f4a4a7e95b5c97dcd9951eacd1dbaa3f7e02350de54ea300",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-30.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-30.pdf"
     },
     {
       "id": "certificado-dio-31",
@@ -321,7 +321,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "e1acce0e5bf9c0d578855c6d8e049dd5f152fb9bd4dc1e856aff5690e8cde014",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-31.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-31.pdf"
     },
     {
       "id": "certificado-dio-32",
@@ -331,7 +331,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "46d1a348872b0e84d41e7c5ab5c8d51fe2c6b99605e2a886af201b2c52f980ab",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-32.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-32.pdf"
     },
     {
       "id": "certificado-dio-33",
@@ -341,7 +341,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "7f3d90b46204c81bef484ffb9c03191502ddaee56aa0c5f87e84c9ece47d07e8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-33.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-33.pdf"
     },
     {
       "id": "certificado-dio-34",
@@ -351,7 +351,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "187c4aface1e81d282ee166ac35ce4d4f6440c4e45cdc0e62b15c4087f9d6132",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-34.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-34.pdf"
     },
     {
       "id": "certificado-dio-35",
@@ -361,7 +361,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "feddb7b2310f695cfafe08ce3fe58d4e9bc556b96f574cf0932ea5f3ab967cd1",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-35.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-35.pdf"
     },
     {
       "id": "certificado-dio-36",
@@ -371,7 +371,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2063b5b4663aa1864fdcc9757acd6681de18d688090b173c70f625cdfab98a3c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-36.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-36.pdf"
     },
     {
       "id": "certificado-dio-37",
@@ -381,7 +381,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "78df07515d5e972e080f424c770cdbca0ca6c2a989e46627f8ed1bcaa08be79c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-37.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-37.pdf"
     },
     {
       "id": "certificado-dio-38",
@@ -391,7 +391,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b3216bc9f8b1bb94f39e53344b2b60d6cd9d76c5611508fe40b97081059e7fab",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-38.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-38.pdf"
     },
     {
       "id": "certificado-dio-39",
@@ -401,7 +401,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d8b3d07cd58dc3d7e38288088766baff92efa0f09b477dfa873b063fdf47741d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-39.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-39.pdf"
     },
     {
       "id": "certificado-dio-40",
@@ -411,7 +411,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "7280d84291eb736735d9958210313d20aa90d2b3e0087d0a16652a9ae028543d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-40.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-40.pdf"
     },
     {
       "id": "certificado-dio-41",
@@ -421,7 +421,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "8d3bb70ce240f832f51f3ca4fdb834e03bf901b08a131d890e25f77735e1d0ee",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-41.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-41.pdf"
     },
     {
       "id": "certificado-dio-42",
@@ -431,7 +431,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "21e89b6824b66aa766de8564c3f6f9a24c23b2742fb3f07088bc87f9fd4dc3b7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-42.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-42.pdf"
     },
     {
       "id": "certificado-dio-43",
@@ -441,7 +441,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "49fe9abb7e37fb2195ef4b518b51835b1c3d690bd2698ae6e49f90c012faec7b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-43.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-43.pdf"
     },
     {
       "id": "certificado-dio-44",
@@ -451,7 +451,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "14aab4b6bc42c5bae8c67d6bea2b019ba233103f91ccfd1681b77ea946f401ff",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-44.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-44.pdf"
     },
     {
       "id": "certificado-dio-45",
@@ -461,7 +461,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "63e5fa2110baedac74ae36402fcc0c199e3a775ec610558f0fa9bec5e7a6704d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-45.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-45.pdf"
     },
     {
       "id": "certificado-dio-46",
@@ -471,7 +471,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "e69be2d35e67f66bba08ea088460363b0d527708f0027e693285b4dec7079fa8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-46.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-46.pdf"
     },
     {
       "id": "certificado-dio-47",
@@ -481,7 +481,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b85049e7485a83560c1ffb9dc244a2e9e0f97d95f4bd3d4f6b49cdc2222cefe2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-47.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-47.pdf"
     },
     {
       "id": "certificado-dio-48",
@@ -491,7 +491,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "1281fd6ca33848d7449bc9ce1401c9aeb5411ab849ad6a392e7f44883cb365f6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-48.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-48.pdf"
     },
     {
       "id": "certificado-dio-49",
@@ -501,7 +501,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "7fc2fd92ddd7d092034ff5ad00a55d8c8864013b10c26f3f882d66706c49e95f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-49.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-49.pdf"
     },
     {
       "id": "certificado-dio-50",
@@ -511,7 +511,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c5134cfd427b591e4f1e8200f9fde05bfd270e3d10fdfefb89955b9b543ca700",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-50.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-50.pdf"
     },
     {
       "id": "certificado-dio-51",
@@ -521,7 +521,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "972ce8eae38b026376c49cc4ffbeb8fba38a554b86a5e653bd7790b23923306c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-51.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-51.pdf"
     },
     {
       "id": "certificado-dio-52",
@@ -531,7 +531,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "f71e65c892dda51dfbe437d6ec3de952d8ed3a5abd40c1bc8d2bcef31655d447",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-52.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-52.pdf"
     },
     {
       "id": "certificado-dio-53-ccb",
@@ -541,7 +541,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "9c997326606671a62d37beac0ddc45f362fcbf47128151533af4efeb97eae80c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-53-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-53-ccb.pdf"
     },
     {
       "id": "certificado-dio-54",
@@ -551,7 +551,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "3abfa5ec2dfbb9af5edd92fe4a9b333ae34836d139856f4e058134d0db1fa30e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-54.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-54.pdf"
     },
     {
       "id": "certificado-dio-55",
@@ -561,7 +561,7 @@
       "data": "28 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "9f81e42dbef607b628baab6d34ae65d92858aae9c59821d3e74e177d310f9373",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-55.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-55.pdf"
     },
     {
       "id": "certificado-dio-56",
@@ -571,7 +571,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c74e6ab21f694595408e5de8aca246522c020469b0617dc269e27c698fa09434",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-56.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-56.pdf"
     },
     {
       "id": "certificado-dio-57",
@@ -581,7 +581,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "e49fac83aa429583158a02119c4115a246026c2dd6098ce31112a27e97542a14",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-57.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-57.pdf"
     },
     {
       "id": "certificado-dio-58",
@@ -591,7 +591,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "ad6dab256780f20f37c156cdd2745b08772b5e38bde521c8cf8df78bbe2621a6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-58.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-58.pdf"
     },
     {
       "id": "certificado-dio-59",
@@ -601,7 +601,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "ff045b75f8022802853cf2ed957ba4b7176ad608c950ccb1835e774695b737d7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-59.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-59.pdf"
     },
     {
       "id": "certificado-dio-60",
@@ -611,7 +611,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "88642cfb2ecf8c36861d7bfcfe6667fd5e37ae4677dc064de2892bf263d69219",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-60.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-60.pdf"
     },
     {
       "id": "certificado-dio-61",
@@ -621,7 +621,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "0163753c07f74ffd35709579a1b3ea6c2e9e4d64f60c009317aa36fbfa9e2ddf",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-61.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-61.pdf"
     },
     {
       "id": "certificado-dio-62",
@@ -631,7 +631,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "ca0f2f0366df02b1e10226787ed86b1900cc88a24809d4727ead169726de382a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-62.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-62.pdf"
     },
     {
       "id": "certificado-dio-63",
@@ -641,7 +641,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4e9be333bd3e1ad85dff2740abeb041cb9934e62e42adc4db2e16745738a8cb6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-63.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-63.pdf"
     },
     {
       "id": "certificado-dio-64",
@@ -651,7 +651,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "f17f2bb526b37243f2068dd3003c2b0e598e48cc1bc6020e2ff04acfb33267f9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-64.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-64.pdf"
     },
     {
       "id": "certificado-dio-65",
@@ -661,7 +661,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "a36643361c16b61b354008de5c51d9e5c5fcbd91e3bd50d9942e808645221bb2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-65.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-65.pdf"
     },
     {
       "id": "certificado-dio-66",
@@ -671,7 +671,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "7b67484437b244db59c75f6bb5be207e34f75fb4305ec0e528cf512d9e069951",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-66.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-66.pdf"
     },
     {
       "id": "certificado-dio-67",
@@ -681,7 +681,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2e961fdfc94471452b441b06b62265b7bb43c950df595f6f1a5faeb06878f6e7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-67.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-67.pdf"
     },
     {
       "id": "certificado-dio-68",
@@ -691,7 +691,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "8d7f890960f83e2c277b582f22d03ecd707891c15ea46b40b6dab63a45b05567",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-68.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-68.pdf"
     },
     {
       "id": "certificado-dio-69",
@@ -701,7 +701,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "954e06b61a1f310a912d7842bf27256101ee96ccb3938ca980dfd577b2430020",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-69.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-69.pdf"
     },
     {
       "id": "certificado-dio-70",
@@ -711,7 +711,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "9920c84cf8348620ee961429756b369a8952ab30e7080bf1e7c9c51c379c7f2a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-70.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-70.pdf"
     },
     {
       "id": "certificado-dio-71",
@@ -721,7 +721,7 @@
       "data": "29 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "5d041a7a536dfb5c868e604a5bfd58b78502f0e5f9e24b7524e8c14fb35d67ee",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-71.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-71.pdf"
     },
     {
       "id": "certificado-dio-72",
@@ -731,7 +731,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "5baf7a40e06e325f5b17cd3095b9bc44b146f2a1d91d070c25f83b7f2ca2084f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-72.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-72.pdf"
     },
     {
       "id": "certificado-dio-73",
@@ -741,7 +741,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "67b2843f733ac0d9360c7248c22537920a21af968fb0e720e4f48a136cd12113",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-73.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-73.pdf"
     },
     {
       "id": "certificado-dio-74",
@@ -751,7 +751,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b5bd8083ec3b307d88b0e6620c346f87a3ec0597aaebfcea7a0ee51d6bf7aa2b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-74.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-74.pdf"
     },
     {
       "id": "certificado-dio-75",
@@ -761,7 +761,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d8071f6a91e21f013c6a9944173745e5a2ad4a3e5cbeb5235903b5cfaf4df8d8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-75.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-75.pdf"
     },
     {
       "id": "certificado-dio-76",
@@ -771,7 +771,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "21c13a4f5d5d4daf6a408a53cf7fcfa8a2ebcbc1047a6d5009186d36e1fad457",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-76.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-76.pdf"
     },
     {
       "id": "certificado-dio-77",
@@ -781,7 +781,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "e8d427408d68d96c8586104e6f3d532c2ebfb47f865715d00c14fa8e42471452",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-77.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-77.pdf"
     },
     {
       "id": "certificado-dio-78",
@@ -791,7 +791,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "21ad332074f3bf5d111ca5098a08e1617c8b66b500b706d795a7c3378c6dee37",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-78.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-78.pdf"
     },
     {
       "id": "certificado-dio-79",
@@ -801,7 +801,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "98d82979f37b5aab7d20ed5bc0c0802f1d571a16435cf2f04c5f535556ac141b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-79.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-79.pdf"
     },
     {
       "id": "certificado-dio-80",
@@ -811,7 +811,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "99cc1d877658468922b9833e07b99e7497ea2ac0401d9b1979f73954ef05b76c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-80.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-80.pdf"
     },
     {
       "id": "certificado-dio-81",
@@ -821,7 +821,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b1d5c1c7e50056c547680790fde209bf5b44525e0c207c99e39deeeeb61ee505",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-81.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-81.pdf"
     },
     {
       "id": "certificado-dio-82-ccb",
@@ -831,7 +831,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "753affd77b8fde8f2c20113ec2a25d4207389d03aec62d35da05ecc751104583",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-82-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-82-ccb.pdf"
     },
     {
       "id": "certificado-dio-83",
@@ -841,7 +841,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b537aa500ec760ce0d2ad15bfb50ee234e93d19e43bb845e4e7aeeefbd779847",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-83.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-83.pdf"
     },
     {
       "id": "certificado-dio-84",
@@ -851,7 +851,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "5b347b183ecc4d9d92653bfec6e029f16d7f0e09f91c3211ed53a136ad6ec2f7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-84.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-84.pdf"
     },
     {
       "id": "certificado-dio-85",
@@ -861,7 +861,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c7c908177d2058aaba26c93ce8b563929d91fcbcde6a98c5b1ec451f069c2cc5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-85.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-85.pdf"
     },
     {
       "id": "certificado-dio-86",
@@ -871,7 +871,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b1667bd59378ff77dc4188aab99517f8621fe5be556687ccaf8fbe56fdc28182",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-86.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-86.pdf"
     },
     {
       "id": "certificado-dio-87",
@@ -881,7 +881,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "489ec43769c998078d0c0db7c1dc35ced9a9822f722cde68eb30ac3e24861b76",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-87.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-87.pdf"
     },
     {
       "id": "certificado-dio-88",
@@ -891,7 +891,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2da712f16bcecda753e9a3a4e083ea7670b43afc8eeb3e3d1760a848a3ff27db",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-88.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-88.pdf"
     },
     {
       "id": "certificado-dio-89",
@@ -901,7 +901,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "1f971ed44b138ac0089954161d8b7a9a0581c03e87fed2c8bc6f96091946815f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-89.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-89.pdf"
     },
     {
       "id": "certificado-dio-90",
@@ -911,7 +911,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "dda4b1670e6fb18b98f9b193f05f1449dc1bad02e974041b2cbf1edda1c12880",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-90.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-90.pdf"
     },
     {
       "id": "certificado-dio-91",
@@ -921,7 +921,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "a53f50ac7b504f4f9673dc59ed25aac27b71ce593cf8a8929d37b023f2fcba94",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-91.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-91.pdf"
     },
     {
       "id": "certificado-dio-92",
@@ -931,7 +931,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c31d33e110a1341754ea11ce518891b582bdfa66d07c065c27a3db54893709ed",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-92.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-92.pdf"
     },
     {
       "id": "certificado-dio-93",
@@ -941,7 +941,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c4b9e0e3275b7a3227be184cfcee5cf4059cbebe660e370981ce1b22881d6726",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-93.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-93.pdf"
     },
     {
       "id": "certificado-dio-94",
@@ -951,7 +951,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "f83478e850317aa1e81f341eb6617ebe2bd5cf8142fe86e40de43a1b1cb80b55",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-94.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-94.pdf"
     },
     {
       "id": "certificado-dio-95",
@@ -961,7 +961,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "75377b28fcc9264e411853873bd4b06a79e9522bdd05faa113deeb0abc532a5a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-95.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-95.pdf"
     },
     {
       "id": "certificado-dio-96",
@@ -971,7 +971,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "897992ca2e15db6f3d27b4911c400a1f47c4b46da0521ec4ad5c14634661dfc2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-96.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-96.pdf"
     },
     {
       "id": "certificado-dio-97",
@@ -981,7 +981,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4e8fff65c5fa2ddbfa1df6972fd089bec3510574fd0816496dab5f866784164a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-97.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-97.pdf"
     },
     {
       "id": "certificado-dio-98",
@@ -991,7 +991,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d2bcf341e7e18ba21cebe0e2309e94ec90e63da6927d9ae8cb427c2ca51fd9bb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-98.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-98.pdf"
     },
     {
       "id": "certificado-dio-99",
@@ -1001,7 +1001,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "bc56b28d86242386b3e192e71c79c4e158a76b8940eb4fe72a7cd658047dd16f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-99.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-99.pdf"
     },
     {
       "id": "certificado-dio-100",
@@ -1011,7 +1011,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c2d381b8b43f45a394e2b4eeb6013e985e64734927d78697238f6fc9ddf3d897",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-100.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-100.pdf"
     },
     {
       "id": "certificado-dio-101",
@@ -1021,7 +1021,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4482891c1c32bfd617ab6c1108db9c78c195a413ff07b88dcd55f70cbd5e1bd1",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-101.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-101.pdf"
     },
     {
       "id": "certificado-dio-102",
@@ -1031,7 +1031,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "27d8440e5ac8662258ab6cca0fcda43b2f941a956f835fa25a56574abebd4505",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-102.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-102.pdf"
     },
     {
       "id": "certificado-dio-103",
@@ -1041,7 +1041,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "49348f99eda6659c0a63dda078ae3a04dc5c4601dd022b405b923f3e39a14578",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-103.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-103.pdf"
     },
     {
       "id": "certificado-dio-104",
@@ -1051,7 +1051,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2b3ab59c67e2bd69dd49d9c34ce55b1fc07b0f227df6e5cf677e6b57b3c79624",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-104.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-104.pdf"
     },
     {
       "id": "certificado-dio-105",
@@ -1061,7 +1061,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4e350824cc2fc97fa26b9f19e00c284820284ff1e357d8d577bf2d0f0aa80c5f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-105.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-105.pdf"
     },
     {
       "id": "certificado-dio-106",
@@ -1071,7 +1071,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "834b3250c9af414dc7fb421d0172edd77c320c0d816fee9cc874f70508da5ce7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-106.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-106.pdf"
     },
     {
       "id": "certificado-dio-107",
@@ -1081,7 +1081,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "9e5cc3f6ee8821363d0a4748892ad2c975b6400bb23a0193dcef1961098a55a8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-107.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-107.pdf"
     },
     {
       "id": "certificado-dio-108",
@@ -1091,7 +1091,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4c79734e3e7844f3d98366f555462503ac555b19f14af0625483c6e9ca2dd268",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-108.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-108.pdf"
     },
     {
       "id": "certificado-dio-109",
@@ -1101,7 +1101,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "8d11c94f35d91753b8f72dccca6f16c22873af2fb438a6aad9f286437172039c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-109.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-109.pdf"
     },
     {
       "id": "certificado-dio-110",
@@ -1111,7 +1111,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "7f5f7c2bbceb4dfe5d97dfa4772fae2e2e704b8cae3f7c6b096e48c66352a07d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-110.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-110.pdf"
     },
     {
       "id": "certificado-dio-111",
@@ -1121,7 +1121,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "de349755b03c4a413805932f5b229f0462bb483ed8c820a9be8b0696d202d838",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-111.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-111.pdf"
     },
     {
       "id": "certificado-dio-112-ccb",
@@ -1131,7 +1131,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "54765bc3f6179d4a37bbd9dc952b689782027ef6c2739fa50b23ee4034c7de13",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-112-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-112-ccb.pdf"
     },
     {
       "id": "certificado-dio-113",
@@ -1141,7 +1141,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "6d183f1a8b96a921a076b3d36855be079e577286665dc79a4da57956c6c8afcf",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-113.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-113.pdf"
     },
     {
       "id": "certificado-dio-114",
@@ -1151,7 +1151,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "f7234a75a657b3a9ee19d4651c742df2134c43fb58cd1b7670c2cfc05142b023",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-114.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-114.pdf"
     },
     {
       "id": "certificado-dio-115",
@@ -1161,7 +1161,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b244d935501c43612720daebb50500f055f54411b640cc6deaa956851a43beb0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-115.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-115.pdf"
     },
     {
       "id": "certificado-dio-116",
@@ -1171,7 +1171,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b564b81c4aab20493677cee291e93ebb3570249ce968f5bdc17afecd7db4fb3c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-116.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-116.pdf"
     },
     {
       "id": "certificado-dio-117",
@@ -1181,7 +1181,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4fe63b3f280ab32f5aef8b280aa03c8666393bb54910494f61059637610ae119",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-117.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-117.pdf"
     },
     {
       "id": "certificado-dio-118",
@@ -1191,7 +1191,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "024c10d031b101c9a09462d2e21f06554156285f2a6d32b882a4c453467e35fa",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-118.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-118.pdf"
     },
     {
       "id": "certificado-dio-119",
@@ -1201,7 +1201,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2c6f38f95baf2976aea9e3b4e3b12d8ff41a1016bdae12519705ac2d38d4a91a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-119.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-119.pdf"
     },
     {
       "id": "certificado-dio-120",
@@ -1211,7 +1211,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "8d2089d82b6ea02cd17e70a148f0b945244359c090888c8aebd3242e0650eeac",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-120.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-120.pdf"
     },
     {
       "id": "certificado-dio-121",
@@ -1221,7 +1221,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "ffb6afada7793454f546b97a7cae5e2c107ad9ba24e66d9b76cd4f20220cabd9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-121.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-121.pdf"
     },
     {
       "id": "certificado-dio-122",
@@ -1231,7 +1231,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "0bfd6fc30a31955ce1e03bf7f40e65ca11d927e6b1e3f71b866c141f038297c8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-122.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-122.pdf"
     },
     {
       "id": "certificado-dio-123",
@@ -1241,7 +1241,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "300d617265e4c98de8b590766ecf3b770d41c977641cc1536e94ea19d50eb059",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-123.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-123.pdf"
     },
     {
       "id": "certificado-dio-124",
@@ -1251,7 +1251,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d9647faa2026c464476d9069b1bf0c7ea7eb044ef7271cb926ecf80b43b5abfe",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-124.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-124.pdf"
     },
     {
       "id": "certificado-dio-125",
@@ -1261,7 +1261,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "8f0715d92edffa964e9c8fced99e0f8feecefd5d6ecacfe7128bd4ead4c12c9a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-125.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-125.pdf"
     },
     {
       "id": "certificado-dio-126",
@@ -1271,7 +1271,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "380d2dc7d374fe856f26569f4c6009a2303e6322ccc6e8950e2ab4e78cda28c8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-126.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-126.pdf"
     },
     {
       "id": "certificado-dio-127",
@@ -1281,7 +1281,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "e6139bd52e0566ca602a306c5e113f5834b5bb83bc882b37d4ebad6b76ce4ee3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-127.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-127.pdf"
     },
     {
       "id": "certificado-dio-128",
@@ -1291,7 +1291,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "56c446df72088a1c979571dbfad07e51847c43a959b4c8d7a744f7e8a51d2271",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-128.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-128.pdf"
     },
     {
       "id": "certificado-dio-129",
@@ -1301,7 +1301,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d80743314536f88194f64d86720bab289d7335ca4295289f13a514a80e1cd79b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-129.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-129.pdf"
     },
     {
       "id": "certificado-dio-130",
@@ -1311,7 +1311,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "252c82e91a6e80793191a98b0c596dc78aab9c4b84f2b4fbcd545fb0cbb13237",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-130.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-130.pdf"
     },
     {
       "id": "certificado-dio-131",
@@ -1321,7 +1321,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2447946f77c7cb7b4ead07b65145489851488afa40804c34d1b93d091914d254",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-131.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-131.pdf"
     },
     {
       "id": "certificado-dio-132",
@@ -1331,7 +1331,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4495a60169908e13279900c0d165e4bd9d7d7ec237f1bfd19190300037f5fe5b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-132.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-132.pdf"
     },
     {
       "id": "certificado-dio-133",
@@ -1341,7 +1341,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "0422b88a0d46bce23416a347f97dc0675b93fd749782835e430be02d3e043721",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-133.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-133.pdf"
     },
     {
       "id": "certificado-dio-134",
@@ -1351,7 +1351,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "840202e395e80542f07d4c12ac5271ca5d0cb3550c3ad8b251d21f89809a83db",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-134.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-134.pdf"
     },
     {
       "id": "certificado-dio-135",
@@ -1361,7 +1361,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "835510ef276e524377cb92d3ec83b889697b3551453ccdccadeb40f13e0fe15e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-135.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-135.pdf"
     },
     {
       "id": "certificado-dio-136",
@@ -1371,7 +1371,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "52c78fa07afebafdcddf8c61db6f8e23cffad82bdffc06f8916d3690e92d97c4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-136.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-136.pdf"
     },
     {
       "id": "certificado-dio-137",
@@ -1381,7 +1381,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "234b72664a625a809445eaf1aae980a8f9a8060e149a2132859b27698aa66d0c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-137.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-137.pdf"
     },
     {
       "id": "certificado-dio-138-ccb",
@@ -1391,7 +1391,7 @@
       "data": "30 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "9c6035dfbba4617d62fca2f2772847439429115fe6d01d3f23abf515767beb03",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-138-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-138-ccb.pdf"
     },
     {
       "id": "certificado-dio-139",
@@ -1401,7 +1401,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "3e0da7db2511d55a5f218972ab8327c693e32705358c0d58b92d3cd26ea49ebd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-139.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-139.pdf"
     },
     {
       "id": "certificado-dio-140",
@@ -1411,7 +1411,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "bc2ff58c85970e041924c0fada13d9c86061898ba24a88e1933f8e21c54c4f6c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-140.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-140.pdf"
     },
     {
       "id": "certificado-dio-141",
@@ -1421,7 +1421,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "bd5c8ede8a671c2905013780b142139e83de179748d5e4362dd795ceddb213b3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-141.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-141.pdf"
     },
     {
       "id": "certificado-dio-142",
@@ -1431,7 +1431,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "382cb057a4f65b657377235530c0e0ba03eeee722e65a21d1e97e067a0108032",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-142.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-142.pdf"
     },
     {
       "id": "certificado-dio-143",
@@ -1441,7 +1441,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c0c4e3dc3e680f0114c5456a294fff8e51ceb188f8e05d3fa7da97465446105b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-143.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-143.pdf"
     },
     {
       "id": "certificado-dio-144",
@@ -1451,7 +1451,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "edb04c12257356bf652a3225ea11ce024d6aef49186e79b868a207e68fb6c9ee",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-144.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-144.pdf"
     },
     {
       "id": "certificado-dio-145",
@@ -1461,7 +1461,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "5efc408746c13fe515b47a6124068d690be629837855ce14e5031eb47e619883",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-145.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-145.pdf"
     },
     {
       "id": "certificado-dio-146",
@@ -1471,7 +1471,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "31782f86cbfed227588238ec2486f7de806c585f8d01b441777429b5b47848fe",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-146.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-146.pdf"
     },
     {
       "id": "certificado-dio-147",
@@ -1481,7 +1481,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2bb70797fc984c8854f07ab31aeb8301b6ac72c4bb0570231f2d3a151d9e4409",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-147.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-147.pdf"
     },
     {
       "id": "certificado-dio-148",
@@ -1491,7 +1491,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "6b571e2a33db9f4964d64c5319e455249eeb419a14702fa65a2191bf2b9c5c40",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-148.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-148.pdf"
     },
     {
       "id": "certificado-dio-149",
@@ -1501,7 +1501,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2b773c6ffe81eb518e903f36ccbd2b8aea429d45ad9f63325e90c431d1c31fac",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-149.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-149.pdf"
     },
     {
       "id": "certificado-dio-150",
@@ -1511,7 +1511,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b5b3b8aae2cfc76b969af97627556767ae8576ec47cf968eddff98168c510f66",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-150.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-150.pdf"
     },
     {
       "id": "certificado-dio-151",
@@ -1521,7 +1521,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "857a033286313b9c46b666e0f05b13f45297f42fcdf0bfb8c1c553232e8a5e5f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-151.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-151.pdf"
     },
     {
       "id": "certificado-dio-152",
@@ -1531,7 +1531,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "c9c6c38b69300f0ef4cf56c1493e5c1ccac5f5f634a9bf6a20d9a79e3b35f22e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-152.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-152.pdf"
     },
     {
       "id": "certificado-dio-153",
@@ -1541,7 +1541,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "96baebfaa012d6708dafa81ed2b093c73c67025b3b230a3343a9bf99d8cde4bd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-153.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-153.pdf"
     },
     {
       "id": "certificado-dio-154",
@@ -1551,7 +1551,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b87945d7a16da6f793da33ef79e03b797cf241ce3f6cebf18b8ab22a7ca4cae8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-154.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-154.pdf"
     },
     {
       "id": "certificado-dio-155",
@@ -1561,7 +1561,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "f7ce42a5b379eb27dc0dd99cb6cb172594cfffc472dc24c2ea543d4ebf22afc2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-155.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-155.pdf"
     },
     {
       "id": "certificado-dio-156",
@@ -1571,7 +1571,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "49a69485b904e89c705478ea7564fd49ca860e13eb6319942f1143f3113b1c2d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-156.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-156.pdf"
     },
     {
       "id": "certificado-dio-157",
@@ -1581,7 +1581,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "430ea20dfa11127f961b45f8172ac57be57b3c46549066848edde254281a2748",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-157.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-157.pdf"
     },
     {
       "id": "certificado-dio-158-ccb",
@@ -1591,7 +1591,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "8370f59e951b5904e015b881a3428eb783f75d3bd3f01f500ed208964714c485",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-158-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-158-ccb.pdf"
     },
     {
       "id": "certificado-dio-159",
@@ -1601,7 +1601,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "9579816a4c57fdae9aa7fe26e7dca6ba6b0ec840dabe0731ce4ea1d67926f28f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-159.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-159.pdf"
     },
     {
       "id": "certificado-dio-160",
@@ -1611,7 +1611,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "de627b75c974a507394d1d05d0ef838dcc2836b7adad21f4c4d36ae06010d65e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-160.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-160.pdf"
     },
     {
       "id": "certificado-dio-161",
@@ -1621,7 +1621,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2666b38fe0086684da8595547047430223dbcea4a3a386c235a53b9bee95099c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-161.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-161.pdf"
     },
     {
       "id": "certificado-dio-162",
@@ -1631,7 +1631,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "7fd75d0ee0b5a401a259b76221337e57313736787ea399738e3acc1276b81cf0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-162.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-162.pdf"
     },
     {
       "id": "certificado-dio-163",
@@ -1641,7 +1641,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "383d4f3d09f0c495258a4a05266897f5480e24f1133e02515e971d2b429971d5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-163.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-163.pdf"
     },
     {
       "id": "certificado-dio-164",
@@ -1651,7 +1651,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "7d3ac171f6445cbd1c0936eeb549ce838491d7cbfc5914e04a5badfaaf269c1a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-164.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-164.pdf"
     },
     {
       "id": "certificado-dio-165",
@@ -1661,7 +1661,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "cc1d4cc05e7411f690a1a66b217023c8db11ca4cdf78e1af4ee2ac112fc4b1ef",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-165.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-165.pdf"
     },
     {
       "id": "certificado-dio-166",
@@ -1671,7 +1671,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4c876ef357c9bd8f9dcf03ea89d9c3764af74887cd59e4984c6aafc3e9c135a6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-166.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-166.pdf"
     },
     {
       "id": "certificado-dio-167",
@@ -1681,7 +1681,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "589c762e51a4853ff55e82761a3473f13fdcad89b08a738703e865e58a0f4208",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-167.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-167.pdf"
     },
     {
       "id": "certificado-dio-168",
@@ -1691,7 +1691,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "b525950bba4b833303d7a401b67399f24af1dc71793ccc7ff4539988501af0d5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-168.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-168.pdf"
     },
     {
       "id": "certificado-dio-169",
@@ -1701,7 +1701,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "2ffc5561c5673375d15278e80b4931846050b088feeb920f639186cb7b99416b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-169.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-169.pdf"
     },
     {
       "id": "certificado-dio-170",
@@ -1711,7 +1711,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "bc504e347793d8528f2d1915fee669b66644270b37c3aabef401210d8299f37c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-170.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-170.pdf"
     },
     {
       "id": "certificado-dio-171",
@@ -1721,7 +1721,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "91cd9ef595b1c59e6f891b66c829143bb516a31c22a938a62e7cbd19083ebd2e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-171.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-171.pdf"
     },
     {
       "id": "certificado-dio-172",
@@ -1731,7 +1731,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "02ad7bfac8fa3b960cbeacf78f9e2ea7fff6fabdd142606af677db529a03183b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-172.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-172.pdf"
     },
     {
       "id": "certificado-dio-173",
@@ -1741,7 +1741,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "98dcccccd4031114b82aebddd34a4cecb49a5a7f38d24ffce22b1baba77cc77a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-173.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-173.pdf"
     },
     {
       "id": "certificado-dio-174",
@@ -1751,7 +1751,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "e0a68821ad240c2e6553c2a7a565d17f8814e763728676a9be89edac409fdc6f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-174.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-174.pdf"
     },
     {
       "id": "certificado-dio-175",
@@ -1761,7 +1761,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "6ccee90e27ed095ec378e94be0a74b38dd917db09bf50bddd8bea30a06915ada",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-175.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-175.pdf"
     },
     {
       "id": "certificado-dio-176",
@@ -1771,7 +1771,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "d15bf1361c0be7c6579c4ad4e5ed7492bc317d253ad5922aae918500559c576a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-176.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-176.pdf"
     },
     {
       "id": "certificado-dio-177",
@@ -1781,7 +1781,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "202f21ccdb427e3897fabc1f85079326d4472ed864b904d2210de52643f25cdc",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-177.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-177.pdf"
     },
     {
       "id": "certificado-dio-178",
@@ -1791,7 +1791,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "f3c6f786f4fb6512070152f9b261f7f1c6cf173303cb1944ccc0cf766f9badde",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-178.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-178.pdf"
     },
     {
       "id": "certificado-dio-179",
@@ -1801,7 +1801,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "40cbc9e6cce34e6a372bb0ba26849002a9f69440c7e7f17852ed094812b053a6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-179.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-179.pdf"
     },
     {
       "id": "certificado-dio-180-ccb",
@@ -1811,7 +1811,7 @@
       "data": "31 de Dezembro de 2023",
       "tipo": "Bootcamp/Formação",
       "hash": "bff01573698fc77e80801375dd467c0eb95c98dc351d17c9842efe5b571871a6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-180-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-180-ccb.pdf"
     },
     {
       "id": "certificado-dio-181",
@@ -1821,7 +1821,7 @@
       "data": "01 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "8a817a46967d4293270c2d67c627e7745eb2385c79e1b13169bc4b07a0442c1a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-181.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-181.pdf"
     },
     {
       "id": "certificado-dio-182",
@@ -1831,7 +1831,7 @@
       "data": "01 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "eab1113e51cc22c5e9559e756efb4677788e83c51132f6972655baef4cb69183",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-182.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-182.pdf"
     },
     {
       "id": "certificado-dio-183",
@@ -1841,7 +1841,7 @@
       "data": "01 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "53305aa859fb95626e11f2a6b866875f46b9a70a5575e98c2b6f01cded98d365",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-183.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-183.pdf"
     },
     {
       "id": "certificado-dio-184",
@@ -1851,7 +1851,7 @@
       "data": "01 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "68109a979292cb103b487b376437bfe73e3fc9d39d11f63e5c3e0084934fdad9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-184.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-184.pdf"
     },
     {
       "id": "certificado-dio-185",
@@ -1861,7 +1861,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "352b7fb5fb8caa8c8fd0faf1aee8485501f53630bde11398e445fb0524bf7120",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-185.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-185.pdf"
     },
     {
       "id": "certificado-dio-186",
@@ -1871,7 +1871,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "0855927c3ab9a31969371848b7c66fe9dc23fc9347e6ba7c1dd8ef233571b656",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-186.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-186.pdf"
     },
     {
       "id": "certificado-dio-187",
@@ -1881,7 +1881,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "8f5ba92ca93b7e7a7e854b0af37376f3c00f033fc4c8bb4975c59d3e5b93c423",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-187.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-187.pdf"
     },
     {
       "id": "certificado-dio-188",
@@ -1891,7 +1891,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "5ff9c3d8e9a9d298796c8711f21c58506875f17a1a50fa53b52153546fba155b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-188.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-188.pdf"
     },
     {
       "id": "certificado-dio-189",
@@ -1901,7 +1901,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "a1e025792530b5966f7ef6de791f9a2428bc51bf573486490f8b4de1e6e4da61",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-189.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-189.pdf"
     },
     {
       "id": "certificado-dio-190",
@@ -1911,7 +1911,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "e49b2d4b216c82580fdb7f2881e9b1be81e8f09a4d05f1a9cf8b06564cef1e89",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-190.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-190.pdf"
     },
     {
       "id": "certificado-dio-191",
@@ -1921,7 +1921,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "d3120ace29ce8599f6a59ac5697d62cd7064c4e3ce171978624e025fd025b586",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-191.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-191.pdf"
     },
     {
       "id": "certificado-dio-192",
@@ -1931,7 +1931,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "f377a432554bff57437872a1c027e87fee6bfe7e2a71a32f2b3cbe1070692898",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-192.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-192.pdf"
     },
     {
       "id": "certificado-dio-193",
@@ -1941,7 +1941,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "8078946975a2af62b00c695be00537a3a5af4e5a25dbf09fd2294c46eb905d72",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-193.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-193.pdf"
     },
     {
       "id": "certificado-dio-194",
@@ -1951,7 +1951,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "cab7e2eb816cba46e1255eeef5d4d1221315cc8e651b0c428e94405dc40ff837",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-194.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-194.pdf"
     },
     {
       "id": "certificado-dio-195",
@@ -1961,7 +1961,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "db6c82985c9d65894f379a840a42fb1a1dd611825afe6f1e8b317495bb9916fb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-195.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-195.pdf"
     },
     {
       "id": "certificado-dio-196",
@@ -1971,7 +1971,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "75c6bfd9bef4ba668c08de975e297c63d7a1077a91690eff55a39c9aeb7887b7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-196.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-196.pdf"
     },
     {
       "id": "certificado-dio-197",
@@ -1981,7 +1981,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "89ad3dde24de26dbc1462ed098a4fa3892c45e87d9c28271a70e03fbf2d4b6ff",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-197.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-197.pdf"
     },
     {
       "id": "certificado-dio-198",
@@ -1991,7 +1991,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "4b68acc9bba86a14d870d3817241b7b3bda7bf9d85f0e382d3cbd38a4feb8bf8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-198.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-198.pdf"
     },
     {
       "id": "certificado-dio-199",
@@ -2001,7 +2001,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "b0bf328a184f0f9bd9623a33c319b178222a9f305ed9c0a7462c241221d3ec2e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-199.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-199.pdf"
     },
     {
       "id": "certificado-dio-200-ccb",
@@ -2011,7 +2011,7 @@
       "data": "02 de Janeiro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "6c2b509f01b120b52a9527598c3575af19676785e9aeb418d926fab93e7300d7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-200-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-200-ccb.pdf"
     },
     {
       "id": "certificado-dio-201",
@@ -2021,7 +2021,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "5d09b79b482e1013a4a9d2848c6a4c605bbec5201799f706b09d4cdbfe4028ce",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-201.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-201.pdf"
     },
     {
       "id": "certificado-dio-202",
@@ -2031,7 +2031,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "1bfb9db37903e4fa5dc6504f763b592aa5f0ddbcab2ad9733e2cc497999ca92a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-202.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-202.pdf"
     },
     {
       "id": "certificado-dio-203",
@@ -2041,7 +2041,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "8077ab829598197eb3fd2f02f23823f8a98a14830b5a2ffeb7e4801cf42b2e3a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-203.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-203.pdf"
     },
     {
       "id": "certificado-dio-204",
@@ -2051,7 +2051,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "ab2079522dc7595b49898c88e7339a833c8d7b3b5baf43d2566fe3ebc1d32f56",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-204.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-204.pdf"
     },
     {
       "id": "certificado-dio-205",
@@ -2061,7 +2061,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "30e680e22998c64c8e41d66498b53667db76778497c17855c4bde7368856167b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-205.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-205.pdf"
     },
     {
       "id": "certificado-dio-206",
@@ -2071,7 +2071,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "8b3fed8d2065a67082d728977b31dfe57bf5a1cdb0e32db7da172313c5f94966",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-206.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-206.pdf"
     },
     {
       "id": "certificado-dio-207",
@@ -2081,7 +2081,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "3f2b0d8648d02034be61b1db89a57515600757d8a30d318c7299cbe186249fae",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-207.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-207.pdf"
     },
     {
       "id": "certificado-dio-208",
@@ -2091,7 +2091,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "d8238d0e1a75208c624fb1425c5a44a431d8b63792fa0b7a97d4f0c3b138a247",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-208.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-208.pdf"
     },
     {
       "id": "certificado-dio-209",
@@ -2101,7 +2101,7 @@
       "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "f6a963005f1946bb7cf1e9c4c8ed5ca7518835e8c6c94e436182626a06f8ff3f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-209.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-209.pdf"
     },
     {
       "id": "certificado-dio-210",
@@ -2111,7 +2111,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "0f95b74b1fb17c5a5adcc753c6b6bb5c2542919229c1054cc2d0862349d315a6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-210.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-210.pdf"
     },
     {
       "id": "certificado-dio-211",
@@ -2121,7 +2121,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "939d186e9e0280273d6e89ec3101a5155952ecd5e80005d8ffd454efdc005133",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-211.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-211.pdf"
     },
     {
       "id": "certificado-dio-212",
@@ -2131,7 +2131,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "1578d725eab26b33a4653ddedf58b4f646d4009002acaa9baaf8441910a9f8e7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-212.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-212.pdf"
     },
     {
       "id": "certificado-dio-213",
@@ -2141,7 +2141,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "e1a041f47616dbb459de6d046e8c9ee0fbb2eaffdd32b2d9c8052c2ca0afabb0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-213.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-213.pdf"
     },
     {
       "id": "certificado-dio-214",
@@ -2151,7 +2151,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "34418fe7a01b5bf9be10eb60c67d5de1e2ee1ce3694da7ec5efc32f6245fd0cc",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-214.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-214.pdf"
     },
     {
       "id": "certificado-dio-215",
@@ -2161,7 +2161,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "2764b0138e93d2d7ffd545bc9a5de59cc2437f619bc6cdae2dc38ae8b3c67478",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-215.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-215.pdf"
     },
     {
       "id": "certificado-dio-216",
@@ -2171,7 +2171,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "8acefaae6e8d47e06869b0fd78247758963cc5a286e39a94776c4c9eccb2d8fc",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-216.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-216.pdf"
     },
     {
       "id": "certificado-dio-217",
@@ -2181,7 +2181,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "68e4b17f9c776b4c167d306c47ce50928aee0272266db47efd168178304b24d2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-217.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-217.pdf"
     },
     {
       "id": "certificado-dio-218",
@@ -2191,7 +2191,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "17ccafd64590890e46e70b162bc1a7996b85c1012927560c76c01b66130e103c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-218.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-218.pdf"
     },
     {
       "id": "certificado-dio-219",
@@ -2201,7 +2201,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "55748e879bdcdf09e7d2eb491efdf913d8602dab776607bc2bc23000412387c2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-219.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-219.pdf"
     },
     {
       "id": "certificado-dio-220",
@@ -2211,7 +2211,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "282e77956e8d07ff87943f6614104e405dfc5a9d8d89edcc0b9f2c60cad81d31",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-220.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-220.pdf"
     },
     {
       "id": "certificado-dio-221",
@@ -2221,7 +2221,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "b76de91a987fb0a8302dcd64437418c8913338ea8e019057726afda08845524e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-221.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-221.pdf"
     },
     {
       "id": "certificado-dio-222",
@@ -2231,7 +2231,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "13d36414923dfb152c5e1b8f909a11c9475abb1cbd28b0be4ac1ad7c82a1d12d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-222.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-222.pdf"
     },
     {
       "id": "certificado-dio-223",
@@ -2241,7 +2241,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "958c10f7ed481f546097057e8e66b08d8e919fe886c5cc618876e791aa90eed0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-223.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-223.pdf"
     },
     {
       "id": "certificado-dio-224",
@@ -2251,7 +2251,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "1b16608682480aa712509f9540b367a836ae84399fb8d27347ab66049a8441b1",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-224.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-224.pdf"
     },
     {
       "id": "certificado-dio-225",
@@ -2261,7 +2261,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "aa238abea3add3b0ebbe02044ccf47ab90acbf150d9ad0825f145d14be281de9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-225.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-225.pdf"
     },
     {
       "id": "certificado-dio-226",
@@ -2271,7 +2271,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "20e7839519bf980702c0ece4cac67516796afff34f91d15676869ae0472c200f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-226.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-226.pdf"
     },
     {
       "id": "certificado-dio-227",
@@ -2281,7 +2281,7 @@
       "data": "23 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "384fefbd959c51c7fb55e1e13a3d3aad15da87c3b9a840363dc3a2690c24d4a3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-227.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-227.pdf"
     },
     {
       "id": "certificado-dio-228",
@@ -2291,7 +2291,7 @@
       "data": "30 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "8713f8102b41b899ee226841c05386782bfd4fbc81e69a4bb9572bd5a8e7ffe8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-228.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-228.pdf"
     },
     {
       "id": "certificado-dio-229",
@@ -2301,7 +2301,7 @@
       "data": "30 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "35bdf78af0b749213bda62b1d746ad0dde127932e2871e430a0a5dbdef00d72f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-229.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-229.pdf"
     },
     {
       "id": "certificado-dio-230",
@@ -2311,7 +2311,7 @@
       "data": "30 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "5c3e2689d9f62c9579f6095208771608fdddda79add560ae6aa8ad2925ce5ae3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-230.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-230.pdf"
     },
     {
       "id": "certificado-dio-231",
@@ -2321,7 +2321,7 @@
       "data": "30 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "f7285392aebc25aa774e89092e89982101894b4adda1a7925bf34083e60affb0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-231.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-231.pdf"
     },
     {
       "id": "certificado-dio-232-ccb",
@@ -2331,7 +2331,7 @@
       "data": "30 de Janeiro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "be3a2968b9363a13ecc07b2bb3bce3052a3808371cd6e544a4953c8732780081",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-232-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-232-ccb.pdf"
     },
     {
       "id": "certificado-dio-233",
@@ -2341,7 +2341,7 @@
       "data": "07 de Fevereiro de 2024",
       "tipo": "Curso",
       "hash": "3beba3fa5b28246e74c9735def8849cd55c685d61302e3aebf42324730f99f78",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-233.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-233.pdf"
     },
     {
       "id": "certificado-dio-234",
@@ -2351,7 +2351,7 @@
       "data": "07 de Fevereiro de 2024",
       "tipo": "Curso",
       "hash": "43b8434ff9719f9ebd4fd09bc8553976983a31d13cb4948ccb004e0925d8b6c9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-234.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-234.pdf"
     },
     {
       "id": "certificado-dio-235",
@@ -2361,7 +2361,7 @@
       "data": "07 de Fevereiro de 2024",
       "tipo": "Curso",
       "hash": "8134ab89baf4aa9d39153d72fab179ce18203ca9049465a16fe96d23b5980737",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-235.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-235.pdf"
     },
     {
       "id": "certificado-dio-236",
@@ -2371,7 +2371,7 @@
       "data": "07 de Fevereiro de 2024",
       "tipo": "Curso",
       "hash": "b237e26930d790304f30e4ac4e57d1cc152c8c6c0a3dc8ebcb589e28d5df4196",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-236.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-236.pdf"
     },
     {
       "id": "certificado-dio-237-ccb",
@@ -2381,7 +2381,7 @@
       "data": "07 de Fevereiro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "ba333f820b51fbcbd56a8d62467dd6a43e8f77bfe2beeb5c48fa1741b3be1040",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-237-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-237-ccb.pdf"
     },
     {
       "id": "certificado-dio-238",
@@ -2391,7 +2391,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "45752e9f250b2fb8b42a7ce5dcf2b0aaaf54d6f6180db0209a825e360b6bcdee",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-238.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-238.pdf"
     },
     {
       "id": "certificado-dio-239",
@@ -2401,7 +2401,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "8d3f467ab72e5029b52369a8cb48362a6e01903da803c305aab38122226d6f0f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-239.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-239.pdf"
     },
     {
       "id": "certificado-dio-240",
@@ -2411,7 +2411,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "094f8771b0f97e9005f8dfcc476ca5ec1a443293f149c858b84a1a8ca20c48be",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-240.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-240.pdf"
     },
     {
       "id": "certificado-dio-241",
@@ -2421,7 +2421,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "55a0bcdd57ba306faef01d3d8595a96f2d4944eab30c3eef9759d5ef8af3eed0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-241.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-241.pdf"
     },
     {
       "id": "certificado-dio-242",
@@ -2431,7 +2431,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "ccb233c8c9d0f8d6055fcfa73053c6a8dbe212747d52e9451154924534074005",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-242.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-242.pdf"
     },
     {
       "id": "certificado-dio-243",
@@ -2441,7 +2441,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "7cdb36e07f0a7d9634e4626c5884726663c0f666aca72073d35b935fb0379daa",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-243.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-243.pdf"
     },
     {
       "id": "certificado-dio-244",
@@ -2451,7 +2451,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "a191e390b28429929a966c140fab009568d443dfc29aae7b1fd5703cf359d7b2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-244.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-244.pdf"
     },
     {
       "id": "certificado-dio-245",
@@ -2461,7 +2461,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "a58e41474bca574e5020eef9b9f1d0927a1a8a2dabf8b094d592254d8afd4ed8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-245.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-245.pdf"
     },
     {
       "id": "certificado-dio-246",
@@ -2471,7 +2471,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "7acad82876be7f7b9061e6eab97284413056003657c705b5023d0f692ccc135f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-246.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-246.pdf"
     },
     {
       "id": "certificado-dio-247",
@@ -2481,7 +2481,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "b8bb21fff68f0cbcced5ba481c2981e56484a4794110c395eade20778218f90e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-247.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-247.pdf"
     },
     {
       "id": "certificado-dio-248",
@@ -2491,7 +2491,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "ada03038ae0aa813efdefcd1b401fc21c92f5de87086a39e58912565bf1268d6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-248.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-248.pdf"
     },
     {
       "id": "certificado-dio-249",
@@ -2501,7 +2501,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "eb5029845855eae2e539f162a01fa40771e1097709fe932ca0a84c3d6898d20e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-249.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-249.pdf"
     },
     {
       "id": "certificado-dio-250",
@@ -2511,7 +2511,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "47380241a1f0d9197de72341835af99eb568512bbebb033c62be10ef92f734a9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-250.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-250.pdf"
     },
     {
       "id": "certificado-dio-251",
@@ -2521,7 +2521,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "22a4f63745610dae77ed52121f8457546379a7dfe8e41b87c80a155dcfd13a11",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-251.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-251.pdf"
     },
     {
       "id": "certificado-dio-252",
@@ -2531,7 +2531,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "39ee12a8e9bfbe231355b6c3b978e00a63fd9779a8fa1549308902d9497dc98d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-252.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-252.pdf"
     },
     {
       "id": "certificado-dio-253",
@@ -2541,7 +2541,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "fe82fb51caea1070533edb920e1d58a74a8d519d9f8dca301df2996304760c8c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-253.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-253.pdf"
     },
     {
       "id": "certificado-dio-254",
@@ -2551,7 +2551,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "427dcec749ed07f029d3cb4df6af858ea484f78ee00d472015923f687f34ed16",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-254.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-254.pdf"
     },
     {
       "id": "certificado-dio-255",
@@ -2561,7 +2561,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "73346bd299b45d869b9b0c0f8f270a811dfba03eb7a8397cde6749ba5a61c404",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-255.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-255.pdf"
     },
     {
       "id": "certificado-dio-256",
@@ -2571,7 +2571,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "c08e1fe8392a30a805fc9caeb84af2791ff72bec8f26c3cdd525bf4c787eeb2e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-256.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-256.pdf"
     },
     {
       "id": "certificado-dio-257",
@@ -2581,7 +2581,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "71b6f3ec747dbae4a819c7f30c232557999e438461b75bd3fb05e722d1afb885",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-257.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-257.pdf"
     },
     {
       "id": "certificado-dio-258",
@@ -2591,7 +2591,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "cf61454b6d41dd9685cf2f4ec106eb18ed908333bb93e1ccc7f40d595178c722",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-258.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-258.pdf"
     },
     {
       "id": "certificado-dio-259",
@@ -2601,7 +2601,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "423a92ce8d796f6c164edd0a7e1483a915ea20448156fb71b3fa2e775973ce14",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-259.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-259.pdf"
     },
     {
       "id": "certificado-dio-260",
@@ -2611,7 +2611,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "07c8bdf0475bda6e1b3d05b3d01095f10f0adfdef2be9c58a7ec48e30cbe2c37",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-260.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-260.pdf"
     },
     {
       "id": "certificado-dio-261",
@@ -2621,7 +2621,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "6f8f4abd278508c19324deea9149405b44b278a9516286171fe8f0ccdac0fbfc",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-261.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-261.pdf"
     },
     {
       "id": "certificado-dio-262",
@@ -2631,7 +2631,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "515ab9e9876acb24b1224d2bd0a5560c4b82f46169d260c6f44dc5da5aaa9ca2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-262.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-262.pdf"
     },
     {
       "id": "certificado-dio-263",
@@ -2641,7 +2641,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "12906f281df9299eea47c0c865bcfd71fbadae40e29d58f5da5aaf1d49f2d052",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-263.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-263.pdf"
     },
     {
       "id": "certificado-dio-264",
@@ -2651,7 +2651,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "2d0119fa920069bfa8909b6c6611cc9161aa99b3f0da4c0cd26b93fcbc391aa8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-264.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-264.pdf"
     },
     {
       "id": "certificado-dio-265",
@@ -2661,7 +2661,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "1bf466474f92abd2485fb34287677a4b05d753733489e7fc73fa0b58ef6bc2e8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-265.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-265.pdf"
     },
     {
       "id": "certificado-dio-266",
@@ -2671,7 +2671,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "51cfa2900f94fda72127bbde67389d57848c51c378c2e77bc552d583aff7d844",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-266.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-266.pdf"
     },
     {
       "id": "certificado-dio-267",
@@ -2681,7 +2681,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "191fc3b370db75ed0dcd158f5cdf17d2757e7a0e00e62464efd61d6998e3edc2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-267.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-267.pdf"
     },
     {
       "id": "certificado-dio-268",
@@ -2691,7 +2691,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "73d70a803bbf4c40586518d3f6d59f3090f9cae6ef5f15be68cb4c76ef1b1eaf",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-268.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-268.pdf"
     },
     {
       "id": "certificado-dio-269",
@@ -2701,7 +2701,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "5af9ee77e212b336daaf60f500522b02defb9007e5f8a9ecc78b10cf80c3d50c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-269.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-269.pdf"
     },
     {
       "id": "certificado-dio-270",
@@ -2711,7 +2711,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "b2b57e6bc9874d5ae780567ef6c76271b1cd285b7cc77ae7e0a5e9cba7a60429",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-270.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-270.pdf"
     },
     {
       "id": "certificado-dio-271",
@@ -2721,7 +2721,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "7c77c05cac50a47f1e8e6f4ccff5d5f16a2d2a061d3c39ed53a150fb247fa8f8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-271.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-271.pdf"
     },
     {
       "id": "certificado-dio-272-ccb",
@@ -2731,7 +2731,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "013753dbfa6943f14a1c030e423a79a604d22b286f3f07d2d21e96e6da061aff",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-272-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-272-ccb.pdf"
     },
     {
       "id": "certificado-dio-273",
@@ -2741,7 +2741,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "45f9a7b4f6e8611b6af4ac709b44245a8759e8b73eb26fca6a1afbc2aa2158be",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-273.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-273.pdf"
     },
     {
       "id": "certificado-dio-274",
@@ -2751,7 +2751,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "3c6926dda011b9afe8242589b7c126cfcaf68d0db9305725727ffc32fc3b4013",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-274.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-274.pdf"
     },
     {
       "id": "certificado-dio-275",
@@ -2761,7 +2761,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "ee959d5b788268fd8efc736a924f7efeae8164b21a4e000afa8f153faa840810",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-275.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-275.pdf"
     },
     {
       "id": "certificado-dio-276",
@@ -2771,7 +2771,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "588441128624d498d2250309bbd29892a80aef30e1a45e168430774e22c0a6fb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-276.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-276.pdf"
     },
     {
       "id": "certificado-dio-277",
@@ -2781,7 +2781,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "c43495c5569ed1e3f2444f8849a264b0d569ec664b399c3d353c6a6455515661",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-277.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-277.pdf"
     },
     {
       "id": "certificado-dio-278",
@@ -2791,7 +2791,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "4939c7390240baa4d9498d66b688518cea9f39f1c7242833f3588f229a7ecf28",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-278.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-278.pdf"
     },
     {
       "id": "certificado-dio-279",
@@ -2801,7 +2801,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "63db58f743fe5f137ddc8c9e58f44d76937bed9c16399a2ae7551ed8701636f4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-279.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-279.pdf"
     },
     {
       "id": "certificado-dio-280",
@@ -2811,7 +2811,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "1cde1d68b5dadc07bfece54eb80e8bc9afe01354b6ae4d33a9490c423d25a816",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-280.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-280.pdf"
     },
     {
       "id": "certificado-dio-281",
@@ -2821,7 +2821,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "eeaf4d3f8c9557e0c94887765854ce50db4abbb86a987e93e21ff367c450fe9f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-281.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-281.pdf"
     },
     {
       "id": "certificado-dio-282",
@@ -2831,7 +2831,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "f9b33d49bb7ee1122a73ef01bdd014e66159da7a0eb9d79f25220801ce17508e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-282.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-282.pdf"
     },
     {
       "id": "certificado-dio-283",
@@ -2841,7 +2841,7 @@
       "data": "23 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "617d3119e93f3f4a3416aa9f3e5a0186bae5a1d97d55efc79f64eadc55004cc2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-283.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-283.pdf"
     },
     {
       "id": "certificado-dio-284",
@@ -2851,7 +2851,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "db77731a5ce8e663ab3259212d0a291a294c00882418b4b3d1e2254642354788",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-284.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-284.pdf"
     },
     {
       "id": "certificado-dio-285",
@@ -2861,7 +2861,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "11486e3d9dfa8b2a4c2883b6b31f39498219976c5328aecf2768d01dfdddf89e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-285.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-285.pdf"
     },
     {
       "id": "certificado-dio-286",
@@ -2871,7 +2871,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "c138449a07b2a7389a7ba3eded885d14af22f35ebb8cb3f2f50c2751eb971b11",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-286.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-286.pdf"
     },
     {
       "id": "certificado-dio-287",
@@ -2881,7 +2881,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "9f6401685f93e1eca9d4d93f248b9e900aedf3a5b87ded3e8fddbe16e3578733",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-287.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-287.pdf"
     },
     {
       "id": "certificado-dio-288",
@@ -2891,7 +2891,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "824a8c18751048f9bf4f6cd9c291f2a8a71b04a0e1f228227937be1d2eeb73f3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-288.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-288.pdf"
     },
     {
       "id": "certificado-dio-289",
@@ -2901,7 +2901,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "a9f71d2a55afb068bad865611239ed73ab56bb12190633ee4541bc842137d413",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-289.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-289.pdf"
     },
     {
       "id": "certificado-dio-290",
@@ -2911,7 +2911,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "1580bd7b2e1cc24f79d08987d6dece9269d55681d8744b7f4b47a9233eec6d9f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-290.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-290.pdf"
     },
     {
       "id": "certificado-dio-291",
@@ -2921,7 +2921,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "91487b1bab19abe8ede7dfd8d9fe8373ca1b4298e162d209d4ec8618f9e8a584",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-291.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-291.pdf"
     },
     {
       "id": "certificado-dio-292",
@@ -2931,7 +2931,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "7f4b4981d9b071c936df87651e2349bc0a6d9de0b88ff67ef7c8843f8d9d9493",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-292.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-292.pdf"
     },
     {
       "id": "certificado-dio-293",
@@ -2941,7 +2941,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "b5bdaa681705fbdf1882c3b0b68af4c75dea1e1971a23501fafed500c0a64c2c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-293.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-293.pdf"
     },
     {
       "id": "certificado-dio-294",
@@ -2951,7 +2951,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "bdcab203296adfe7284cb7fc001f10917ce4da5e896caeca342aa7de28b3081f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-294.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-294.pdf"
     },
     {
       "id": "certificado-dio-295",
@@ -2961,7 +2961,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "f1041698c9ae9526bd6ca6940093063e22f06c2fd48678fa7e7a5c9329f92326",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-295.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-295.pdf"
     },
     {
       "id": "certificado-dio-296",
@@ -2971,7 +2971,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "6ec4467f02a79c725f5b3a791c481fbb1cc48ce90b3a8c9901da567e9b725728",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-296.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-296.pdf"
     },
     {
       "id": "certificado-dio-297",
@@ -2981,7 +2981,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "f6d7c519eba477244d906dfb3a53bf4b554eae2663731892e27199220d52ccf7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-297.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-297.pdf"
     },
     {
       "id": "certificado-dio-298-ccb",
@@ -2991,7 +2991,7 @@
       "data": "24 de Dezembro de 2024",
       "tipo": "Bootcamp/Formação",
       "hash": "adfa870aed17296974e61dcc9c4451c3d1472a7ca3e14359547dcddbe44613d2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-298-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-298-ccb.pdf"
     },
     {
       "id": "certificado-dio-299",
@@ -3001,7 +3001,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "af26a3f0483c8410026cbc8229aa9cf2d0fe70e5f3543401be7fb90dd8923c31",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-299.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-299.pdf"
     },
     {
       "id": "certificado-dio-300",
@@ -3011,7 +3011,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "ccedb5568fb52956f857aa643367cbef30f7125e86826f46fea5d32481fe62c3",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-300.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-300.pdf"
     },
     {
       "id": "certificado-dio-301",
@@ -3021,7 +3021,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "a2fc8fb6195d6848b2f2acab376021254e9626261dc3cc57d3a415ed1f8e4f34",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-301.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-301.pdf"
     },
     {
       "id": "certificado-dio-302",
@@ -3031,7 +3031,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "9380d62013b957459fbf9ae74d83abe5d0a096efa638632deff0dc17dc7d5b6e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-302.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-302.pdf"
     },
     {
       "id": "certificado-dio-303",
@@ -3041,7 +3041,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "a6954f58d5f2dabbe8894fd0a52f001e4d48b841389e0a3201af1b26fdd710d9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-303.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-303.pdf"
     },
     {
       "id": "certificado-dio-304",
@@ -3051,7 +3051,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "8876160d71cb48ba39cfbdd6c41c5e952e811d76445f5d2aa087afa224bedf49",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-304.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-304.pdf"
     },
     {
       "id": "certificado-dio-305",
@@ -3061,7 +3061,7 @@
       "data": "24 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "3eb384d4959b2a6285d64d8d3ad4ba7ca490f1fee927d61b9acae908e7cc1811",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-305.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-305.pdf"
     },
     {
       "id": "certificado-dio-306",
@@ -3071,7 +3071,7 @@
       "data": "25 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "a6cfa663755a8956222422d604515356ccee1019693d7a797e33fb256d1be6ad",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-306.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-306.pdf"
     },
     {
       "id": "certificado-dio-307",
@@ -3081,7 +3081,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "e6dfd46c570c916492a2254707b4fdda7da6d35920e6ab097794007f31111baa",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-307.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-307.pdf"
     },
     {
       "id": "certificado-dio-308",
@@ -3091,7 +3091,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "e876029d7ebf2b101548160f1bccae4643fb97f833afd782e6bbf6b05ac3a059",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-308.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-308.pdf"
     },
     {
       "id": "certificado-dio-309",
@@ -3101,7 +3101,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "751cdbcb6d503af8bb672951cb88ee2c54b5d0812f5665e5169fba978a4dfc73",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-309.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-309.pdf"
     },
     {
       "id": "certificado-dio-310",
@@ -3111,7 +3111,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "4dfb56cf92894c2c641234fa084395379b49d9688fbd93d73302660ec1b24bc5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-310.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-310.pdf"
     },
     {
       "id": "certificado-dio-311",
@@ -3121,7 +3121,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "7f9ba89ddf78555fe864d415f959e9c4a9db5999daa426e98b55b2a0b734523d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-311.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-311.pdf"
     },
     {
       "id": "certificado-dio-312",
@@ -3131,7 +3131,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "6937245bd2955f7a81ef593a30ac16be4ad0507e21c7eadc5e957c3974561d1e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-312.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-312.pdf"
     },
     {
       "id": "certificado-dio-313",
@@ -3141,7 +3141,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "896f265ab0fbfd6c1a48d0d80ae64e58638ad48b0cc3545f7f216858d48641cd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-313.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-313.pdf"
     },
     {
       "id": "certificado-dio-314",
@@ -3151,7 +3151,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "dd5e3e9cab96b91f4ad659d429ee659f8c417870279fec480f8f421bcee81715",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-314.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-314.pdf"
     },
     {
       "id": "certificado-dio-315",
@@ -3161,7 +3161,7 @@
       "data": "26 de Fevereiro de 2025",
       "tipo": "Curso",
       "hash": "e2d96f71aa40fc8450713f68ddcdfda5a6a1656095fe0ce5dcddf058e037cbe0",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-315.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-315.pdf"
     },
     {
       "id": "certificado-dio-316",
@@ -3171,7 +3171,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "c0f5d543b7c9d9c7d3008a64f9f9aa08984967d1483b16c258e0ea48f164f8f2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-316.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-316.pdf"
     },
     {
       "id": "certificado-dio-317",
@@ -3181,7 +3181,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "6ceb5985b9c04dee9832143a99bf7c08f7c7177ffb384850095505005567528e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-317.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-317.pdf"
     },
     {
       "id": "certificado-dio-318",
@@ -3191,7 +3191,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "c2ca1b95e65265fbb072da879ae0d49c246714c845f364f70160f6361aedd48d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-318.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-318.pdf"
     },
     {
       "id": "certificado-dio-319",
@@ -3201,7 +3201,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "ca453120d125e2dddafca9f8f4b1759907ac5d5c3203042fbf99979b9053fe02",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-319.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-319.pdf"
     },
     {
       "id": "certificado-dio-320",
@@ -3211,7 +3211,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "754672a6166a697b62ff263223a43e6d41be6dff2fb6bca9ffe8e3c060d67bdc",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-320.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-320.pdf"
     },
     {
       "id": "certificado-dio-321",
@@ -3221,7 +3221,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "8bc663955e4672867ef5487c4b1718248c7a1c0dac6eef70e79392e8720daf3c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-321.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-321.pdf"
     },
     {
       "id": "certificado-dio-322",
@@ -3231,7 +3231,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "a24057fef3fa6bbf3ee59f475319a90b1906d0a9cc725d4f14c5e0cb9901f0f5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-322.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-322.pdf"
     },
     {
       "id": "certificado-dio-323",
@@ -3241,7 +3241,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "93c3ba7a4114144229019553a94917f69572160d05b81e7203dad707ae0a8c50",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-323.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-323.pdf"
     },
     {
       "id": "certificado-dio-324",
@@ -3251,7 +3251,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Bootcamp/Formação",
       "hash": "dcb1e481566541af82d292199c11d2af2bfc1d0fb12527b893219c6d6f92e63e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-324.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-324.pdf"
     },
     {
       "id": "certificado-dio-325",
@@ -3261,7 +3261,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "cc4cdebd348222e4fc27965603e5a21d8f8741966cef4af205fedd11599d0141",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-325.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-325.pdf"
     },
     {
       "id": "certificado-dio-326-ccb",
@@ -3271,7 +3271,7 @@
       "data": "09 de Março de 2025",
       "tipo": "Bootcamp/Formação",
       "hash": "89c434dcc711ae48286c8affa2c4f5041edde3a05403ffd61d9cde402b853e39",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-326-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-326-ccb.pdf"
     },
     {
       "id": "certificado-dio-327",
@@ -3281,7 +3281,7 @@
       "data": "10 de Fevereiro de 2027",
       "tipo": "Curso",
       "hash": "44905648a5f559e6b43c4d04eab200a2a31bdd16a12e697b757743853287c334",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-327.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-327.pdf"
     },
     {
       "id": "certificado-dio-328",
@@ -3291,7 +3291,7 @@
       "data": "10 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "433ed92e73ea3b5fbc28d33f3dd178527eef9ed775ca3430317da097af6a377f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-328.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-328.pdf"
     },
     {
       "id": "certificado-dio-329",
@@ -3301,7 +3301,7 @@
       "data": "10 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "055c66b851b00e5b98ebab4e8426e64db098e01f364f7c3bdc8df3b9501deed8",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-329.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-329.pdf"
     },
     {
       "id": "certificado-dio-330",
@@ -3311,7 +3311,7 @@
       "data": "10 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "758ef96c2f5a47aa6f73945d2eed667cc66a724be42065749e00853603302b67",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-330.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-330.pdf"
     },
     {
       "id": "certificado-dio-331",
@@ -3321,7 +3321,7 @@
       "data": "10 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "087cad21e62624ea94ad8b6fe3482d28df9b10f104abbb5e3dd2b1bd5960114d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-331.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-331.pdf"
     },
     {
       "id": "certificado-dio-332",
@@ -3331,7 +3331,7 @@
       "data": "10 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "d245f9bd211a72365bb84b09de540f972fd9b6f0d53a56ee5bf4b410e0af6349",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-332.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-332.pdf"
     },
     {
       "id": "certificado-dio-333",
@@ -3341,7 +3341,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "c10a50aa1a3a9091c1ce1b854974e555345e5361f7919cfcf75fe681c402b2fd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-333.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-333.pdf"
     },
     {
       "id": "certificado-dio-334",
@@ -3351,7 +3351,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "5774f9c705d3b0bd247537b9e331c79ef585e11f6fa26132edbf28adf9ed862f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-334.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-334.pdf"
     },
     {
       "id": "certificado-dio-335",
@@ -3361,7 +3361,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "c61c8d0fae329caff883399d0eaee6397d1087facdf05a2fcb20a24eb06b63c4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-335.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-335.pdf"
     },
     {
       "id": "certificado-dio-336",
@@ -3371,7 +3371,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "f62820e38f71080a551693c0961311563d8f2535ec846c246a691e4923fec59f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-336.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-336.pdf"
     },
     {
       "id": "certificado-dio-337",
@@ -3381,7 +3381,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Bootcamp/Formação",
       "hash": "1a3b748030e2a5863f147f30bf8f28511217fa0e1da3e2488e3b9ac73589d475",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-337.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-337.pdf"
     },
     {
       "id": "certificado-dio-338",
@@ -3391,7 +3391,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "4559d7c3d758b46b5d1c394416fafe67c61293052fc689c620f2e697cf897590",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-338.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-338.pdf"
     },
     {
       "id": "certificado-dio-339",
@@ -3401,7 +3401,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "06912c1aa824b629c93dd93ffac53713ca1c9e003416e826f73069c2179f999e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-339.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-339.pdf"
     },
     {
       "id": "certificado-dio-340",
@@ -3411,7 +3411,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "e92660965af9fae2640bf0babd4689db114c8045fed3dd713f452252ed266939",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-340.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-340.pdf"
     },
     {
       "id": "certificado-dio-341",
@@ -3421,7 +3421,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "a9acc6550150a9c4152599f9ada7f5b5b5c3b01c44b4494dadec97fe7c2df931",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-341.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-341.pdf"
     },
     {
       "id": "certificado-dio-342",
@@ -3431,7 +3431,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "3d480c5fd008d5e52d10b5eb3f9b57daf9c36ad88b11c0d02db6bcc855c7aa24",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-342.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-342.pdf"
     },
     {
       "id": "certificado-dio-343",
@@ -3441,7 +3441,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "3401e7580daa6b7688039f25453b4c01343f60a71fbefee1ea7b991644596bdf",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-343.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-343.pdf"
     },
     {
       "id": "certificado-dio-344",
@@ -3451,7 +3451,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "418dd35e091f61ff47ba523a7fbc631cce6f7c63786066ce51ccf56aa5335a1f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-344.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-344.pdf"
     },
     {
       "id": "certificado-dio-345",
@@ -3461,7 +3461,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "dd3d359ac7296e37ad6c7fe5745eecf8ad4b4fad6364da0025d4246d1f91f62e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-345.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-345.pdf"
     },
     {
       "id": "certificado-dio-346",
@@ -3471,7 +3471,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "7a675cce844f66f7c17341bec538ff6d5c9ea8460b4ad404cb167c6a1592493c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-346.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-346.pdf"
     },
     {
       "id": "certificado-dio-347",
@@ -3481,7 +3481,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "efc01c57b6fda2501ee52e34f186f3233256bbb4ea92f5ac6d2dcf621e399b77",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-347.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-347.pdf"
     },
     {
       "id": "certificado-dio-348",
@@ -3491,7 +3491,7 @@
       "data": "11 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "930a3a5a9788faafd06c965bb530f2576a2e953d02b8c3cb60770f7807fa9667",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-348.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-348.pdf"
     },
     {
       "id": "certificado-dio-349",
@@ -3501,7 +3501,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "90f24ef450408a2a17bc4686c19d2303c3a61ea7458bd41935208ec99818a23a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-349.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-349.pdf"
     },
     {
       "id": "certificado-dio-350",
@@ -3511,7 +3511,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "97437ed674bbb5b7a9eff80b479b01967f633418e04f1d75d4ce719c23d9c2d1",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-350.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-350.pdf"
     },
     {
       "id": "certificado-dio-351",
@@ -3521,7 +3521,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "27e1b675d4db5757af5b1681bed9fbce0d733e963ec87a57ddc5982282cc7cb4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-351.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-351.pdf"
     },
     {
       "id": "certificado-dio-352",
@@ -3531,7 +3531,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "5846e895df1d30ab531e1a8ecf7d158d741df6fe16708333e6956cc0274a5a5b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-352.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-352.pdf"
     },
     {
       "id": "certificado-dio-353",
@@ -3541,7 +3541,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "00b9446f70bc0e21ef0968c1a7a3d7b62c1b5f7e07e8c7b20124298af14b4d78",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-353.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-353.pdf"
     },
     {
       "id": "certificado-dio-354",
@@ -3551,7 +3551,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "b0abd92ed59a57a27eb18772894b2b74c62c3cda970cd9c865e69402e3f446d9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-354.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-354.pdf"
     },
     {
       "id": "certificado-dio-355",
@@ -3561,7 +3561,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "a2418ef2b37dcbb6454e8d60fc653b1e94c9936ac043cf49e32d998ab88016d5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-355.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-355.pdf"
     },
     {
       "id": "certificado-dio-356",
@@ -3571,7 +3571,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "0e2d75d3ef3b223e95554cd3c98e2a174545356e4e90d4cdaab0aef5fd032ae6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-356.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-356.pdf"
     },
     {
       "id": "certificado-dio-357",
@@ -3581,7 +3581,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "d537332e68d62ef036f7a318473c35a19a358da3b39bd804509e27e060f3fb3a",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-357.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-357.pdf"
     },
     {
       "id": "certificado-dio-358",
@@ -3591,7 +3591,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "ebbf8d632994d0e9a7ca39a9dea6daf9a2bc72d9db296c0be918060f48d1b88f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-358.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-358.pdf"
     },
     {
       "id": "certificado-dio-359",
@@ -3601,7 +3601,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "8cd7bf76cbc0a65d4631df574511034a1833ca8fc04d8199867a8a1065c77716",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-359.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-359.pdf"
     },
     {
       "id": "certificado-dio-360",
@@ -3611,7 +3611,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "ee9cf9a9c8f44f91076acea93355348db338b0519c69022b94f3dc019680e5dd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-360.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-360.pdf"
     },
     {
       "id": "certificado-dio-361",
@@ -3621,7 +3621,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "77e57422073c6122d905de0875746cf8724b03d5f1b4ffc8e344fa704a48014e",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-361.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-361.pdf"
     },
     {
       "id": "certificado-dio-362",
@@ -3631,7 +3631,7 @@
       "data": "12 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "63b88e508bd32e6c5eb7490e27f478d64face351cb2eccdf1618684582760fed",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-362.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-362.pdf"
     },
     {
       "id": "certificado-dio-363",
@@ -3641,7 +3641,7 @@
       "data": "13 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "e09a43bfacfee6c0763e377766c2dc096998ba297851021a4d4c5467e637c111",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-363.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-363.pdf"
     },
     {
       "id": "certificado-dio-364",
@@ -3651,7 +3651,7 @@
       "data": "13 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "f5ff91038ea77bdf0392f190ebafa6b75148ad8f796fa12654edf04f2645a873",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-364.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-364.pdf"
     },
     {
       "id": "certificado-dio-365-ccb",
@@ -3661,7 +3661,7 @@
       "data": "13 de Fevereiro de 2026",
       "tipo": "Bootcamp/Formação",
       "hash": "c2cc67006cc859abb0677cfe9ffb605b8b711f4554dd5e2c704a731d117bf429",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/dio/certificado-dio-365-ccb.pdf"
+      "url_pdf": "assets/certificados/dio/certificado-dio-365-ccb.pdf"
     },
     {
       "id": "certificacao-rocketseat-1",
@@ -3671,7 +3671,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "41da630a957b7c3beb90159a8ed2181e38df089e1f419387f92391601f5dd65d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-rocketseat-1.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-rocketseat-1.pdf"
     },
     {
       "id": "certificacao-rocketseat-2",
@@ -3681,7 +3681,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "8128a1058fd737b05f110ca215e4c092340307c147253e2355f649e6ad16c9a6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-rocketseat-2.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-rocketseat-2.pdf"
     },
     {
       "id": "certificacao-rocketseat-3",
@@ -3691,7 +3691,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "a0ff470c0e65d2faf44b11be2db36f29dcb9762d1576b3f8a3f65524a38d2905",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-rocketseat-3.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-rocketseat-3.pdf"
     },
     {
       "id": "certificado-adam-gabriel-garcia-de-souza",
@@ -3701,7 +3701,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "827982f8d281c49885f857d4db3762adf90df4ecc22e036bcb2bebe76d3408cd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-adam-gabriel-garcia-de-souza.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-adam-gabriel-garcia-de-souza.pdf"
     },
     {
       "id": "certificado-desec-1",
@@ -3711,7 +3711,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "d7ff3c53b51b4f867092d6613c81870900330757358d8ea2373cfacd1671549b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-desec-1.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-desec-1.pdf"
     },
     {
       "id": "certificado-gyn-gi",
@@ -3721,7 +3721,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "1ba11040a2825fcc874c3060958f953163a45e8e8913e408c658b137921e7f8f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-gyn-gi.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-gyn-gi.pdf"
     },
     {
       "id": "certificado-intelbras-1",
@@ -3731,7 +3731,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "e4378a11f7d1664e9c3db1ce4b17fd8a60f96fe3d424eac4a0a3f74cd75daac4",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-1.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-1.pdf"
     },
     {
       "id": "certificado-intelbras-2",
@@ -3741,7 +3741,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "eccf56c2cf54a169023ad7d82239c881b614263d4ceb905f641fd9bf2dc7d10c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-2.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-2.pdf"
     },
     {
       "id": "certificado-intelbras-3",
@@ -3751,7 +3751,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "dccfc626d42dcf53a88fcead983b8eb37b0ad02f41f558da2e15ee02dd5f32d6",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-3.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-3.pdf"
     },
     {
       "id": "certificado-intelbras-4",
@@ -3761,7 +3761,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "6dd7785ae626ca497d90818d4594821dc20c675834e58965a05fbce5bd83f5b2",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-4.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-4.pdf"
     },
     {
       "id": "certificado-intelbras-5",
@@ -3771,7 +3771,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "755e30c0228811253e1add5b246f705f4be4bf61ddcdd01ff3b24d8fddf4fcdd",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-5.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-5.pdf"
     },
     {
       "id": "certificado-intelbras-6",
@@ -3781,7 +3781,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "4cf030e240a20384a0a114743da3fd8bc039f77cfba056cc1511d4ac3e9adb8c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-6.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-6.pdf"
     },
     {
       "id": "certificado-intelbras-7",
@@ -3791,7 +3791,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "270cc5c1d4e6815ffe0486194bea0a9c531638816733dfd801652b0216526765",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-7.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-7.pdf"
     },
     {
       "id": "certificado-intelbras-8",
@@ -3801,7 +3801,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "504e176a165b226bcf9c2b56ca63afa2e93e95007c195a66b200558763bc5ce9",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-8.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-8.pdf"
     },
     {
       "id": "certificado-intelbras-9",
@@ -3811,7 +3811,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "f01316dc8fb9e090155869dcb75d3b07d1bb26cbc00cce31b022704f5af9208d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-intelbras-9.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-intelbras-9.pdf"
     },
     {
       "id": "certificacao-dev-backend-alura",
@@ -3821,7 +3821,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "e27f49fdf6f1d59b6e07238698b8485f328baa9ca835c7784bb7097c9468974c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-dev-backend-alura.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-dev-backend-alura.pdf"
     },
     {
       "id": "certificacao-fundacao-estudar-eap-2",
@@ -3831,7 +3831,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "885d694639d248bb0cd1c065e60191d0d469aef7e7cafbd43ae66e55da5371df",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-fundacao-estudar-eap-2.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-fundacao-estudar-eap-2.pdf"
     },
     {
       "id": "certificacao-fundacao-estudar-eap",
@@ -3841,7 +3841,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "8b1de65530a81a74acf4cbd059764fbe7513f8514760be5734261959f21965a7",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-fundacao-estudar-eap.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-fundacao-estudar-eap.pdf"
     },
     {
       "id": "certificacao-udemy-baisa",
@@ -3851,7 +3851,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "102ed7281880b328a1d138282754e86632032e0777dd0ad2b0319b82fe0b9d16",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-udemy-baisa.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-udemy-baisa.pdf"
     },
     {
       "id": "certificacao-udemy-bt-saic",
@@ -3861,7 +3861,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "8b8d68a18a7cbb61bd8613d27cbc60eb33d0b9d0d86ac1f6b6b8bdb95977d1df",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-udemy-bt-saic.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-udemy-bt-saic.pdf"
     },
     {
       "id": "certificacao-udemy-cdc",
@@ -3871,7 +3871,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "f43b8bcf0fc224b36e86b5aadf66c06c60809527aa900d21778bb862a77eb500",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-udemy-cdc.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-udemy-cdc.pdf"
     },
     {
       "id": "certificacao-udemy-full-stack",
@@ -3881,7 +3881,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "5d9c972d3fb789b35d565efa041fdd36af3138fa4c30a495ca7336dd7500d45b",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-udemy-full-stack.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-udemy-full-stack.pdf"
     },
     {
       "id": "certificacao-udemy-mpwnpy",
@@ -3891,7 +3891,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "072578cd18eb1865dad01de65e0e1c1f9ff3443b1885754eb5c6fa4165e46ecb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-udemy-mpwnpy.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-udemy-mpwnpy.pdf"
     },
     {
       "id": "curso-cc50",
@@ -3901,7 +3901,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "94d7ab6439c11e9d90ead0d09cf080f66a713572a3cd5685416b5d404b64355f",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/curso-cc50.pdf"
+      "url_pdf": "assets/certificados/cursos/curso-cc50.pdf"
     },
     {
       "id": "certificado-snct-2024",
@@ -3911,7 +3911,7 @@
       "data": "2024",
       "tipo": "Curso",
       "hash": "cd9f313866522f5f76459854e5bfdeee90f2a97f2dda12c25c286c9d954356ec",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/certificado-snct-2024.pdf"
+      "url_pdf": "assets/certificados/escola/certificado-snct-2024.pdf"
     },
     {
       "id": "certificado-proex-11258",
@@ -3921,7 +3921,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "41b071fdc3dd2f6fdd2754c7d24d42c7b15c16a73d945517ec72c0082fee3a1d",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/certificado-proex-11258.pdf"
+      "url_pdf": "assets/certificados/escola/certificado-proex-11258.pdf"
     },
     {
       "id": "certificado-monitor-adam-assinado",
@@ -3931,7 +3931,7 @@
       "data": null,
       "tipo": "Curso",
       "hash": "192752d55c530d04647e090078ee795423800a1911620992f15cbe7e899518fb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/certificado-monitor-adam-assinado.pdf"
+      "url_pdf": "assets/certificados/escola/certificado-monitor-adam-assinado.pdf"
     },
     {
       "id": "332fce53-124e-4474-97b4-929702cce65c",
@@ -3941,7 +3941,7 @@
       "data": "2025",
       "tipo": "Curso",
       "hash": "2c795ef30264516657a580e952b5474924283613daf88151d05ce675bc6229f5",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/332fce53-124e-4474-97b4-929702cce65c.pdf"
+      "url_pdf": "assets/certificados/escola/332fce53-124e-4474-97b4-929702cce65c.pdf"
     },
     {
       "id": "480c89b6-008a-4e06-8c0a-34f45bf4217a",
@@ -3951,7 +3951,7 @@
       "data": "2025",
       "tipo": "Curso",
       "hash": "133e2360219faec92c5e8ae4ed0d916c89b1dc9ae6662896840e898a5de246eb",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/480c89b6-008a-4e06-8c0a-34f45bf4217a.pdf"
+      "url_pdf": "assets/certificados/escola/480c89b6-008a-4e06-8c0a-34f45bf4217a.pdf"
     },
     {
       "id": "a648cdb9-7322-4442-927b-b4b7556325e4",
@@ -3961,7 +3961,7 @@
       "data": "2025",
       "tipo": "Curso",
       "hash": "d5ae9400df2bfc1b8b2226c3d219902799d99090d681ef5cfcb85ef740f32962",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/a648cdb9-7322-4442-927b-b4b7556325e4.pdf"
+      "url_pdf": "assets/certificados/escola/a648cdb9-7322-4442-927b-b4b7556325e4.pdf"
     },
     {
       "id": "d57b9727-4974-4c58-8143-e73ec183aacf",
@@ -3971,7 +3971,7 @@
       "data": "2025",
       "tipo": "Curso",
       "hash": "189776a6880f0bcf3d3cde1b509af9749f8cf854d21335c465fc0dc4205e6e82",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/escola/d57b9727-4974-4c58-8143-e73ec183aacf.pdf"
+      "url_pdf": "assets/certificados/escola/d57b9727-4974-4c58-8143-e73ec183aacf.pdf"
     },
     {
       "id": "certificado-exame-ia-pratica",
@@ -3981,7 +3981,7 @@
       "data": null,
       "tipo": "Conclusão",
       "hash": "22d331be8e2580ef0c7e9f0ee45ed2fe7edce01012ca0535c956e103b6671b48",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificado-exame-ia-pratica.pdf"
+      "url_pdf": "assets/certificados/cursos/certificado-exame-ia-pratica.pdf"
     },
     {
       "id": "certificacao-linux-foundation-lfd110",
@@ -3991,7 +3991,7 @@
       "data": "27 de abril de 2025",
       "tipo": "Curso",
       "hash": "f1605b68e73c2ff6d260b4737a511598da0eae016200537f67552ff7d281271c",
-      "url_pdf": "https://adamgabriel1.github.io/portfolio-completo/assets/certificados/cursos/certificacao-linux-foundation-lfd110.pdf"
+      "url_pdf": "assets/certificados/cursos/certificacao-linux-foundation-lfd110.pdf"
     }
   ]
 }

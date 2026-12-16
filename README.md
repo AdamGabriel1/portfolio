@@ -52,9 +52,8 @@ index.html            — markup semântico (pt-BR)
 css/style.css         — design tokens em variáveis, tema claro/escuro, responsivo
 js/main.js            — interações, com respeito a prefers-reduced-motion
 js/certificados.js    — catálogo de certificados: busca, filtro por origem, paginação
-dados/certificacoes.json — 635 certificados (DIO, Cursos, Escola), sem CPF;
-                        os PDFs não são copiados, cada item linka para a URL
-                        hospedada no portfolio-completo
+dados/certificacoes.json — certificados (DIO, Cursos, Escola), sem CPF
+assets/certificados/  — PDFs dos certificados linkados pelo catálogo (398 arquivos, ~56 MB)
 .nojekyll             — desativa Jekyll (GitHub Pages)
 ```
 
