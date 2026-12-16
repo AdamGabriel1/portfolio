@@ -29,18 +29,10 @@ um aviso; o resto do site funciona normalmente.
 
 O arquivo `.nojekyll` na raiz já evita o processamento Jekyll.
 
-## Placeholders a preencher
+## Conteúdo a revisar
 
-| Onde | Placeholder |
-|------|-------------|
-| Seção "Sobre mim", card `$ whoami` | `[ADICIONE SUA LOCALIZAÇÃO — CIDADE/UF]` |
-
-Observações (não são placeholders, mas convêm saber):
-- Os cards da seção **Blog** apontam para a página inicial do blog
-  (`https://adamgabriel1.github.io/blog/`). Se quiser linkar cada post
-  diretamente, substitua o `href` de cada card pela URL do post.
-- O cargo exibido ("Desenvolvedor full stack") é a auto-descrição usada nos
-  projetos originais; ajuste se quiser um título mais específico.
+- O cargo exibido ("Desenvolvedor full stack") é uma auto-descrição; ajuste se quiser um título mais específico.
+- Os cards da seção **Blog** apontam para os posts reais em `https://adamgabriel1.github.io/blog/post.html?post=...`. Se publicar um post novo, adicione um card com o mesmo padrão.
 
 ## Bibliotecas usadas
 
