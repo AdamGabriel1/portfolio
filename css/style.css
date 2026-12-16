@@ -246,6 +246,7 @@ body.has-cursor, body.has-cursor a, body.has-cursor button { cursor: none; }
 .section-alt { background: var(--bg-alt); }
 .section-head { margin-bottom: var(--space-12); }
 .eyebrow { color: var(--cyan); font-size: 0.85rem; letter-spacing: 0.12em; margin-bottom: var(--space-2); }
+.eyebrow::before { content: "> "; color: var(--pink); }
 .section-head h2 {
   font-size: clamp(1.9rem, 5vw, 3rem); letter-spacing: -0.02em; line-height: 1.1;
 }
