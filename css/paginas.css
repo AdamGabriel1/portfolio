@@ -1,0 +1,81 @@
+/* ============================================================
+   Páginas internas do portfólio (certificados, projetos, pesquisa,
+   trajetória, OFS). Base visual vem de design-system/.
+   ============================================================ */
+
+.pagina { padding-block: var(--space-12) var(--space-16); }
+.pagina-head { margin-bottom: var(--space-8); }
+.pagina-head h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: var(--space-4); }
+.pagina-head .section-sub { margin-top: var(--space-2); }
+.voltar { display: inline-block; margin-bottom: var(--space-6); font-family: var(--font-mono); font-size: 0.85rem; color: var(--cyan-text); }
+
+/* Barra de busca e filtros */
+.filtros { display: flex; flex-wrap: wrap; gap: var(--space-3); align-items: center; margin-bottom: var(--space-4); }
+.filtros input, .filtros select {
+  min-height: 44px; padding: 0 var(--space-4);
+  background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: var(--radius);
+  font: inherit;
+}
+.filtros input { flex: 1 1 260px; }
+.filtros input:focus-visible, .filtros select:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-6); }
+.chip {
+  min-height: 40px; padding: 0 var(--space-4); border-radius: 999px; cursor: pointer;
+  background: transparent; color: var(--muted); border: 1px solid var(--border); font: inherit;
+}
+.chip:hover { color: var(--text); border-color: var(--electric); }
+.chip[aria-pressed="true"] { color: var(--text); border-color: var(--cyan); background: var(--surface); }
+.contador { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); margin-bottom: var(--space-4); }
+.aviso-dados { color: var(--pink); }
+
+/* Grades de cards */
+.grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--space-4); }
+.grade .card h3 a { color: var(--text); }
+.grade .card h3 a:hover { color: var(--electric); text-decoration: none; }
+.card-meta { font-family: var(--font-mono); font-size: 0.78rem; color: var(--muted); }
+
+/* Paginação */
+.pager { display: flex; justify-content: center; align-items: center; gap: var(--space-4); margin-top: var(--space-8); }
+.pager button:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* Pesquisa: blocos de conteúdo */
+.bloco { margin-bottom: var(--space-12); }
+.bloco h2 { font-size: 1.5rem; margin-bottom: var(--space-4); }
+.metadados { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--space-4); margin-bottom: var(--space-8); }
+.metadados div { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: var(--space-4); }
+.metadados dt { font-family: var(--font-mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+.metadados dd { margin: var(--space-1) 0 0; }
+.lista-simples li { padding: var(--space-3) 0; border-bottom: 1px dashed var(--border); color: var(--muted); }
+.lista-simples li strong { color: var(--text); }
+.destaque-valor { font-family: var(--font-mono); color: var(--cyan-text); font-weight: 700; }
+.resumo-texto { color: var(--muted); max-width: 72ch; line-height: 1.75; }
+
+/* Linha do tempo */
+.timeline { position: relative; max-width: 760px; padding-left: var(--space-8); }
+.timeline::before {
+  content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px;
+  background: linear-gradient(var(--electric), var(--cyan)); border-radius: 2px;
+}
+.timeline-item { position: relative; padding-bottom: var(--space-8); }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-dot {
+  position: absolute; left: calc(-1 * var(--space-8) + 1px); top: 8px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--bg); border: 3px solid var(--electric); box-shadow: 0 0 14px rgba(139, 92, 246, 0.6);
+}
+.timeline-date { color: var(--cyan-text); font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 0.1em; text-transform: uppercase; }
+.timeline-item h2 { font-size: 1.15rem; margin: var(--space-1) 0 var(--space-2); }
+.timeline-item p { color: var(--muted); max-width: 60ch; }
+
+/* Ecossistema OFS */
+.ofs-hero { display: flex; gap: var(--space-6); align-items: center; flex-wrap: wrap; margin-bottom: var(--space-8); }
+.ofs-hero img { width: 96px; height: 96px; }
+.ofs-hero p { color: var(--muted); max-width: 60ch; margin: 0; }
+.grafico { min-height: 120px; margin: var(--space-2) 0; }
+.grafico svg { width: 100%; }
+
+@media (max-width: 680px) {
+  .timeline { padding-left: var(--space-6); }
+  .timeline-item { padding-bottom: var(--space-6); }
+  .timeline-dot { left: calc(-1 * var(--space-6) + 1px); }
+}

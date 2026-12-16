@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ecossistema OFS — Adam Gabriel Garcia de Souza</title>
+  <meta name="description" content="Linguagem OFS (Obsidian Fault Script): playground, bibliotecas, exercícios e histórico de desempenho." />
+  <meta name="theme-color" content="#0a0812" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="design-system/tokens.css" />
+  <link rel="stylesheet" href="design-system/components.css" />
+  <link rel="stylesheet" href="css/paginas.css" />
+</head>
+<body data-pagina="ofs">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">A</span>adam.dev</a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="certificados.html">Certificados</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="pesquisa.html">Pesquisa</a>
+        <a href="trajetoria.html">Trajetória</a>
+        <a href="ofs.html" aria-current="page">OFS</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="container pagina">
+
+    <a class="voltar" href="index.html">← voltar ao portfólio</a>
+    <div class="ofs-hero">
+      <img src="img/ofs.png" alt="Logo da linguagem OFS" />
+      <div>
+        <p class="eyebrow">// ecossistema</p>
+        <h1>OFS — Obsidian Fault Script</h1>
+        <p>Linguagem de programação do projeto OFS, com playground no navegador, bibliotecas no gerenciador Quarry, exercícios resolvidos e medições de desempenho a cada commit.</p>
+      </div>
+    </div>
+    <div class="card-links" style="flex-wrap: wrap; gap: var(--space-4); margin-bottom: var(--space-12)">
+      <a class="btn btn-primary" href="https://adamgabriel1.github.io/ofs-central/">Central OFS ↗</a>
+      <a class="btn btn-ghost" href="https://adamgabriel1.github.io/ofsplay/">Playground ↗</a>
+      <a class="btn btn-ghost" href="https://adamgabriel1.github.io/ofs-libs/catalogo/">Bibliotecas ↗</a>
+    </div>
+    <section class="bloco">
+      <h2>Histórico de desempenho</h2>
+      <p class="section-sub">Soma das medianas de cada commit (menor é melhor). Gerado por workflows do GitHub Actions.</p>
+      <div class="card" style="margin-top: var(--space-6)">
+        <h3>Linguagem</h3>
+        <div id="ofs-grafico-linguagem" class="grafico"></div>
+        <p id="ofs-info-linguagem" class="card-meta"></p>
+      </div>
+      <div class="card" style="margin-top: var(--space-4)">
+        <h3>Bibliotecas (ofs-libs)</h3>
+        <div id="ofs-grafico-libs" class="grafico"></div>
+        <p id="ofs-info-libs" class="card-meta"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Adam Gabriel Garcia de Souza</span>
+      <a href="index.html">voltar ao início ↑</a>
+    </div>
+  </footer>
+  <script src="js/paginas.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Certificados — Adam Gabriel Garcia de Souza</title>
+  <meta name="description" content="Catálogo de certificados de DIO, cursos e escola, com busca, filtros e paginação." />
+  <meta name="theme-color" content="#0a0812" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="design-system/tokens.css" />
+  <link rel="stylesheet" href="design-system/components.css" />
+  <link rel="stylesheet" href="css/paginas.css" />
+</head>
+<body data-pagina="certificados">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo" aria-hidden="true">A</span>adam.dev</a>
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="certificados.html" aria-current="page">Certificados</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="pesquisa.html">Pesquisa</a>
+        <a href="trajetoria.html">Trajetória</a>
+        <a href="ofs.html">OFS</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo" class="container pagina">
+
+    <header class="pagina-head">
+      <a class="voltar" href="index.html">← voltar ao portfólio</a>
+      <p class="eyebrow">// certificados</p>
+      <h1>Certificados</h1>
+      <p class="section-sub">Catálogo com busca e filtros. Cada item abre o PDF original.</p>
+    </header>
+    <div class="chips" role="group" aria-label="Filtrar por origem">
+      <button type="button" class="chip" data-origem="" aria-pressed="true">Todos</button>
+      <button type="button" class="chip" data-origem="DIO" aria-pressed="false">DIO</button>
+      <button type="button" class="chip" data-origem="Cursos" aria-pressed="false">Cursos</button>
+      <button type="button" class="chip" data-origem="Escola" aria-pressed="false">Escola</button>
+    </div>
+    <div class="filtros">
+      <input id="busca" type="search" placeholder="Buscar por título ou instituição" aria-label="Buscar certificados" />
+      <select id="ano" aria-label="Filtrar por ano"><option value="">Todos os anos</option></select>
+    </div>
+    <p id="contador" class="contador" aria-live="polite"></p>
+    <p id="erro" class="aviso-dados" hidden>Não foi possível carregar os certificados. Use um servidor local.</p>
+    <div id="lista" class="grade"></div>
+    <nav id="pager" class="pager" aria-label="Paginação">
+      <button type="button" id="prev" class="btn btn-ghost">Anterior</button>
+      <span id="pagina-atual" class="mono"></span>
+      <button type="button" id="next" class="btn btn-ghost">Próximo</button>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <span>© 2026 Adam Gabriel Garcia de Souza</span>
+      <a href="index.html">voltar ao início ↑</a>
+    </div>
+  </footer>
+  <script src="js/paginas.js"></script>
+</body>
+</html>
