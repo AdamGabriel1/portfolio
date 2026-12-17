@@ -542,3 +542,35 @@ html.reduced { scroll-behavior: auto; }
 .proc-card.filled .proc-body { color: #fff; }
 .proc-card.filled .proc-body p { color: rgba(255, 255, 255, 0.85); }
 @media (prefers-reduced-motion: reduce) { .proc-card, .proc-fill { will-change: auto; } }
+
+/* anel de tecnologias na seção Stack (js/stack-orbit.js); classes com prefixo so- */
+.so-wrap { position: relative; height: 420px; overflow: hidden; margin: var(--space-4) 0 var(--space-12); }
+.so-scale { position: absolute; top: 0; left: 50%; width: 640px; height: 420px; margin-left: -320px; transform: scale(var(--so-s, 1)); transform-origin: 50% 0; }
+.so-scene { position: absolute; inset: 0; perspective: 1100px; perspective-origin: 50% 50%; pointer-events: none; }
+.so-ring { position: absolute; left: 320px; top: 210px; width: 0; height: 0; transform-style: preserve-3d; }
+.so-orb { position: absolute; left: 0; top: 0; transform-style: preserve-3d; transform: rotateX(15.7deg) rotateZ(-2.8deg); }
+.so-spin { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+.so-spin > .so-pnl { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+.so-path { position: absolute; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--border); clip-path: inset(0 0 50% 0); }
+.so-st { position: absolute; overflow: hidden; }
+.so-slice { position: absolute; top: 0; }
+.so-pn { position: absolute; left: 0; top: 0; border-radius: 14px; overflow: hidden; }
+.so-glass { background: var(--surface-solid); box-shadow: inset 0 0 0 1px var(--border); }
+.so-drk { background: linear-gradient(90deg, var(--surface-solid), var(--electric)); }
+.so-tile { box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.12); }
+.so-t-m { background: linear-gradient(160deg, var(--electric), var(--pink)); }
+.so-t-n { background: linear-gradient(160deg, var(--cyan), var(--electric)); }
+.so-t-h { background: linear-gradient(160deg, var(--pink), #3b2a6b); }
+.so-ct { position: absolute; inset: 0; }
+.so-icon { position: absolute; left: 20px; top: 50%; width: 27px; height: 27px; margin-top: -13.5px; border-radius: 8px; }
+.so-title { position: absolute; left: 58px; font-family: var(--font-display); font-size: 16px; font-weight: 600; line-height: 20px; color: var(--text); white-space: nowrap; }
+.so-text { position: absolute; left: 58px; font-size: 11px; color: var(--muted); white-space: nowrap; }
+/* painéis virados para trás: conteúdo some e o painel fica liso */
+.so-bk .so-ct { opacity: 0; }
+.so-bk .so-pn { background: var(--bg-alt) !important; box-shadow: none !important; }
+.so-ic-g { background: linear-gradient(150deg, #8fe6b0, #2fb36a); }
+.so-ic-p { background: linear-gradient(150deg, #d2c3ff, #9c84f4); }
+.so-ic-o { background: linear-gradient(150deg, #ffc996, #ff964a); }
+.so-ic-b { background: linear-gradient(150deg, #b9d4ff, #5e8ff0); }
+.so-ic-k { background: linear-gradient(150deg, #ffc0d2, #ef6f98); }
+.so-ic-t { background: linear-gradient(150deg, #a8f0de, #38c4a2); }
