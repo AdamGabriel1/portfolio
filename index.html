@@ -514,35 +514,67 @@
           </p>
         </header>
 
+        <!-- Carrossel: compacto mostra o título; ao passar o mouse, tocar ou Enter, expande com as imagens. -->
+        <div class="rd-wrap reveal">
+          <article class="rd-reader" id="linguagens" tabindex="0" aria-expanded="false" aria-label="Linguagens que uso, cartão com imagens">
+            <div class="rd-media">
+            <div class="rd-slide is-on"><img src="img/linguagens/python.svg" alt="Python" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/go.svg" alt="Go" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/rust.svg" alt="Rust" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/typescript.svg" alt="TypeScript" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/nix.svg" alt="Nix" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/bash.svg" alt="Bash" loading="lazy"></div>
+              <button class="rd-arrow prev" type="button" aria-label="Imagem anterior">‹</button>
+              <button class="rd-arrow next" type="button" aria-label="Próxima imagem">›</button>
+              <div class="rd-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <header class="rd-head">
+              <div><h3>Linguagens que uso</h3><p>Python, Go, Rust, TypeScript, Nix e Bash</p></div>
+              <span class="rd-pill">ver</span>
+            </header>
+            <div class="rd-full">
+              <h3>Linguagens que uso</h3>
+              <p class="rd-desc">Cada uma aparece em projetos publicados no GitHub: de ferramentas de terminal a infraestrutura de laboratório.</p>
+              <a class="rd-cta" href="https://github.com/AdamGabriel1" target="_blank" rel="noopener noreferrer">Ver repositórios no GitHub ↗</a>
+            </div>
+          </article>
+        </div>
+
         <div class="blog-grid">
           <a class="blog-card reveal" href="https://adamgabriel1.github.io/blog/post.html?post=devops-na-educacao-relato-de-um-tcc" target="_blank" rel="noopener noreferrer">
             <span class="mono blog-num">01</span>
             <h3>DevOps na educação: relato de um TCC técnico</h3>
+            <span class="blog-more mono">ler no blog ↗</span>
             <span class="blog-arrow" aria-hidden="true">→</span>
           </a>
           <a class="blog-card reveal" href="https://adamgabriel1.github.io/blog/post.html?post=estudo-de-caso-laboratorio-ifam-maues" target="_blank" rel="noopener noreferrer">
             <span class="mono blog-num">02</span>
             <h3>Estudo de caso: padronizando o laboratório do IFAM Campus Maués</h3>
+            <span class="blog-more mono">ler no blog ↗</span>
             <span class="blog-arrow" aria-hidden="true">→</span>
           </a>
           <a class="blog-card reveal" href="https://adamgabriel1.github.io/blog/post.html?post=rollback-atomico-e-recuperacao-rapida" target="_blank" rel="noopener noreferrer">
             <span class="mono blog-num">03</span>
             <h3>Rollback atômico e recuperação rápida</h3>
+            <span class="blog-more mono">ler no blog ↗</span>
             <span class="blog-arrow" aria-hidden="true">→</span>
           </a>
           <a class="blog-card reveal" href="https://adamgabriel1.github.io/blog/post.html?post=nix-flakes-reprodutibilidade-e-versionamento" target="_blank" rel="noopener noreferrer">
             <span class="mono blog-num">04</span>
             <h3>Nix Flakes na prática: reprodutibilidade e versionamento</h3>
+            <span class="blog-more mono">ler no blog ↗</span>
             <span class="blog-arrow" aria-hidden="true">→</span>
           </a>
           <a class="blog-card reveal" href="https://adamgabriel1.github.io/blog/post.html?post=nixos-sistema-operacional-como-codigo" target="_blank" rel="noopener noreferrer">
             <span class="mono blog-num">05</span>
             <h3>NixOS: tratando o sistema operacional como código</h3>
+            <span class="blog-more mono">ler no blog ↗</span>
             <span class="blog-arrow" aria-hidden="true">→</span>
           </a>
           <a class="blog-card reveal" href="https://adamgabriel1.github.io/blog/post.html?post=infraestrutura-como-codigo-na-educacao" target="_blank" rel="noopener noreferrer">
             <span class="mono blog-num">06</span>
             <h3>O que é Infraestrutura como Código e por que importa na educação</h3>
+            <span class="blog-more mono">ler no blog ↗</span>
             <span class="blog-arrow" aria-hidden="true">→</span>
           </a>
         </div>
@@ -642,5 +674,7 @@
   <script src="js/certificados.js" defer></script>
   <script src="js/processo.js" defer></script>
   <script src="js/stack-orbit.js" defer></script>
+  <script src="js/efeitos.js" defer></script>
+  <script src="js/linguagens.js" defer></script>
 </body>
 </html>
