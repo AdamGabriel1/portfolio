@@ -1,7 +1,12 @@
 {
   "_schema": {
     "linha-do-tempo": "eventos com apenas fatos verificados (datas de certificados do certificados.json e o PCCT de 2025)",
-    "evento": { "data": "texto legível", "titulo": "marco", "descricao": "detalhe", "tipo": "formacao | certificacao | pesquisa | projeto" }
+    "evento": {
+      "data": "texto legível",
+      "titulo": "marco",
+      "descricao": "detalhe",
+      "tipo": "formacao | certificacao | pesquisa | projeto"
+    }
   },
   "eventos": [
     {
@@ -25,7 +30,7 @@
     {
       "data": "2024",
       "titulo": "Certificações complementares",
-      "descricao": "263 certificados de origem \"Cursos\" (Intelbras, IFRS, Udemy, Rocketseat, Fundação Estudar, DESEC e outros) catalogados com hash SHA-256 no portfolio-completo.",
+      "descricao": "26 certificados de cursos (Intelbras, IFRS, Udemy, Rocketseat, Fundação Estudar, DESEC e outros).",
       "tipo": "certificacao"
     },
     {
@@ -42,8 +47,8 @@
     },
     {
       "data": "2026",
-      "titulo": "Consolidação do GitHub em 4 repositórios",
-      "descricao": "Vitrine organizada em: perfil, blog, portfolio-template e microsite da pesquisa — com portfolio-dio como instância e portfolio-completo hospedando os PDFs.",
+      "titulo": "Consolidação do GitHub em 5 projetos no ar",
+      "descricao": "Vitrine com portfólio, Central OFS, microsite da pesquisa, blog e projeto-nix, além de monorepos temáticos com projetos de estudo.",
       "tipo": "projeto"
     }
   ]

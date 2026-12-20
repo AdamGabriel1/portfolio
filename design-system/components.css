@@ -196,3 +196,5 @@ th { background: var(--bg-alt); font-family: var(--font-mono); font-size: 0.8rem
   .nav-links { width: 100%; margin-left: 0; justify-content: flex-start; }
   .nav-links a { padding: 0 0.5rem; font-size: 0.86rem; }
 }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

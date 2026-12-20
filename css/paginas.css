@@ -79,3 +79,10 @@
   .timeline-item { padding-bottom: var(--space-6); }
   .timeline-dot { left: calc(-1 * var(--space-6) + 1px); }
 }
+
+/* Paginação e listas de cards */
+.pager[hidden] { display: none; }
+ul.grade { list-style: none; padding: 0; margin: 0; }
+ul.grade > .aviso-dados { grid-column: 1 / -1; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }

@@ -5,12 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Adam Gabriel Garcia de Souza — Portfólio</title>
   <meta name="description" content="Portfólio de Adam Gabriel Garcia de Souza — desenvolvedor full stack, NixOS, IaC e DevOps. Técnico em Informática pelo IFAM Campus Maués (2025)." />
+  <meta name="author" content="Adam Gabriel Garcia de Souza" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Adam Gabriel Garcia de Souza — Portfólio" />
+  <meta property="og:description" content="Desenvolvedor full stack, NixOS, IaC e DevOps. Técnico em Informática pelo IFAM Campus Maués (2025)." />
   <meta name="color-scheme" content="dark light" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="canonical" href="https://adamgabriel1.github.io/portfolio/" />
+  <meta property="og:url" content="https://adamgabriel1.github.io/portfolio/" />
+  <meta property="og:image" content="https://adamgabriel1.github.io/portfolio/img/og-image.png" />
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -19,39 +27,41 @@
   <div id="cursor-ring" aria-hidden="true"></div>
 
   <header class="site-header">
-    <nav class="nav container" aria-label="Navegação principal">
+    <div class="nav container">
       <a href="#inicio" class="nav-logo" aria-label="Voltar ao início">adam<span>.dev</span></a>
       <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
         <span></span><span></span><span></span>
       </button>
-      <ul id="nav-menu" class="nav-menu">
-        <li><a class="nav-link" href="#inicio">Início</a></li>
-        <li><a class="nav-link" href="#sobre">Sobre</a></li>
-        <li><a class="nav-link" href="#processo">Processo</a></li>
-        <li><a class="nav-link" href="#projetos">Projetos</a></li>
-        <li><a class="nav-link" href="#stack">Stack</a></li>
-        <li><a class="nav-link" href="#trajetoria">Trajetória</a></li>
-        <li><a class="nav-link" href="#blog">Blog</a></li>
-        <li><a class="nav-link" href="#certificados">Certificados</a></li>
-        <li><a class="nav-link" href="#contato">Contato</a></li>
-        <li class="nav-dropdown">
-          <details>
-            <summary class="nav-link">Páginas <span aria-hidden="true">▾</span></summary>
-            <ul class="nav-sub">
-              <li><a href="projetos.html">Todos os projetos</a></li>
-              <li><a href="certificados.html">Todos os certificados</a></li>
-              <li><a href="pesquisa.html">Pesquisa PCCT</a></li>
-              <li><a href="trajetoria.html">Linha do tempo</a></li>
-              <li><a href="ofs.html">Ecossistema OFS</a></li>
-            </ul>
-          </details>
-        </li>
-      </ul>
+      <nav class="nav-main" aria-label="Navegação principal">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a class="nav-link" href="#inicio">Início</a></li>
+          <li><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li><a class="nav-link" href="#processo">Processo</a></li>
+          <li><a class="nav-link" href="#projetos">Projetos</a></li>
+          <li><a class="nav-link" href="#stack">Stack</a></li>
+          <li><a class="nav-link" href="#trajetoria">Trajetória</a></li>
+          <li><a class="nav-link" href="#blog">Blog</a></li>
+          <li><a class="nav-link" href="#certificados">Certificados</a></li>
+          <li><a class="nav-link" href="#contato">Contato</a></li>
+          <li class="nav-dropdown">
+            <details>
+              <summary class="nav-link">Páginas <span aria-hidden="true">▾</span></summary>
+              <ul class="nav-sub">
+                <li><a href="projetos.html">Todos os projetos</a></li>
+                <li><a href="certificados.html">Todos os certificados</a></li>
+                <li><a href="pesquisa.html">Pesquisa PCCT</a></li>
+                <li><a href="trajetoria.html">Linha do tempo</a></li>
+                <li><a href="ofs.html">Ecossistema OFS</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </nav>
       <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema claro/escuro">
         <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4m11.4-11.4 1.4-1.4"/></svg>
         <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
       </button>
-    </nav>
+    </div>
   </header>
 
   <main id="conteudo">
@@ -68,7 +78,8 @@
           <span class="line"><span class="line-inner">Adam Gabriel</span></span>
           <span class="line"><span class="line-inner">Garcia de Souza</span></span>
         </h1>
-        <p class="hero-role mono" aria-label="Desenvolvedor full stack — Linux, NixOS, IaC e DevOps">
+        <p class="hero-role mono">
+          <span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap">Desenvolvedor full stack — Linux, NixOS, IaC e DevOps</span>
           <span id="decoder" aria-hidden="true">Desenvolvedor full stack — Linux · NixOS · IaC · DevOps</span>
         </p>
         <p class="hero-lead reveal">
@@ -83,15 +94,15 @@
         </div>
         <dl class="hero-stats reveal">
           <div class="stat">
-            <dt class="stat-num" data-target="85.7" data-decimals="1" data-suffix="%">0%</dt>
+            <dt class="stat-num" data-target="85.7" data-decimals="1" data-suffix="%">85,7%</dt>
             <dd>redução no tempo de provisionamento (PCCT)</dd>
           </div>
           <div class="stat">
-            <dt class="stat-num" data-target="840" data-decimals="0" data-suffix="">0</dt>
-            <dd>→ 120 min: processo manual vs. NixOS</dd>
+            <dt class="stat-num" data-target="840" data-decimals="0" data-suffix="">840</dt>
+            <dd>minutos no processo manual, contra 120 com NixOS</dd>
           </div>
           <div class="stat">
-            <dt class="stat-num" data-target="10" data-decimals="0" data-suffix="">0</dt>
+            <dt class="stat-num" data-target="10" data-decimals="0" data-suffix="">10</dt>
             <dd>máquinas e 12 perfis gerenciados por flake</dd>
           </div>
         </dl>
@@ -131,11 +142,10 @@
               linguagens de programação, segurança e práticas Cloud Native.
             </p>
             <p class="reveal">
-              Meu GitHub é organizado em torno de quatro produtos: o perfil (esta
-              porta de entrada), o blog sobre IaC e DevOps na educação, o
-              portfolio-template e o microsite da pesquisa — com mais 47 projetos de
-              estudo organizados em trilhas temáticas (backends REST, SPAs, IA
-              aplicada, grafos Neo4j, segurança ofensiva e DevOps).
+              Meu GitHub está organizado em cinco projetos no ar: este portfólio, a
+              Central OFS, o microsite da pesquisa, o blog e o projeto-nix. Além
+              deles, há monorepos temáticos com projetos de estudo em Rust, Go e
+              Python, e repositórios como Lumina e Forge.
             </p>
           </div>
           <aside class="about-card reveal" aria-label="Informações rápidas">
@@ -248,7 +258,7 @@
           <article class="card reveal" data-tilt>
             <div class="card-glow" aria-hidden="true"></div>
             <div class="card-top mono"><span class="tag">template</span></div>
-            <h3>portfolio-template</h3>
+            <h3>portfolio-completo</h3>
             <p>
               Template expansível de portfólio com config.json ligando/desligando
               seções e dados em JSON por seção — a base deste site.
@@ -258,6 +268,7 @@
             </ul>
             <div class="card-links">
               <a href="https://adamgabriel1.github.io/portfolio-completo/" target="_blank" rel="noopener noreferrer">Demo ↗</a>
+              <a href="https://github.com/AdamGabriel1/portfolio-completo" target="_blank" rel="noopener noreferrer">Repositório ↗</a>
             </div>
           </article>
 
@@ -477,8 +488,8 @@
           <li class="timeline-item reveal">
             <span class="timeline-dot" aria-hidden="true"></span>
             <p class="timeline-date mono">2024</p>
-            <h3>Aprofundamento em desenvolvimento</h3>
-            <p>Estudos complementares em plataformas como Intelbras, IFRS, Udemy, Rocketseat, Fundação Estudar e DESEC — sempre com projeto publicado no GitHub.</p>
+            <h3>Certificações complementares</h3>
+            <p>26 certificados de cursos (Intelbras, IFRS, Udemy, Rocketseat, Fundação Estudar, DESEC e outros).</p>
           </li>
           <li class="timeline-item reveal">
             <span class="timeline-dot" aria-hidden="true"></span>
@@ -495,8 +506,8 @@
           <li class="timeline-item reveal">
             <span class="timeline-dot" aria-hidden="true"></span>
             <p class="timeline-date mono">2026</p>
-            <h3>Consolidação do GitHub em 4 produtos</h3>
-            <p>Vitrine organizada em: perfil, blog, portfolio-template e microsite da pesquisa — mais 47 projetos de estudo em trilhas temáticas.</p>
+            <h3>Consolidação do GitHub em 5 projetos no ar</h3>
+            <p>Vitrine com portfólio, Central OFS, microsite da pesquisa, blog e projeto-nix, além de monorepos temáticos com projetos de estudo.</p>
           </li>
         </ol>
       </div>
@@ -516,24 +527,24 @@
 
         <!-- Carrossel: compacto mostra o título; ao passar o mouse, tocar ou Enter, expande com as imagens. -->
         <div class="rd-wrap reveal">
-          <article class="rd-reader" id="linguagens" tabindex="0" aria-expanded="false" aria-label="Linguagens que uso, cartão com imagens">
-            <div class="rd-media">
-            <div class="rd-slide is-on"><img src="img/linguagens/python.svg" alt="Python" loading="lazy"></div>
-            <div class="rd-slide"><img src="img/linguagens/go.svg" alt="Go" loading="lazy"></div>
-            <div class="rd-slide"><img src="img/linguagens/rust.svg" alt="Rust" loading="lazy"></div>
-            <div class="rd-slide"><img src="img/linguagens/typescript.svg" alt="TypeScript" loading="lazy"></div>
-            <div class="rd-slide"><img src="img/linguagens/nix.svg" alt="Nix" loading="lazy"></div>
-            <div class="rd-slide"><img src="img/linguagens/bash.svg" alt="Bash" loading="lazy"></div>
+          <article class="rd-reader" id="linguagens" aria-label="Linguagens que uso, cartão com imagens">
+            <div class="rd-media" id="linguagens-media">
+            <div class="rd-slide is-on"><img src="img/linguagens/python.svg" alt="Python" width="800" height="500" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/go.svg" alt="Go" width="800" height="500" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/rust.svg" alt="Rust" width="800" height="500" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/typescript.svg" alt="TypeScript" width="800" height="500" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/nix.svg" alt="Nix" width="800" height="500" loading="lazy"></div>
+            <div class="rd-slide"><img src="img/linguagens/bash.svg" alt="Bash" width="800" height="500" loading="lazy"></div>
               <button class="rd-arrow prev" type="button" aria-label="Imagem anterior">‹</button>
               <button class="rd-arrow next" type="button" aria-label="Próxima imagem">›</button>
               <div class="rd-dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span><span></span><span></span></div>
             </div>
             <header class="rd-head">
               <div><h3>Linguagens que uso</h3><p>Python, Go, Rust, TypeScript, Nix e Bash</p></div>
-              <span class="rd-pill">ver</span>
+              <button type="button" class="rd-pill rd-toggle" aria-expanded="false" aria-controls="linguagens-media">ver</button>
             </header>
             <div class="rd-full">
-              <h3>Linguagens que uso</h3>
+              <h3 aria-hidden="true">Linguagens que uso</h3>
               <p class="rd-desc">Cada uma aparece em projetos publicados no GitHub: de ferramentas de terminal a infraestrutura de laboratório.</p>
               <a class="rd-cta" href="https://github.com/AdamGabriel1" target="_blank" rel="noopener noreferrer">Ver repositórios no GitHub ↗</a>
             </div>
@@ -587,7 +598,7 @@
         <header class="section-head reveal">
           <p class="eyebrow mono">07 — certificados</p>
           <h2>Certificados</h2>
-          <p class="section-sub">
+          <p class="section-sub" id="cert-sub">
             <span id="cert-total">—</span> certificados de DIO, cursos e escola. Cada item abre o PDF original.
           </p>
         </header>
@@ -604,7 +615,7 @@
           </div>
         </div>
         <p id="cert-count" class="mono cert-count" aria-live="polite"></p>
-        <p id="cert-error" class="cert-error" hidden>Não foi possível carregar os certificados. Use um servidor local (veja o README).</p>
+        <p id="cert-error" class="cert-error" hidden>Não foi possível carregar os certificados. <span id="cert-hint" class="mono">Abra o site por um servidor local (veja o README).</span></p>
         <ul id="cert-list" class="cert-list"></ul>
         <nav class="cert-pager" aria-label="Paginação dos certificados">
           <button type="button" id="cert-prev" class="btn btn-ghost">Anterior</button>
@@ -668,8 +679,8 @@
     </div>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous" defer></script>
   <script src="js/main.js" defer></script>
   <script src="js/certificados.js" defer></script>
   <script src="js/processo.js" defer></script>

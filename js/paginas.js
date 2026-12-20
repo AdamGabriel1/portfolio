@@ -27,7 +27,15 @@
   }
   function mostrarErro(id) {
     var n = document.getElementById(id);
-    if (n) { n.hidden = false; }
+    if (!n) return;
+    n.hidden = false;
+    // Dica de servidor local só faz sentido quando a página foi aberta direto do disco (file://)
+    if (location.protocol === "file:") n.textContent += " Abra o site por um servidor local (veja o README).";
+  }
+  // Link que abre em nova aba: avisa o leitor de tela
+  function novaAba(a) {
+    a.appendChild(el("span", { "class": "sr-only" }, " (abre em nova aba)"));
+    return a;
   }
   function anoDe(texto) {
     var m = /(\d{4})/.exec(texto || "");
@@ -60,22 +68,28 @@
       render();
     }
     function render() {
+      var focado = document.activeElement;
       var paginas = Math.max(1, Math.ceil(filtrados.length / POR_PAGINA));
       pagAtual = Math.min(pagAtual, paginas - 1);
       lista.textContent = "";
       filtrados.slice(pagAtual * POR_PAGINA, (pagAtual + 1) * POR_PAGINA).forEach(function (c) {
+        var item = el("li");
         var card = el("article", { "class": "card" });
         var h = el("h3");
         var a = el("a", { href: c.url_pdf, target: "_blank", rel: "noopener noreferrer" }, c.titulo);
-        h.appendChild(a);
+        h.appendChild(novaAba(a));
         card.appendChild(h);
-        card.appendChild(el("p", { "class": "card-meta" }, [c.origem, c.instituicao, c.data].filter(Boolean).join(" · ")));
-        lista.appendChild(card);
+        card.appendChild(el("p", { "class": "card-meta" }, [c.origem, c.instituicao, c.data].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(" · ")));
+        item.appendChild(card);
+        lista.appendChild(item);
       });
+      if (!filtrados.length) lista.appendChild(el("li", { "class": "aviso-dados" }, "Nenhum certificado encontrado com esses filtros."));
       contador.textContent = filtrados.length + " certificado(s)";
       pageLabel.textContent = (pagAtual + 1) + " / " + paginas;
       prev.disabled = pagAtual === 0;
       next.disabled = pagAtual >= paginas - 1;
+      // Se o botão que tinha o foco foi desabilitado, o foco vai para o outro botão
+      if (focado && focado.disabled) (focado === next ? prev : next).focus();
       pag.hidden = paginas <= 1;
     }
 
@@ -122,14 +136,17 @@
       });
       lista.textContent = "";
       f.forEach(function (p) {
+        var item = el("li");
         var card = el("article", { "class": "card" });
         var h = el("h3");
-        h.appendChild(el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer" }, p.nome));
+        h.appendChild(novaAba(el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer" }, p.nome)));
         card.appendChild(h);
-        card.appendChild(el("p", {}, p.descricao || "Sem descrição."));
+        card.appendChild(el("p", {}, (p.descricao || "").trim() || "Sem descrição."));
         card.appendChild(el("p", { "class": "card-meta" }, [p.linguagem || "—", "atualizado em " + p.atualizado].join(" · ")));
-        lista.appendChild(card);
+        item.appendChild(card);
+        lista.appendChild(item);
       });
+      if (!f.length) lista.appendChild(el("li", { "class": "aviso-dados" }, "Nenhum repositório encontrado com esses filtros."));
       contador.textContent = f.length + " de " + todos.length + " repositório(s)";
     }
 
@@ -194,6 +211,10 @@
       r.appendChild(el("p", { "class": "resumo-texto" }, p.resumo));
       r.appendChild(el("p", { "class": "mono", "style": "color: var(--muted)" }, "Palavras-chave: " + p.palavrasChave.join(" · ")));
 
+      var ab = bloco("Abstract");
+      ab.appendChild(el("p", { "class": "resumo-texto", "lang": "en" }, p.abstract));
+      ab.appendChild(el("p", { "class": "mono muted", "lang": "en" }, "Keywords: " + p.keywords.join(" · ")));
+
       var m = bloco("Metodologia");
       var ul = el("ul", { "class": "lista-simples" });
       p.metodologia.forEach(function (x) { ul.appendChild(el("li", {}, x)); });
@@ -231,20 +252,25 @@
   // ---------- Trajetória ----------
   function trajetoria() {
     var lista = document.getElementById("timeline");
+    lista.setAttribute("aria-busy", "true");
     carregar("dados/linha-do-tempo.json").then(function (d) {
+      if (!d.eventos || !d.eventos.length) throw new Error("linha do tempo vazia");
       d.eventos.forEach(function (e) {
         var item = el("li", { "class": "timeline-item" });
         item.appendChild(el("span", { "class": "timeline-dot", "aria-hidden": "true" }));
-        item.appendChild(el("p", { "class": "timeline-date" }, e.data));
+        var data = el("p", { "class": "timeline-date" });
+        data.appendChild(el("time", {}, e.data));
+        item.appendChild(data);
         item.appendChild(el("h2", {}, e.titulo));
         item.appendChild(el("p", {}, e.descricao));
         lista.appendChild(item);
       });
-    }).catch(function () { mostrarErro("erro"); });
+    }).catch(function () { mostrarErro("erro"); })
+      .finally(function () { lista.removeAttribute("aria-busy"); });
   }
 
   // ---------- Ecossistema OFS: gráfico do histórico ----------
-  function grafico(alvo, entradas) {
+  function grafico(alvo, entradas, rotulo) {
     var W = 480, H = 180, pad = 28, ns = "http://www.w3.org/2000/svg";
     var max = Math.max.apply(null, entradas.map(function (e) { return e.total_ms; })) * 1.1 || 1;
     var x = function (i) { return pad + (entradas.length === 1 ? (W - 2 * pad) / 2 : i * (W - 2 * pad) / (entradas.length - 1)); };
@@ -252,7 +278,7 @@
     var svg = document.createElementNS(ns, "svg");
     svg.setAttribute("viewBox", "0 0 " + W + " " + H);
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Total de tempo por commit");
+    svg.setAttribute("aria-label", rotulo);
     function mk(tag, attrs) {
       var n = document.createElementNS(ns, tag);
       Object.keys(attrs).forEach(function (k) { n.setAttribute(k, attrs[k]); });
@@ -281,7 +307,7 @@
       carregar(f[2]).then(function (d) {
         var e = d.entradas;
         if (!e.length) { alvo.textContent = "Ainda sem medições."; return; }
-        grafico(alvo, e);
+        grafico(alvo, e, alvo.id === "ofs-grafico-libs" ? "Desempenho das bibliotecas ofs-libs por commit" : "Desempenho da linguagem OFS por commit");
         var u = e[e.length - 1];
         info.textContent = e.length + " medição(ões) · último commit " + u.commit.slice(0, 7) + " · " + u.total_ms.toFixed(1) + " ms";
       }).catch(function () { alvo.textContent = "Não foi possível carregar o histórico."; });

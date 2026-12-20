@@ -31,6 +31,7 @@
   }
 
   function render() {
+    var focado = document.activeElement;
     var pages = Math.max(1, Math.ceil(filtered.length / PER_PAGE));
     page = Math.min(page, pages - 1);
     list.textContent = "";
@@ -43,9 +44,13 @@
       a.target = "_blank";
       a.rel = "noopener noreferrer";
       a.textContent = c.titulo;
+      var sr = document.createElement("span");
+      sr.className = "sr-only";
+      sr.textContent = " (abre em nova aba)";
+      a.appendChild(sr);
       var meta = document.createElement("span");
       meta.className = "mono cert-meta";
-      meta.textContent = [c.origem, c.instituicao, c.data].filter(Boolean).join(" · ");
+      meta.textContent = [c.origem, c.instituicao, c.data].filter(Boolean).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(" · ");
       li.appendChild(a);
       li.appendChild(meta);
       list.appendChild(li);
@@ -55,6 +60,7 @@
     el.pageLabel.textContent = (page + 1) + " / " + pages;
     el.prev.disabled = page === 0;
     el.next.disabled = page >= pages - 1;
+    if (focado && focado.disabled) (focado === el.next ? el.prev : el.next).focus();
   }
 
   el.search.addEventListener("input", function () {
@@ -180,6 +186,8 @@
     })
     .catch(function () {
       el.error.hidden = false;
+      var hint = document.getElementById("cert-hint");
+      if (hint && location.protocol !== "file:") hint.hidden = true;
       el.count.textContent = "";
       el.prev.disabled = true;
       el.next.disabled = true;

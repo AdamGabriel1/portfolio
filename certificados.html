@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Certificados — Adam Gabriel Garcia de Souza</title>
   <meta name="description" content="Catálogo de certificados de DIO, cursos e escola, com busca, filtros e paginação." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Certificados — Adam Gabriel Garcia de Souza" />
+  <meta property="og:description" content="Catálogo de certificados de DIO, cursos e escola, com busca, filtros e paginação." />
   <meta name="theme-color" content="#0a0812" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -13,6 +17,9 @@
   <link rel="stylesheet" href="design-system/tokens.css" />
   <link rel="stylesheet" href="design-system/components.css" />
   <link rel="stylesheet" href="css/paginas.css" />
+  <link rel="canonical" href="https://adamgabriel1.github.io/portfolio/certificados.html" />
+  <meta property="og:url" content="https://adamgabriel1.github.io/portfolio/certificados.html" />
+  <meta property="og:image" content="https://adamgabriel1.github.io/portfolio/img/og-image.png" />
 </head>
 <body data-pagina="certificados">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -26,8 +33,8 @@
         <a href="pesquisa.html">Pesquisa</a>
         <a href="trajetoria.html">Trajetória</a>
         <a href="ofs.html">OFS</a>
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
       </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
     </div>
   </header>
   <main id="conteudo" class="container pagina">
@@ -39,22 +46,22 @@
       <p class="section-sub">Catálogo com busca e filtros. Cada item abre o PDF original.</p>
     </header>
     <div class="chips" role="group" aria-label="Filtrar por origem">
-      <button type="button" class="chip" data-origem="" aria-pressed="true">Todos</button>
-      <button type="button" class="chip" data-origem="DIO" aria-pressed="false">DIO</button>
-      <button type="button" class="chip" data-origem="Cursos" aria-pressed="false">Cursos</button>
-      <button type="button" class="chip" data-origem="Escola" aria-pressed="false">Escola</button>
+      <button type="button" class="chip" data-origem="" aria-pressed="true" aria-controls="lista">Todos</button>
+      <button type="button" class="chip" data-origem="DIO" aria-pressed="false" aria-controls="lista">DIO</button>
+      <button type="button" class="chip" data-origem="Cursos" aria-pressed="false" aria-controls="lista">Cursos</button>
+      <button type="button" class="chip" data-origem="Escola" aria-pressed="false" aria-controls="lista">Escola</button>
     </div>
     <div class="filtros">
-      <input id="busca" type="search" placeholder="Buscar por título ou instituição" aria-label="Buscar certificados" />
-      <select id="ano" aria-label="Filtrar por ano"><option value="">Todos os anos</option></select>
+      <input id="busca" type="search" placeholder="Buscar por título ou instituição" aria-label="Buscar certificados" autocomplete="off" aria-controls="lista" />
+      <select id="ano" aria-label="Filtrar por ano" aria-controls="lista"><option value="">Todos os anos</option></select>
     </div>
     <p id="contador" class="contador" aria-live="polite"></p>
-    <p id="erro" class="aviso-dados" hidden>Não foi possível carregar os certificados. Use um servidor local.</p>
-    <div id="lista" class="grade"></div>
+    <p id="erro" class="aviso-dados" role="alert" hidden>Não foi possível carregar os certificados.</p>
+    <ul id="lista" class="grade" tabindex="-1"></ul>
     <nav id="pager" class="pager" aria-label="Paginação">
-      <button type="button" id="prev" class="btn btn-ghost">Anterior</button>
-      <span id="pagina-atual" class="mono"></span>
-      <button type="button" id="next" class="btn btn-ghost">Próximo</button>
+      <button type="button" id="prev" class="btn btn-ghost" aria-controls="lista">Anterior</button>
+      <span id="pagina-atual" class="mono" aria-live="polite"></span>
+      <button type="button" id="next" class="btn btn-ghost" aria-controls="lista">Próximo</button>
     </nav>
   </main>
   <footer class="site-footer">

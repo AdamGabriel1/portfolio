@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Design system — Adam Gabriel</title>
   <meta name="description" content="Prévia do design system usado no portfólio, no blog e no microsite da pesquisa." />
+  <meta name="robots" content="noindex" />
+  <meta name="color-scheme" content="dark light" />
+  <meta property="og:title" content="Design system — Adam Gabriel" />
+  <meta property="og:description" content="Prévia do design system usado no portfólio, no blog e no microsite da pesquisa." />
+  <meta property="og:type" content="website" />
+  <script>
+    /* Aplica o tema salvo antes da primeira pintura, evitando flash de tema errado */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('tema-preferido'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
@@ -17,19 +32,20 @@
     .swatch div { height: 56px; }
     .swatch span { display: block; padding: 0.5rem 0.6rem; font: 0.78rem var(--font-mono); color: var(--muted); }
     .grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-  <header class="site-header">
+  <header class="site-header" id="topo">
     <div class="container">
-      <a class="brand" href="#"><span class="logo" aria-hidden="true">A</span>design system</a>
+      <a class="brand" href="#topo"><span class="logo" aria-hidden="true">A</span>design system</a>
       <nav class="nav-links" aria-label="Seções">
         <a href="#cores">Cores</a>
         <a href="#tipografia">Tipografia</a>
         <a href="#componentes">Componentes</a>
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
       </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
     </div>
   </header>
 
@@ -41,13 +57,13 @@
     <section id="cores" class="section" style="padding-block: 2rem">
       <h2 class="section-title">Cores</h2>
       <div class="swatches">
-        <div class="swatch"><div style="background: var(--bg)"></div><span>--bg</span></div>
-        <div class="swatch"><div style="background: var(--surface-solid)"></div><span>--surface-solid</span></div>
-        <div class="swatch"><div style="background: var(--text)"></div><span>--text</span></div>
-        <div class="swatch"><div style="background: var(--muted)"></div><span>--muted</span></div>
-        <div class="swatch"><div style="background: var(--electric)"></div><span>--electric</span></div>
-        <div class="swatch"><div style="background: var(--cyan)"></div><span>--cyan</span></div>
-        <div class="swatch"><div style="background: var(--gradient)"></div><span>--gradient</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--bg)"></div><span>--bg</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--surface-solid)"></div><span>--surface-solid</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--text)"></div><span>--text</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--muted)"></div><span>--muted</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--electric)"></div><span>--electric</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--cyan)"></div><span>--cyan</span></div>
+        <div class="swatch"><div aria-hidden="true" style="background: var(--gradient)"></div><span>--gradient</span></div>
       </div>
     </section>
 
@@ -55,30 +71,30 @@
       <h2 class="section-title">Tipografia</h2>
       <p style="font-size: 2rem; font-weight: 700; letter-spacing: -0.02em">Adam Gabriel Garcia de Souza</p>
       <p class="mono" style="color: var(--muted)">Desenvolvedor full stack — Linux · NixOS · IaC · DevOps</p>
-      <p>Texto corrido em Space Grotesk, com <a href="#">link de exemplo</a> e <code>código inline</code>.</p>
+      <p>Texto corrido em Space Grotesk, com <a href="#componentes">link de exemplo</a> e <code>código inline</code>.</p>
     </section>
 
     <section id="componentes" class="section" style="padding-block: 2rem">
       <h2 class="section-title">Componentes</h2>
       <div class="amostra">
-        <a class="btn btn-primary" href="#">Ação primária</a>
-        <a class="btn btn-ghost" href="#">Ação secundária</a>
-        <a class="chip-link" href="#">chip-link</a>
+        <a class="btn btn-primary" href="#componentes">Ação primária</a>
+        <a class="btn btn-ghost" href="#componentes">Ação secundária</a>
+        <a class="chip-link" href="#componentes">chip-link</a>
         <span class="tag">tag</span>
         <span class="tag tag-featured">destaque</span>
-        <ul class="stack-list"><li>Python</li><li>NixOS</li></ul>
+        <ul class="stack-list" aria-label="Tecnologias de exemplo"><li>Python</li><li>NixOS</li></ul>
       </div>
       <div class="grid-cards">
         <article class="card">
           <p class="eyebrow">projeto</p>
           <h3>Título do card</h3>
           <p>Descrição curta do projeto, com o texto de apoio em --muted.</p>
-          <div class="card-links"><a href="#">Repositório ↗</a></div>
+          <div class="card-links"><a href="#componentes">Repositório <span aria-hidden="true">↗</span><span class="sr-only"> (exemplo)</span></a></div>
         </article>
         <article class="card">
           <p class="eyebrow">post</p>
           <h3>Título do post</h3>
-          <p class="post-meta"><span>12 min</span><span>·</span><span>2026</span></p>
+          <p class="post-meta"><span>12 min</span><span aria-hidden="true">·</span><span>2026</span></p>
         </article>
       </div>
       <div class="prose" style="margin-top: 2rem">
@@ -93,17 +109,15 @@
   <footer class="site-footer">
     <div class="container">
       <span>© 2026 Adam Gabriel Garcia de Souza</span>
-      <a href="#">voltar ao topo ↑</a>
+      <a href="#topo">voltar ao topo <span aria-hidden="true">↑</span></a>
     </div>
   </footer>
 
   <script>
     (function () {
-      var t = null;
-      try { t = localStorage.getItem('tema-preferido'); } catch (e) {}
-      if (!t) t = 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-      document.getElementById('theme-toggle').addEventListener('click', function () {
+      var btn = document.getElementById('theme-toggle');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
         var n = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
         document.documentElement.setAttribute('data-theme', n);
         try { localStorage.setItem('tema-preferido', n); } catch (e) {}

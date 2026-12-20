@@ -1,8 +1,9 @@
-// Carrossel de linguagens: compacto por padrão; passar o mouse, tocar ou Enter expande,
-// e aí as imagens passam sozinhas. Setas, pontos e teclas ← → andam pelas imagens.
+// Carrossel de linguagens: compacto por padrão; passar o mouse, clicar no cartão ou usar o botão "ver"
+// expande, e aí as imagens passam sozinhas. Setas, pontos e teclas ← → andam pelas imagens.
 (() => {
   const reader = document.getElementById("linguagens");
   if (!reader) return;
+  const toggle = reader.querySelector(".rd-toggle");
   const slides = [...reader.querySelectorAll(".rd-slide")];
   const dots = [...reader.querySelectorAll(".rd-dots span")];
   const prev = reader.querySelector(".rd-arrow.prev");
@@ -27,28 +28,32 @@
     clearInterval(timer);
     timer = null;
   }
+  function isOpen() {
+    return reader.classList.contains("is-open");
+  }
   function setOpen(open) {
-    reader.setAttribute("aria-expanded", String(open));
+    reader.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
     if (open) startCycle();
     else stopCycle();
-  }
-  function isOpen() {
-    return reader.getAttribute("aria-expanded") === "true";
   }
 
   if (isFine) {
     reader.addEventListener("pointerenter", () => setOpen(true));
     reader.addEventListener("pointerleave", () => setOpen(false));
   }
+  // Clique em qualquer ponto do cartão (exceto controles) também alterna
   reader.addEventListener("click", (e) => {
-    if (e.target.closest(".rd-arrow, .rd-dots, .rd-cta")) return;
+    if (e.target.closest(".rd-arrow, .rd-dots, .rd-cta, .rd-toggle")) return;
+    setOpen(!isOpen());
+  });
+  // O botão "ver" é o controle de teclado: Enter e Espaço disparam o clique nativo
+  toggle.addEventListener("click", (e) => {
+    e.stopPropagation();
     setOpen(!isOpen());
   });
   reader.addEventListener("keydown", (e) => {
-    if (e.key === "Enter" || e.key === " ") {
-      e.preventDefault();
-      setOpen(!isOpen());
-    } else if (e.key === "Escape") {
+    if (e.key === "Escape") {
       setOpen(false);
     } else if (e.key === "ArrowRight" && isOpen()) {
       show(index + 1);

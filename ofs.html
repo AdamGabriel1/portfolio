@@ -4,8 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Ecossistema OFS — Adam Gabriel Garcia de Souza</title>
-  <meta name="description" content="Linguagem OFS (Obsidian Fault Script): playground, bibliotecas, exercícios e histórico de desempenho." />
+  <meta name="description" content="Linguagem OFS (Obsidian Fault Script): playground, bibliotecas e histórico de desempenho." />
   <meta name="theme-color" content="#0a0812" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Ecossistema OFS — Adam Gabriel Garcia de Souza" />
+  <meta property="og:description" content="Linguagem OFS (Obsidian Fault Script): playground, bibliotecas e histórico de desempenho." />
+  <meta property="og:image" content="https://adamgabriel1.github.io/portfolio/img/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,6 +19,8 @@
   <link rel="stylesheet" href="design-system/tokens.css" />
   <link rel="stylesheet" href="design-system/components.css" />
   <link rel="stylesheet" href="css/paginas.css" />
+  <link rel="canonical" href="https://adamgabriel1.github.io/portfolio/ofs.html" />
+  <meta property="og:url" content="https://adamgabriel1.github.io/portfolio/ofs.html" />
 </head>
 <body data-pagina="ofs">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -26,8 +34,8 @@
         <a href="pesquisa.html">Pesquisa</a>
         <a href="trajetoria.html">Trajetória</a>
         <a href="ofs.html" aria-current="page">OFS</a>
-        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
       </nav>
+      <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema claro/escuro">◐</button>
     </div>
   </header>
   <main id="conteudo" class="container pagina">
@@ -38,26 +46,26 @@
       <div>
         <p class="eyebrow">// ecossistema</p>
         <h1>OFS — Obsidian Fault Script</h1>
-        <p>Linguagem de programação do projeto OFS, com playground no navegador, bibliotecas no gerenciador Quarry, exercícios resolvidos e medições de desempenho a cada commit.</p>
+        <p>Linguagem de programação do projeto OFS, com playground no navegador, bibliotecas no gerenciador Quarry e medições de desempenho a cada commit. Os exercícios resolvidos estão na Central OFS.</p>
       </div>
     </div>
-    <div class="card-links" style="flex-wrap: wrap; gap: var(--space-4); margin-bottom: var(--space-12)">
-      <a class="btn btn-primary" href="https://adamgabriel1.github.io/ofs-central/">Central OFS ↗</a>
-      <a class="btn btn-ghost" href="https://adamgabriel1.github.io/ofsplay/">Playground ↗</a>
-      <a class="btn btn-ghost" href="https://adamgabriel1.github.io/ofs-libs/catalogo/">Bibliotecas ↗</a>
-    </div>
+    <nav class="card-links" aria-label="Acessos ao ecossistema OFS" style="flex-wrap: wrap; gap: var(--space-4); margin-bottom: var(--space-12)">
+      <a class="btn btn-primary" href="https://adamgabriel1.github.io/ofs-central/">Central OFS <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-ghost" href="https://adamgabriel1.github.io/ofsplay/">Playground <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-ghost" href="https://adamgabriel1.github.io/ofs-libs/catalogo/">Bibliotecas <span aria-hidden="true">↗</span></a>
+    </nav>
     <section class="bloco">
       <h2>Histórico de desempenho</h2>
       <p class="section-sub">Soma das medianas de cada commit (menor é melhor). Gerado por workflows do GitHub Actions.</p>
       <div class="card" style="margin-top: var(--space-6)">
         <h3>Linguagem</h3>
         <div id="ofs-grafico-linguagem" class="grafico"></div>
-        <p id="ofs-info-linguagem" class="card-meta"></p>
+        <p id="ofs-info-linguagem" class="card-meta" aria-live="polite"></p>
       </div>
       <div class="card" style="margin-top: var(--space-4)">
         <h3>Bibliotecas (ofs-libs)</h3>
         <div id="ofs-grafico-libs" class="grafico"></div>
-        <p id="ofs-info-libs" class="card-meta"></p>
+        <p id="ofs-info-libs" class="card-meta" aria-live="polite"></p>
       </div>
     </section>
   </main>
