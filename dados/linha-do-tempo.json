@@ -12,7 +12,7 @@
     {
       "data": "Dezembro de 2023",
       "titulo": "Primeira maratona na DIO",
-      "descricao": "180 certificados datados no mês: Decola Tech 2024 e as formações Cybersecurity Specialist, TypeScript Fullstack Developer, Linux Fundamentals, ChatGPT for Devs e DevOps Fundamentals.",
+      "descricao": "190 certificados datados no mês: o CC50, 9 cursos da Intelbras, Decola Tech 2024 e as formações Cybersecurity Specialist, TypeScript Fullstack Developer, Linux Fundamentals, ChatGPT for Devs e DevOps Fundamentals.",
       "tipo": "certificacao"
     },
     {
@@ -22,10 +22,28 @@
       "tipo": "certificacao"
     },
     {
+      "data": "Janeiro a Setembro de 2024",
+      "titulo": "Cursos além da DIO",
+      "descricao": "Pentest na Prática (DESEC), Fundação Estudar, Gestão da Informação (GYN GI) e três minicursos da Rocketseat.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "Setembro a Dezembro de 2024",
+      "titulo": "Aluno monitor bolsista no IFAM",
+      "descricao": "Monitoria 2024 (Projetos Integrais) no curso Técnico em Informática, com 165 horas entre 2 de setembro e 20 de dezembro.",
+      "tipo": "formacao"
+    },
+    {
       "data": "2024",
       "titulo": "SNCT 2024",
       "descricao": "Certificado da Semana Nacional de Ciência e Tecnologia.",
       "tipo": "formacao"
+    },
+    {
+      "data": "Dezembro de 2024",
+      "titulo": "Imersão Dev Back-end (Alura)",
+      "descricao": "Imersão concluída em 4 de dezembro.",
+      "tipo": "certificacao"
     },
     {
       "data": "Dezembro de 2024",
@@ -36,7 +54,7 @@
     {
       "data": "Fevereiro e Março de 2025",
       "titulo": "Decola Tech 2025: Java e Angular",
-      "descricao": "APIs REST com Spring Boot, Spring Security e Swagger, persistência com JPA e Hibernate, e uma aplicação full stack de agendamento com Angular.",
+      "descricao": "APIs REST com Spring Boot, Spring Security e Swagger, persistência com JPA e Hibernate, e uma aplicação full stack de agendamento com Angular. No mesmo março, 5 cursos na Udemy.",
       "tipo": "certificacao"
     },
     {

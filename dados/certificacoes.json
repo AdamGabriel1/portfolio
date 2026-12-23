@@ -3278,7 +3278,7 @@
       "titulo": "Bem vindo a Experiência Riachuelo Cibersegurança",
       "origem": "DIO",
       "instituicao": "DIO",
-      "data": "10 de Fevereiro de 2027",
+      "data": "10 de Fevereiro de 2026",
       "tipo": "Curso",
       "hash": "44905648a5f559e6b43c4d04eab200a2a31bdd16a12e697b757743853287c334",
       "url_pdf": "assets/certificados/dio/certificado-dio-327.pdf"
@@ -3668,7 +3668,7 @@
       "titulo": "Certificacao Rocketseat 1",
       "origem": "Cursos",
       "instituicao": "Rocketseat",
-      "data": null,
+      "data": "12 de Setembro de 2024",
       "tipo": "Curso",
       "hash": "41da630a957b7c3beb90159a8ed2181e38df089e1f419387f92391601f5dd65d",
       "url_pdf": "assets/certificados/cursos/certificacao-rocketseat-1.pdf"
@@ -3678,7 +3678,7 @@
       "titulo": "Certificacao Rocketseat 2",
       "origem": "Cursos",
       "instituicao": "Rocketseat",
-      "data": null,
+      "data": "14 de Setembro de 2024",
       "tipo": "Curso",
       "hash": "8128a1058fd737b05f110ca215e4c092340307c147253e2355f649e6ad16c9a6",
       "url_pdf": "assets/certificados/cursos/certificacao-rocketseat-2.pdf"
@@ -3688,7 +3688,7 @@
       "titulo": "Certificacao Rocketseat 3",
       "origem": "Cursos",
       "instituicao": "Rocketseat",
-      "data": null,
+      "data": "14 de Setembro de 2024",
       "tipo": "Curso",
       "hash": "a0ff470c0e65d2faf44b11be2db36f29dcb9762d1576b3f8a3f65524a38d2905",
       "url_pdf": "assets/certificados/cursos/certificacao-rocketseat-3.pdf"
@@ -3708,7 +3708,7 @@
       "titulo": "Certificado DESEC 1",
       "origem": "Cursos",
       "instituicao": "DESEC",
-      "data": null,
+      "data": "04 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "d7ff3c53b51b4f867092d6613c81870900330757358d8ea2373cfacd1671549b",
       "url_pdf": "assets/certificados/cursos/certificado-desec-1.pdf"
@@ -3718,7 +3718,7 @@
       "titulo": "Certificado GYN GI",
       "origem": "Cursos",
       "instituicao": "GYN GI",
-      "data": null,
+      "data": "15 de Junho de 2024",
       "tipo": "Curso",
       "hash": "1ba11040a2825fcc874c3060958f953163a45e8e8913e408c658b137921e7f8f",
       "url_pdf": "assets/certificados/cursos/certificado-gyn-gi.pdf"
@@ -3728,7 +3728,7 @@
       "titulo": "Certificado Intelbras 1",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "24 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "e4378a11f7d1664e9c3db1ce4b17fd8a60f96fe3d424eac4a0a3f74cd75daac4",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-1.pdf"
@@ -3738,7 +3738,7 @@
       "titulo": "Certificado Intelbras 2",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "24 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "eccf56c2cf54a169023ad7d82239c881b614263d4ceb905f641fd9bf2dc7d10c",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-2.pdf"
@@ -3748,7 +3748,7 @@
       "titulo": "Certificado Intelbras 3",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "24 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "dccfc626d42dcf53a88fcead983b8eb37b0ad02f41f558da2e15ee02dd5f32d6",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-3.pdf"
@@ -3758,7 +3758,7 @@
       "titulo": "Certificado Intelbras 4",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "24 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "6dd7785ae626ca497d90818d4594821dc20c675834e58965a05fbce5bd83f5b2",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-4.pdf"
@@ -3768,7 +3768,7 @@
       "titulo": "Certificado Intelbras 5",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "24 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "755e30c0228811253e1add5b246f705f4be4bf61ddcdd01ff3b24d8fddf4fcdd",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-5.pdf"
@@ -3778,7 +3778,7 @@
       "titulo": "Certificado Intelbras 6",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "25 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "4cf030e240a20384a0a114743da3fd8bc039f77cfba056cc1511d4ac3e9adb8c",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-6.pdf"
@@ -3788,7 +3788,7 @@
       "titulo": "Certificado Intelbras 7",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "25 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "270cc5c1d4e6815ffe0486194bea0a9c531638816733dfd801652b0216526765",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-7.pdf"
@@ -3798,7 +3798,7 @@
       "titulo": "Certificado Intelbras 8",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "25 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "504e176a165b226bcf9c2b56ca63afa2e93e95007c195a66b200558763bc5ce9",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-8.pdf"
@@ -3808,7 +3808,7 @@
       "titulo": "Certificado Intelbras 9",
       "origem": "Cursos",
       "instituicao": "Intelbras",
-      "data": null,
+      "data": "26 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "f01316dc8fb9e090155869dcb75d3b07d1bb26cbc00cce31b022704f5af9208d",
       "url_pdf": "assets/certificados/cursos/certificado-intelbras-9.pdf"
@@ -3818,7 +3818,7 @@
       "titulo": "Certificação Dev Backend Alura",
       "origem": "Cursos",
       "instituicao": "Alura",
-      "data": null,
+      "data": "04 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "e27f49fdf6f1d59b6e07238698b8485f328baa9ca835c7784bb7097c9468974c",
       "url_pdf": "assets/certificados/cursos/certificacao-dev-backend-alura.pdf"
@@ -3828,7 +3828,7 @@
       "titulo": "Certificação Fundação Estudar EAP 2",
       "origem": "Cursos",
       "instituicao": "Fundação Estudar",
-      "data": null,
+      "data": "17 de Janeiro de 2024",
       "tipo": "Curso",
       "hash": "885d694639d248bb0cd1c065e60191d0d469aef7e7cafbd43ae66e55da5371df",
       "url_pdf": "assets/certificados/cursos/certificacao-fundacao-estudar-eap-2.pdf"
@@ -3838,7 +3838,7 @@
       "titulo": "Certificação Fundação Estudar EAP",
       "origem": "Cursos",
       "instituicao": "Fundação Estudar",
-      "data": null,
+      "data": "04 de Março de 2024",
       "tipo": "Curso",
       "hash": "8b1de65530a81a74acf4cbd059764fbe7513f8514760be5734261959f21965a7",
       "url_pdf": "assets/certificados/cursos/certificacao-fundacao-estudar-eap.pdf"
@@ -3848,7 +3848,7 @@
       "titulo": "Certificação UDEMY BAISA",
       "origem": "Cursos",
       "instituicao": "Udemy",
-      "data": null,
+      "data": "10 de Março de 2025",
       "tipo": "Curso",
       "hash": "102ed7281880b328a1d138282754e86632032e0777dd0ad2b0319b82fe0b9d16",
       "url_pdf": "assets/certificados/cursos/certificacao-udemy-baisa.pdf"
@@ -3858,7 +3858,7 @@
       "titulo": "Certificação UDEMY BT&SAIC",
       "origem": "Cursos",
       "instituicao": "Udemy",
-      "data": null,
+      "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "8b8d68a18a7cbb61bd8613d27cbc60eb33d0b9d0d86ac1f6b6b8bdb95977d1df",
       "url_pdf": "assets/certificados/cursos/certificacao-udemy-bt-saic.pdf"
@@ -3868,7 +3868,7 @@
       "titulo": "Certificação UDEMY CDC",
       "origem": "Cursos",
       "instituicao": "Udemy",
-      "data": null,
+      "data": "10 de Março de 2025",
       "tipo": "Curso",
       "hash": "f43b8bcf0fc224b36e86b5aadf66c06c60809527aa900d21778bb862a77eb500",
       "url_pdf": "assets/certificados/cursos/certificacao-udemy-cdc.pdf"
@@ -3878,7 +3878,7 @@
       "titulo": "Certificação UDEMY Full Stack",
       "origem": "Cursos",
       "instituicao": "Udemy",
-      "data": null,
+      "data": "09 de Março de 2025",
       "tipo": "Curso",
       "hash": "5d9c972d3fb789b35d565efa041fdd36af3138fa4c30a495ca7336dd7500d45b",
       "url_pdf": "assets/certificados/cursos/certificacao-udemy-full-stack.pdf"
@@ -3888,7 +3888,7 @@
       "titulo": "Certificação UDEMY MPWNPy",
       "origem": "Cursos",
       "instituicao": "Udemy",
-      "data": null,
+      "data": "10 de Março de 2025",
       "tipo": "Curso",
       "hash": "072578cd18eb1865dad01de65e0e1c1f9ff3443b1885754eb5c6fa4165e46ecb",
       "url_pdf": "assets/certificados/cursos/certificacao-udemy-mpwnpy.pdf"
@@ -3898,7 +3898,7 @@
       "titulo": "Curso CC50",
       "origem": "Cursos",
       "instituicao": "CC50",
-      "data": null,
+      "data": "22 de Dezembro de 2023",
       "tipo": "Curso",
       "hash": "94d7ab6439c11e9d90ead0d09cf080f66a713572a3cd5685416b5d404b64355f",
       "url_pdf": "assets/certificados/cursos/curso-cc50.pdf"
@@ -3918,7 +3918,7 @@
       "titulo": "Certificado PROEX 11258",
       "origem": "Escola",
       "instituicao": "PROEX",
-      "data": null,
+      "data": "10 de Dezembro de 2024",
       "tipo": "Curso",
       "hash": "41b071fdc3dd2f6fdd2754c7d24d42c7b15c16a73d945517ec72c0082fee3a1d",
       "url_pdf": "assets/certificados/escola/certificado-proex-11258.pdf"
@@ -3928,7 +3928,7 @@
       "titulo": "Certificado de Monitoria",
       "origem": "Escola",
       "instituicao": "Monitoria",
-      "data": null,
+      "data": "20 de Janeiro de 2025",
       "tipo": "Curso",
       "hash": "192752d55c530d04647e090078ee795423800a1911620992f15cbe7e899518fb",
       "url_pdf": "assets/certificados/escola/certificado-monitor-adam-assinado.pdf"
