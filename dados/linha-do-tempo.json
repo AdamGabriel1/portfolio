@@ -11,45 +11,57 @@
   "eventos": [
     {
       "data": "Dezembro de 2023",
-      "titulo": "Início da jornada DIO",
-      "descricao": "Primeiros certificados emitidos: \"Bootcamps DIO: Educação Gratuita e Empregabilidade Juntas\" (25/12/2023) e a sequência de cursos introdutórios.",
+      "titulo": "Primeira maratona na DIO",
+      "descricao": "180 certificados datados no mês: Decola Tech 2024 e as formações Cybersecurity Specialist, TypeScript Fullstack Developer, Linux Fundamentals, ChatGPT for Devs e DevOps Fundamentals.",
       "tipo": "certificacao"
     },
     {
-      "data": "Dezembro de 2023",
-      "titulo": "Formação Cybersecurity Specialist (DIO)",
-      "descricao": "Conclusão avaliada em 28/12/2023 — certificado disponível no catálogo deste portfólio.",
-      "tipo": "certificacao"
-    },
-    {
-      "data": "Dezembro de 2023",
-      "titulo": "Primeiros cursos de TypeScript e Azure",
-      "descricao": "\"Introdução ao TypeScript\" (28/12/2023) e \"Conhecendo a Plataforma Azure Cloud e Azure DevOps\" (31/12/2023), ambos pela DIO.",
+      "data": "Janeiro e Fevereiro de 2024",
+      "titulo": "Web3, nuvem e inteligência artificial",
+      "descricao": "Formação Web3 Fundamentals, preparação para AWS Cloud Practitioner, System Design with AWS e Microsoft Azure AI Fundamentals (curso DIO).",
       "tipo": "certificacao"
     },
     {
       "data": "2024",
-      "titulo": "Certificações complementares",
-      "descricao": "26 certificados de cursos (Intelbras, IFRS, Udemy, Rocketseat, Fundação Estudar, DESEC e outros).",
+      "titulo": "SNCT 2024",
+      "descricao": "Certificado da Semana Nacional de Ciência e Tecnologia.",
+      "tipo": "formacao"
+    },
+    {
+      "data": "Dezembro de 2024",
+      "titulo": "IA para desenvolvedores e Azure",
+      "descricao": "Bootcamps Microsoft AI for Tech (GitHub Copilot) e Microsoft Certification Challenge AZ-204: engenharia de prompts, App Service, Functions, contêineres e eventos.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "Fevereiro e Março de 2025",
+      "titulo": "Decola Tech 2025: Java e Angular",
+      "descricao": "APIs REST com Spring Boot, Spring Security e Swagger, persistência com JPA e Hibernate, e uma aplicação full stack de agendamento com Angular.",
+      "tipo": "certificacao"
+    },
+    {
+      "data": "Abril de 2025",
+      "titulo": "Linux Foundation: RISC-V",
+      "descricao": "Introduction to RISC-V (LFD110), concluído em 27 de abril.",
       "tipo": "certificacao"
     },
     {
       "data": "2025",
-      "titulo": "PCCT — IFAM Campus Maués",
-      "descricao": "Conclusão do Técnico em Informática Integrado com a pesquisa \"Otimização do Gerenciamento de Ambientes de TI em Instituições de Ensino com NixOS e Nix Flakes\" — redução de 85,7% no tempo de provisionamento (840 → 120 min).",
-      "tipo": "pesquisa"
+      "titulo": "Olimpíada de Matemática (OMIF)",
+      "descricao": "Participação na 2ª fase, além de palestras e oficina do evento.",
+      "tipo": "formacao"
     },
     {
       "data": "2025",
-      "titulo": "projeto-nix publicado (MIT)",
-      "descricao": "Implementação da infraestrutura do laboratório em NixOS + Nix Flakes, descrita no Apêndice A do PCCT (10 máquinas, 12 perfis por disciplina, scripts de automação).",
-      "tipo": "projeto"
+      "titulo": "PCCT no IFAM Campus Maués",
+      "descricao": "Conclusão do Técnico em Informática Integrado com a pesquisa sobre NixOS e Nix Flakes: provisionamento de 840 para 120 min (85,7% menos). O código está no projeto-nix (MIT).",
+      "tipo": "pesquisa"
     },
     {
-      "data": "2026",
-      "titulo": "Consolidação do GitHub em 5 projetos no ar",
-      "descricao": "Vitrine com portfólio, Central OFS, microsite da pesquisa, blog e projeto-nix, além de monorepos temáticos com projetos de estudo.",
-      "tipo": "projeto"
+      "data": "Fevereiro de 2026",
+      "titulo": "Jornada para o Futuro: Node.js e IA",
+      "descricao": "APIs com Fastify e Express, fundamentos de cibersegurança com Kali Linux, copilotos de código, LLMs e agentes.",
+      "tipo": "certificacao"
     }
   ]
 }
