@@ -285,9 +285,9 @@
       return n;
     }
     svg.appendChild(mk("line", { x1: pad, y1: H - pad, x2: W - pad, y2: H - pad, stroke: "rgba(128,128,128,.4)" }));
-    svg.appendChild(mk("polyline", { points: entradas.map(function (e, i) { return x(i) + "," + y(e.total_ms); }).join(" "), fill: "none", stroke: "#00f0ff", "stroke-width": 2 }));
+    svg.appendChild(mk("polyline", { points: entradas.map(function (e, i) { return x(i) + "," + y(e.total_ms); }).join(" "), fill: "none", stroke: "var(--cyan)", "stroke-width": 2 }));
     entradas.forEach(function (e, i) {
-      var c = mk("circle", { cx: x(i), cy: y(e.total_ms), r: 4, fill: "#8b5cf6" });
+      var c = mk("circle", { cx: x(i), cy: y(e.total_ms), r: 4, fill: "var(--electric)" });
       var t = document.createElementNS(ns, "title");
       t.textContent = e.commit.slice(0, 7) + " · " + e.data.slice(0, 10) + " · " + e.total_ms.toFixed(1) + " ms";
       c.appendChild(t);
