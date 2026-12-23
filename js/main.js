@@ -228,9 +228,9 @@
   }
 
   var darkColors = [
-    [8, 8, 10],      // fundo
-    [78, 78, 86],    // cinza
-    [120, 120, 132]  // prata
+    [9, 11, 15],      // fundo
+    [62, 82, 112],    // ardosia
+    [110, 160, 176]  // gelo
   ];
   var lightColors = [
     [244, 244, 245],
